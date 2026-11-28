@@ -54,3 +54,13 @@ EP13: 2 edits, commit 3d77cb37d1ad4900e9068d7f1f38e584b789aee7, exact readback t
 EP14: 4 edits, commit d6f524b1f75462c3e23b2754b3d9fac92afa11e0, exact readback true.
 EP15: 3 edits, commit a1c39fdc2fa3c3106f092a1161ee6161613c56bc, exact readback true.
 Contextual opening repairs only, including absent Ezra in EP12 and guest Martin in EP11. No audio or live rendering verification; full manual audit outstanding. EP13–14 legacy styling/timestamps remain outstanding. All NOT APPROVED. Next batch EP16–20.
+
+
+### EP11–15 targeted attribution batch
+
+EP11: 6 edits, commit 699de004ff27f63b81d48e65ae56f925851502b8, exact readback true.
+EP12: 4 edits, commit 3072c8c6932cb6c810c1154f85088488fe80f791, exact readback true.
+EP13: 2 edits, commit 3d77cb37d1ad4900e9068d7f1f38e584b789aee7, exact readback true.
+EP14: 4 edits, commit d6f524b1f75462c3e23b2754b3d9fac92afa11e0, exact readback true.
+EP15: 3 edits, commit a1c39fdc2fa3c3106f092a1161ee6161613c56bc, exact readback true.
+Contextual opening repairs only, including absent Ezra in EP12 and guest Martin in EP11. No audio or live rendering verification; full manual audit outstanding. EP13–14 legacy styling/timestamps remain outstanding. All NOT APPROVED. Next batch EP16–20.
