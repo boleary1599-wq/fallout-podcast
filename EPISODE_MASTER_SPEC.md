@@ -385,3 +385,5 @@ EP58 targeted conversational repair: corrected opening question/answer boundary 
 - When wording makes no sense, revisit the original timestamped source and audio where available. Correct obvious recognition errors using context; never invent missing dialogue or silently rewrite a speaker's argument. Mark genuinely unrecoverable words [unclear] rather than publishing meaningless guesses.
 - Establish speaker boundaries before reconstructing sentences, then paragraph at natural changes of thought. Do not chop clauses mid-sentence or combine questions and answers under one speaker.
 - Final QA: read every turn for intelligibility and conversational continuity. Unresolved substantial nonsense or mixed-speaker passages prevent full Bible approval. Apply retrospectively to existing episodes, beginning with EP58.
+
+EP58 sense-check pilot: manually edited 65:15–68:10 against timestamped raw source; separated contextual speaker guesses and marked unrecoverable wording. Exact page readback verified. Remaining episode-wide sense and audio attribution QA outstanding. Commit 34c532a67912d2a8bb31a2b2ac9fe37a95b741f2
