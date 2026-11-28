@@ -387,3 +387,5 @@ EP58 targeted conversational repair: corrected opening question/answer boundary 
 - Final QA: read every turn for intelligibility and conversational continuity. Unresolved substantial nonsense or mixed-speaker passages prevent full Bible approval. Apply retrospectively to existing episodes, beginning with EP58.
 
 EP58 sense-check pilot: manually edited 65:15–68:10 against timestamped raw source; separated contextual speaker guesses and marked unrecoverable wording. Exact page readback verified. Remaining episode-wide sense and audio attribution QA outstanding. Commit 34c532a67912d2a8bb31a2b2ac9fe37a95b741f2
+
+- Sentence reconstruction must cross original ASR segment and existing HTML paragraph boundaries. Read across every paragraph break to check whether a clause continues. Example EP58: ‘Shaun Ryder is the obvious one to zone in. / Over the Mondays but. I've loved the guitar stuff…’ is likely one sentence: ‘Shaun Ryder is the obvious one to zone in on with the Mondays, but I've loved the guitar stuff…’. Contextual reconstruction is provisional until audio checked.
