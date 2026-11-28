@@ -26,3 +26,8 @@ Started: 2026-11-29. Governing standard: [EPISODE_MASTER_SPEC.md](EPISODE_MASTER
 ## Next checkpoint
 
 First recover the correct, authentic timestamped F.A.L.L.O.U.T. sources for EP01–05; then perform a complete turn-by-turn semantic and boundary pass. Cross-check unclear phrases against audio before correcting uncertain recognition errors. Save only defensible transcript-only corrections; verify changed files after commit and log the exact commit SHA per episode here. Do not upgrade any status to BIBLE APPROVED based only on counts, automation or selective sampling.
+
+
+### Source recovery and EP01 repair checkpoint
+
+EP01 opening: nine targeted recognition corrections committed in `27e17af9d768c51b18ea689063f4410b90b7ab44`; exact repository readback verified. Contextual corrections only; speaker boundaries, timestamps, complete manual review and live rendering outstanding. EP01 remains NOT APPROVED. Numbered raw files EP001–003 are Blur, not Fallout; EP005 is confirmed by its opening to match Fallout EP05. EP004 source identity not yet confirmed. Proceed with recoverable EP05 source while locating missing earlier sources. No essay or results changes.
