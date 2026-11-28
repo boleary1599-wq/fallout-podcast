@@ -1,0 +1,28 @@
+# Retrospective Transcript Intelligibility Audit Register
+
+Started: 2026-11-29. Governing standard: [EPISODE_MASTER_SPEC.md](EPISODE_MASTER_SPEC.md), retrospective intelligibility audit introduced at commit `4d0fef9ec305d287a83691261e801c27a065b252`.
+
+**Status meanings:** SCREENED = structural and opening-context inspection only; IN PROGRESS = manual comparison underway; BIBLE APPROVED = entire published transcript reviewed for sense and conversational continuity, source compared, all critical issues resolved, repository readback verified, and deployment/visual QA separately recorded. Contextual guesses must never be described as audio-verified.
+
+**Batch 01:** Earliest published F.A.L.L.O.U.T. transcripts are Episodes 1–5. Beware: `transcripts/ep001.txt` is an OUT/OFF Blur B-sides transcript and **must not** be assumed to be F.A.L.L.O.U.T. Episode 1. The first three F.A.L.L.O.U.T. pages are root `episode-1.html` to `episode-3.html`; EP3 also has a separate Podbean page.
+
+| EP | Published page | Intelligibility | Attribution | Paragraphing | Punctuation / vocabulary | Formatting | Corrections committed | Outstanding issues | Bible approval |
+|---|---|---|---|---|---|---|---|---|---|
+| 01 | [episode-1.html](episode-1.html) | FAIL: opening merges greeting/reply | FAIL: multiple voices in one named turn; 9 adjacent same-name boundaries (structural heuristic) | FAIL: 7 paragraphs >120 words, 3 >200; max 340 | Needs source/audio check; source link is `episode-1-transcript.txt` | 72 turns; review labels/timestamps | None in this retrospective audit | Locate authentic original; reassign opening exchanges; review all boundaries and paragraphs | NOT APPROVED — screened |
+| 02 | [episode-2.html](episode-2.html) | FAIL: opening contains multiple speakers and unclear phrases | FAIL: 12 adjacent same-name boundaries | 1 paragraph >120 words; max 122; sense breaks remain | Recognition errors in opening need raw/audio verification | 53 turns; styling includes legacy border-left | None | Source mapping; all speaker handovers; intelligibility and CSS | NOT APPROVED — screened |
+| 03 | [episode-3.html](episode-3.html) | INCOMPLETE: sentence sense not audited | FAIL: 388 adjacent same-name boundaries | 824 extremely small paragraphs, max 27 words; artificial fragmenting | Source needed | 419 blocks; old transcript markup | None | Reconstruct genuine turns, find reliable source, inspect separate Podbean page `episodes/podbean-f8ef4f2494c6b1.html` | NOT APPROVED — screened |
+| 04 | [episodes/podbean-a1654b7a062867.html](episodes/podbean-a1654b7a062867.html) | FAIL: opening mixes voices, questionable wording | FAIL: 16 very broad turns; 5 adjacent same-name boundaries | FAIL: 13 paragraphs >120, 3 >200; max 290 | Needs source/audio check | Transcript source href points to absent `source-transcripts/` file | None | Recover raw source (the source-transcripts directory is absent), inspect all long turns and boundaries | NOT APPROVED — screened |
+| 05 | [episodes/podbean-0db20e5a0eef7e.html](episodes/podbean-0db20e5a0eef7e.html) | FAIL: opening combines question and answer | FAIL: broad heuristic speaker assignments, no independent validation | FAIL: 45 paragraphs >120, 39 >200; max 371 | Multiple evident recognition errors | 51 long reading blocks; missing linked `source-transcripts/` file | None | Recover raw source and review full dialogue/audio; rebuild paragraphs | NOT APPROVED — screened |
+
+## Source and evidence notes
+
+- The GitHub main tree contains `transcripts/ep001.txt` through much of the archive, but `transcripts/ep001.txt` begins `Welcome to Bluh Podcast, B-side podcast episode one`; this is **not** a safe original-source mapping for F.A.L.L.O.U.T. EP01.
+- The GitHub main tree has no `source-transcripts/` directory, although the EP03–05 published pages refer to it. Those links are presently unresolved in the repository.
+- Counts above are deterministic HTML structural screening, not an audio-verified diarization check. Adjacent-label counts are provisional flags and not proof of actual speaker identity.
+- The EP01 opening attributes the introductory greeting and response to Brendan in one paragraph. EP02 likewise contains question/answer and changing voices inside opening turns. Do not invent reconstructed dialogue to smooth them over.
+- Published essays, results, art, audio/player and navigation are outside the scope of this audit and must remain untouched.
+- EP58 is already known to have only partial repairs and remains NOT APPROVED.
+
+## Next checkpoint
+
+First recover the correct, authentic timestamped F.A.L.L.O.U.T. sources for EP01–05; then perform a complete turn-by-turn semantic and boundary pass. Cross-check unclear phrases against audio before correcting uncertain recognition errors. Save only defensible transcript-only corrections; verify changed files after commit and log the exact commit SHA per episode here. Do not upgrade any status to BIBLE APPROVED based only on counts, automation or selective sampling.
