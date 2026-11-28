@@ -377,3 +377,11 @@ EP58 comparison against EP55–57: matching transcript wrappers, aligned labels 
 EP55 retrospective comparison with EP56 and Bible: 146 paragraphs received conservative heuristic punctuation or selected ASR fixes; 26 paragraph breaks at sentence boundaries, 18 paragraphs over 120 words remain (previously 40). Speaker labels, essay, results and layout unchanged. Commit 31ca356a9d146acddf278824b478dc2c6e449374; exact readback true. Manual punctuation, audio attribution and rendered QA outstanding.
 
 EP58 targeted conversational repair: corrected opening question/answer boundary at 00:39 and 02:25 exchange; rejoined selected broken sentence continuations and corrected recognisable music names. Commit 29112fcf9682204586334a7da72f2defeb90e1fd; exact readback true. Longer mixed-speaker passages still require contextual/audio review; do not treat heuristic paragraphing as final copyedit.
+
+### Mandatory transcript sense check
+
+- Every sentence or meaningful spoken fragment must make sense in its immediate conversational context. Correct spelling and punctuation alone are insufficient. Read each turn as dialogue, checking meaning, syntax, references and continuity with neighbouring turns.
+- Preserve natural spoken English, regional dialect, slang, swearing, repetitions, false starts, unfinished thoughts, interruptions, jokes and intentional absurdity. These are legitimate exceptions to formal grammar, not excuses for unintelligible recognition errors.
+- When wording makes no sense, revisit the original timestamped source and audio where available. Correct obvious recognition errors using context; never invent missing dialogue or silently rewrite a speaker's argument. Mark genuinely unrecoverable words [unclear] rather than publishing meaningless guesses.
+- Establish speaker boundaries before reconstructing sentences, then paragraph at natural changes of thought. Do not chop clauses mid-sentence or combine questions and answers under one speaker.
+- Final QA: read every turn for intelligibility and conversational continuity. Unresolved substantial nonsense or mixed-speaker passages prevent full Bible approval. Apply retrospectively to existing episodes, beginning with EP58.
