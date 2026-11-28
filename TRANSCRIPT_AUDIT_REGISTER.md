@@ -39,3 +39,8 @@ EP05 partial repair: restored original source link to `transcripts/ep005.txt`; m
 ### Manual EP01–05 attribution batch (partial)
 
 Targeted opening/contextual speaker boundary repairs, exact repository readback verified: EP01 `9dce3335bf25391c255210a354c0d6db567b023a` (2 edits); EP02 `c91986bf5d2ad2f2209e1187fec806fa6fe8d974` (2); EP03 Podbean copy `cf523d3cfdb81a40977606b5973cbbe9354456ae` (2); EP04 `6a677c6972d3d163effd06bcf63e85ae935c6b87` (3); EP05 `c8d5861593f29cb228f21b4bc09bc318c16f9208` (3). All contextual, not audio-verified. No invented timestamps. EP03 root duplicate remains outstanding; full episode attribution, paragraph continuity and live rendering not verified. All five NOT APPROVED. Continue manual batches on user request, no hourly automation.
+
+
+### EP06–10 targeted attribution batch
+
+18 contextual opening repairs verified by exact repository readback: EP06 4 (`9a363473f17f4d463d8756424aeb888698d75ae4`); EP07 3 (`44af37334a4e11fe6b5477dacb9f8b69f443dba0`); EP08 4 (`abf3e691470d73da59045c4b9537666fd6b1ed7e`); EP09 4 (`3be87b77f649977c3522a7f5115e798f914a2762`); EP10 3 (`7308e7ecd640061885cf10635af394618598e712`). Separated explicit question/answer boundaries and joined selected interrupted sentences. No audio verification, complete episode review, or live rendering verification; all remain NOT APPROVED. Non-transcript content unchanged. Next manual batch EP11–15.
