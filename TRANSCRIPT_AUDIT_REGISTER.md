@@ -34,3 +34,8 @@ EP01 opening: nine targeted recognition corrections committed in `27e17af9d768c5
 
 
 EP05 partial repair: restored original source link to `transcripts/ep005.txt`; manually reconstructed opening through 02:22 into seven contextual Brendan/Phil turns using raw timestamps, corrected selected recognition errors throughout transcript. Commit `1aebcc85898d9bccc5926373305c673f9cb5d17e`; exact readback verified. Remaining dialogue, paragraphing, audio attribution and live QA outstanding; NOT APPROVED. Original source and non-transcript sections unchanged.
+
+
+### Manual EP01–05 attribution batch (partial)
+
+Targeted opening/contextual speaker boundary repairs, exact repository readback verified: EP01 `9dce3335bf25391c255210a354c0d6db567b023a` (2 edits); EP02 `c91986bf5d2ad2f2209e1187fec806fa6fe8d974` (2); EP03 Podbean copy `cf523d3cfdb81a40977606b5973cbbe9354456ae` (2); EP04 `6a677c6972d3d163effd06bcf63e85ae935c6b87` (3); EP05 `c8d5861593f29cb228f21b4bc09bc318c16f9208` (3). All contextual, not audio-verified. No invented timestamps. EP03 root duplicate remains outstanding; full episode attribution, paragraph continuity and live rendering not verified. All five NOT APPROVED. Continue manual batches on user request, no hourly automation.
