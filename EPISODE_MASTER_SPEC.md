@@ -403,3 +403,6 @@ The archive-wide retrospective intelligibility audit has begun. The persistent p
 ### Source recovery and EP01 repair checkpoint
 
 EP01 opening: nine targeted recognition corrections committed in `27e17af9d768c51b18ea689063f4410b90b7ab44`; exact repository readback verified. Contextual corrections only; speaker boundaries, timestamps, complete manual review and live rendering outstanding. EP01 remains NOT APPROVED. Numbered raw files EP001–003 are Blur, not Fallout; EP005 is confirmed by its opening to match Fallout EP05. EP004 source identity not yet confirmed. Proceed with recoverable EP05 source while locating missing earlier sources. No essay or results changes.
+
+
+EP05 partial repair: restored original source link to `transcripts/ep005.txt`; manually reconstructed opening through 02:22 into seven contextual Brendan/Phil turns using raw timestamps, corrected selected recognition errors throughout transcript. Commit `1aebcc85898d9bccc5926373305c673f9cb5d17e`; exact readback verified. Remaining dialogue, paragraphing, audio attribution and live QA outstanding; NOT APPROVED. Original source and non-transcript sections unchanged.
