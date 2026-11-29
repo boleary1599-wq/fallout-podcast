@@ -483,3 +483,9 @@ EP48 located under E48 (music-note index badge), episodes/podbean-c21100b150d116
 - Homepage `index.html` has a visually locked `#fall-blog-door` near the bottom. It deliberately has no link yet; unlock later by linking it to a future blog index.
 - Important: GitHub Pages unlisted HTML is **not private or password-protected**. The draft URL can be opened by anyone who knows it; `noindex` is only a crawler request.
 - Preserve the existing episode page layout and content. Future blog entries belong under `fall-blog/`.
+
+## Fall blog working-draft update — 29 November 2026
+- `fall-blog/post-script.html` now contains nine track-by-track first-listen note sections (35 paragraphs), followed by the thematic hot take. No ranking published; user will revise after two or three listens.
+- `index.html` footer `#fall-blog-door` is clickable, opens an accessible native dialog and accepts the user-selected four-digit code to navigate to the blog draft. Wrong codes show an error.
+- **Security caveat:** The code is checked in public client-side JavaScript. This is a playful door, not access control; the direct GitHub Pages URL remains publicly accessible. Do not describe the blog as private.
+- Next checkpoint: verify live deployment and interaction in browser; later incorporate listening revisions and optional blog index.
