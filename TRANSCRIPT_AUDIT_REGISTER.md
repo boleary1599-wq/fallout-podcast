@@ -86,3 +86,16 @@ The previous selector failure was resolved. These episode pages do **not** use a
 
 ### EP23 contextual attribution checkpoint — 29 November 2026
 Split 12 original timestamp chunks into 28 named dialogue turns (16 additional turn boundaries); original timestamps retained only on first subturn. Contextual attribution, not audio verified; 100 original chunks remain unattributed. Commit aa92b4ec7eb3202793b6a1aa2392cea7ce006534 readback verified. EP23 remains unapproved; continue full attribution and intelligibility review before advancing. New episode production remains paused.
+
+
+### EP21–25 continued opening reconstruction — 29 November 2026 (supersedes earlier limited opening checkpoint)
+
+The original timestamped transcript files were recovered for all five episodes: `transcripts/ep021.txt` through `transcripts/ep025.txt`. Original Podbean audio URLs are present in the episode HTML. The source transcripts are timestamped Whisper text; this work uses contextual speaker inference, not audio-verified diarization.
+
+- **EP21:** Rebuilt the opening from 54 original timestamp segments into 16 contextual turns, separating Brendan, Phil, Ezra, Al and guest Stevie D. Commit `a15f610878bd02c3f564b8caad0ba66f25667404`; exact file readback verified. This is an opening repair only.
+- **EP22:** Rebuilt the opening through approximately 03:46, separating the panel introduction and Tim III exchange into contextual turns. Commits `3d4338f50139bb49caa8878b6f83a2e151b94f91` and `0861d0b78359ba9eab7ff07730f4f772a834a17d`; final readback SHA `952cc74f5286c22e9ea6fe09d1d3a114dad8e68a`. Some speaker boundaries in the opening still need closer review; not audio verified.
+- **EP23:** Rebuilt opening dialogue through 04:45 from 51 timestamped source segments, creating contextual turns for Brendan, Phil, Ezra, Al and guest Psy. Commit `218c7bb123709e0f351d99f93baf2672bb3128fc`; readback SHA `9a3cf9d936afaa23ced7adc3769f180053265769`. This supersedes the earlier statement that EP23 remained wholly untouched: 100 later source chunks still require attribution/review.
+- **EP24:** Rebuilt the opening dialogue through 01:40, splitting the host prompt from Phil's story and separating the initial Phil greeting. Commits `49cdf5b50ba4c4345bb21fd506d285d4380c8aaa` and `7937be6862db0df668062bf0f111d22bb6b1ba9e`; final readback SHA `93b9a95f04cd9cde269920bd3004a0df6564f17e`. Contextual, not audio verified.
+- **EP25:** Rebuilt the opening through 02:24, separating the panel introductions and Al's boiler anecdote from the host. Commits `86d5992f49ca919d3d7e7801579c4e9a81b965cd` and `e5f39ddb5e61cce7dc17ac29dfd7d028360cc977`; final readback SHA `acf4be0ca44c17f2078f2e3f952c3e3498e1e5f2`. The noisy 00:00–00:28 material remains uncertain and was not reconstructed beyond the existing machine transcript.
+
+**Scope and status:** These are targeted opening reconstructions, not full audits. The remainder of EP21–25 still requires complete sentence-sense review, speaker-boundary reconstruction, long-turn checks, recognition corrections, music separation and punctuation. Audio attribution and live browser rendering have not been verified. Essays, artwork, results and navigation were preserved. All five episodes remain **NOT APPROVED**. New episode production remains paused. Continue the full manual review of EP21–25 before moving to the next batch.
