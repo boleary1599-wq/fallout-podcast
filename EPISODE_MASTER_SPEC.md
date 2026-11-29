@@ -435,3 +435,7 @@ EP16 6 edits (328b6ddb5dd7c664159b784b7eb1a309a95b0cf1); EP17 2 (f57b31a09e5b56a
 
 ### Retrospective transcript audit checkpoint — EP21–25 (29 November 2026)
 The transcript container discovery failure was resolved: use per-episode `id="epNN-transcript"` sections and `epNN-turn` / `epNN-speaker` / `epNN-time` markup, not legacy `id="transcript"`. Four targeted contextual opening fixes in EP21, EP22, EP24 and EP25 were committed and exact-readback verified; EP23 has 112 timestamped blocks with no speaker attribution and remains untouched. None of EP21–25 has had a full sentence-level audit or audio-verified attribution and **none is Bible approved**. See TRANSCRIPT_AUDIT_REGISTER.md for exact commit SHAs and outstanding requirements. Keep new episode production paused.
+
+
+### EP23 contextual attribution checkpoint — 29 November 2026
+Split 12 original timestamp chunks into 28 named dialogue turns (16 additional turn boundaries); original timestamps retained only on first subturn. Contextual attribution, not audio verified; 100 original chunks remain unattributed. Commit aa92b4ec7eb3202793b6a1aa2392cea7ce006534 readback verified. EP23 remains unapproved; continue full attribution and intelligibility review before advancing. New episode production remains paused.
