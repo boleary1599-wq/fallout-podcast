@@ -525,3 +525,7 @@ Essay Learning How to Hear All Over Again retained, 1,916 words including deck e
 
 ### EP58 individual Bible inspection — 30 November 2026
 Full essay read: A Quick Trip to the Ice House, 1,943 words including deck excluding headings/byline. Editorial Anti-Bollocks 90/100; retain. Targeted source checks confirm Mutsumi, US Maple, Mifune, Lovecraft, Country Teasers, Hatfield and Will Oldham; strict 95% source fidelity not established, Nommos/Stockhausen/Camberwick references need closer checking. Canonical markup order and intended 850px/cream panels/navigation gap safeguard present; three inline styles, no browser visual QA. Four results confirmed at 80:42–80:50. Transcript 124 turns, 16 paragraphs over 120 words, maximum 274, eight unclear markers; opening speaker boundary and recognition errors remain. Outro music marker at 82:00, raw ends 84:11. Full coverage and audio attribution unverified. Inspection only; no episode HTML changes. Not full Bible approval. Next targeted transcript repairs.
+
+
+### EP58 targeted repairs — 30 November 2026
+7 targeted replacements committed (70b8867d4db671ad9531ff9458fde45267bde88d) and exact readback verified. Corrected opening speaker boundary, names, Futures and Pasts phrase and selected closing punctuation. Essay, results and layout unchanged. EP1–58 targeted repair stage now reached; not full retrospective approval. Remaining uncertain wording, long paragraphs, full sense/coverage, audio attribution, strict essay fidelity and live visual QA outstanding.
