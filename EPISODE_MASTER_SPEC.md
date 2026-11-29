@@ -460,3 +460,6 @@ The original timestamped transcript files were recovered for all five episodes: 
 {"ep":29,"count":3,"commit":"81e4a242fc9eec0c08763cddd3235eaed78dc41b","verified":true}
 {"ep":30,"count":3,"commit":"48f1efb1cfe3634acee586bb74ba0511cb7d8d3d","verified":true}
 Original timestamped openings inspected for all five; contextual speaker guesses only, no audio verification. EP29 and EP30 spoken numbering differs from archive numbering. EP26–30 full intelligibility, paragraph continuity, attribution, completeness and visual QA outstanding; none Bible approved. EP21–25 full review also outstanding. New production remains paused.
+
+### EP31–35 targeted opening repairs — 29 November 2026
+EP31: 2 edits, e31489a41d621e4c6c87e7881518e302dc8c0703; EP32: 2, 9782b161c83ae54638931bd24fa178280d991836; EP33: 6, 635a05644e5a0ce2a52d7ea29ed62c3c31d5f406; EP34: 5, 069dd3bcd88a3c87a3b3ff6d912822cdcbc256d0; EP35: 7, 8ac0e05226c04f6a6d2253fc514b5abb23124f31. All exact readbacks verified. Original timestamped openings compared; contextual attribution only. Full sense review, markup/visual QA and audio attribution outstanding. No episode approved. Next targeted batch EP36–40.
