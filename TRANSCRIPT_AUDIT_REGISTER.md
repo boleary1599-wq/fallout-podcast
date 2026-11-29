@@ -99,3 +99,11 @@ The original timestamped transcript files were recovered for all five episodes: 
 - **EP25:** Rebuilt the opening through 02:24, separating the panel introductions and Al's boiler anecdote from the host. Commits `86d5992f49ca919d3d7e7801579c4e9a81b965cd` and `e5f39ddb5e61cce7dc17ac29dfd7d028360cc977`; final readback SHA `acf4be0ca44c17f2078f2e3f952c3e3498e1e5f2`. The noisy 00:00–00:28 material remains uncertain and was not reconstructed beyond the existing machine transcript.
 
 **Scope and status:** These are targeted opening reconstructions, not full audits. The remainder of EP21–25 still requires complete sentence-sense review, speaker-boundary reconstruction, long-turn checks, recognition corrections, music separation and punctuation. Audio attribution and live browser rendering have not been verified. Essays, artwork, results and navigation were preserved. All five episodes remain **NOT APPROVED**. New episode production remains paused. Continue the full manual review of EP21–25 before moving to the next batch.
+
+### EP26–30 targeted opening repairs — 29 November 2026
+{"ep":26,"count":8,"commit":"761061246d76c747d999f4548612b505612d7c38","verified":true}
+{"ep":27,"count":3,"commit":"dbc3211c7b0b716722a21944af7440b43f485ae0","verified":true}
+{"ep":28,"count":2,"commit":"22bc4b2ae4dc548a4ff042f4384f241b8bcb80d1","verified":true}
+{"ep":29,"count":3,"commit":"81e4a242fc9eec0c08763cddd3235eaed78dc41b","verified":true}
+{"ep":30,"count":3,"commit":"48f1efb1cfe3634acee586bb74ba0511cb7d8d3d","verified":true}
+Original timestamped openings inspected for all five; contextual speaker guesses only, no audio verification. EP29 and EP30 spoken numbering differs from archive numbering. EP26–30 full intelligibility, paragraph continuity, attribution, completeness and visual QA outstanding; none Bible approved. EP21–25 full review also outstanding. New production remains paused.
