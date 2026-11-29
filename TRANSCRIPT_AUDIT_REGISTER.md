@@ -159,3 +159,6 @@ Full essay read: A Quick Trip to the Ice House, 1,943 words including deck exclu
 
 ### Second-pass transcript workflow — 30 November 2026
 Use approximately 15-minute batches rather than attempting an entire long transcript in one tool output. Inspect original timestamped source alongside displayed turns; correct sentence sense, punctuation, obvious recognition errors, speaker boundaries and oversized paragraphs while preserving spoken wording. Verify each committed batch by exact repository readback, record timestamp coverage and unresolved audio-dependent uncertainties before proceeding. EP58 batches: 00–15, 15–30, 30–45, 45–60, 60–75, 75–end; assign crossing turns to their starting batch and document coverage. No full approval until all batches and outstanding checks are complete. Next batch EP58 00–15. No HTML edits in this checkpoint.
+
+
+EP58 second pass batch 1 (00:00–15:00, including crossing turn at 14:51): 35 distinct replacement rules applied; commit 52c9ef8dbd65848a0e5efb3918d6631b65c38705, exact readback verified. Recognition and punctuation improvements only; original timestamped source/audio not independently checked in this pass, unresolved speaker boundaries and garbled phrases remain, so batch is provisional, not fully approved. Essay/results unchanged. Next: resolve batch 1 source and speaker checks before full signoff.
