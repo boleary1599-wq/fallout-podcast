@@ -135,3 +135,7 @@ Page episodes/podbean-a6874800513fc6.html inspected against master specification
 
 ### EP55 essay quality decision — 29 November 2026
 User accepts modest excess above 2,000 words where transcript-grounded and editorially strong. Retain EP55 essay at 2,105 prose words; no automatic trim or restructuring. Full published essay read and targeted original source cross-checks support central observations (09:25 drugs texture; 15–17 Bowie; 36:41 Nagle/Wilding; 52:47 Death in Vegas; 54:07 Lynch; 56:39 Joy Division; 58:15 microwaves; 58:23 festivals; 72:27 attribution). Burroughs/Björk/Shaggs appear editorial additions. Provisional Anti-Bollocks editorial score 89/100 (23/25,18/20,18/20,14/15,8/10,8/10); not a measured source-fidelity ratio or independent external fact verification. Essay recommended for retention; transcript and visual QA still outstanding. No episode HTML changes.
+
+
+### EP55 follow-up transcript repairs — 30 November 2026
+13 targeted replacements committed (8b4b6100ab6e8ee1292c6b4978aced4c56b1bc69) and exact readback verified. Essay unchanged. Opening/closing sentence boundaries and obvious title/name recognition errors corrected. Not a complete transcript sense or audio audit; remaining paragraphs and attribution require review. No full approval.
