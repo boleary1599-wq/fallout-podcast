@@ -69,3 +69,16 @@ Contextual opening repairs only, including absent Ezra in EP12 and guest Martin 
 ### EP16–20 targeted attribution batch
 
 EP16 6 edits (328b6ddb5dd7c664159b784b7eb1a309a95b0cf1); EP17 2 (f57b31a09e5b56a805d2767b7904b6b00ac8fc16); EP18 1 (8ab512ddb0a982e6db8ba0349cbb4fb1d8b9584d); EP19 10 (21d5612304390337b179b6a3cc7006404ca91685); EP20 6 (91eaddc1b042b9786c9dce85ac3573814b885402). Exact readback verified except EP19, where targeted label recheck returned true. Mixed voices within blocks remain; contextual labels only, not audio verified. EP18 spoken episode number discrepancy requires source check. All NOT APPROVED; live rendering and full audit outstanding. Next EP21–25.
+
+
+### EP21–25 targeted opening repair — 29 November 2026
+
+The previous selector failure was resolved. These episode pages do **not** use a common `id="transcript"` selector; each has an `id="epNN-transcript"` section containing `epNN-turn` blocks with episode-specific time and speaker classes.
+
+- EP21: split Phil's introductory answer from the following Brendan introduction at existing [00:57] anchor. Contextual speaker separation; commit `699955427f8d7d63f7cbfb3175d0a084692c4a04`; exact GitHub readback verified.
+- EP22: split Brendan's question from Phil's answer at existing 01:52 anchor. Contextual speaker separation; commit `700690128b0f5696356a7026df51abbd5250efd2`; exact readback verified.
+- EP23: structurally inspected, 112 timestamped turns but **zero speaker names**. Mixed-speaker passages and recognition errors remain; no speculative attribution or modification committed.
+- EP24: separated Brendan's greeting from Phil's answer at existing [01:10] anchor; commit `9086ebcc340708a6f61297af2dbed9ba4d6f1cbd`; exact readback verified.
+- EP25: corrected the manifestly incorrect Al label on Brendan's self-introduction at existing [02:24] anchor; commit `7eb5f2a4777f02443641cdd4dcae9e0bc91871e2`; exact readback verified.
+
+**Status:** Four targeted edits across four episodes, **not** a full retrospective pass and **no episode approved**. The added EP21 split marker is editorial context attached to an existing time, not an independently verified onset timestamp. Remaining throughout: source identification, complete sentence-by-sentence review, numerous mixed speaker passages, EP23 diarization, recognition errors, music boundary integrity, audio and live visual QA. The published pages contain no directly linked source-transcript TXT href in their transcript sections; do not assume the numbered files map to these F.A.L.L.O.U.T. episodes without verifying source identity. Preserve essays, artwork, results and navigation.
