@@ -82,3 +82,7 @@ The previous selector failure was resolved. These episode pages do **not** use a
 - EP25: corrected the manifestly incorrect Al label on Brendan's self-introduction at existing [02:24] anchor; commit `7eb5f2a4777f02443641cdd4dcae9e0bc91871e2`; exact readback verified.
 
 **Status:** Four targeted edits across four episodes, **not** a full retrospective pass and **no episode approved**. The added EP21 split marker is editorial context attached to an existing time, not an independently verified onset timestamp. Remaining throughout: source identification, complete sentence-by-sentence review, numerous mixed speaker passages, EP23 diarization, recognition errors, music boundary integrity, audio and live visual QA. The published pages contain no directly linked source-transcript TXT href in their transcript sections; do not assume the numbered files map to these F.A.L.L.O.U.T. episodes without verifying source identity. Preserve essays, artwork, results and navigation.
+
+
+### EP23 contextual attribution checkpoint — 29 November 2026
+Split 12 original timestamp chunks into 28 named dialogue turns (16 additional turn boundaries); original timestamps retained only on first subturn. Contextual attribution, not audio verified; 100 original chunks remain unattributed. Commit aa92b4ec7eb3202793b6a1aa2392cea7ce006534 readback verified. EP23 remains unapproved; continue full attribution and intelligibility review before advancing. New episode production remains paused.
