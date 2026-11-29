@@ -489,3 +489,11 @@ EP48 located under E48 (music-note index badge), episodes/podbean-c21100b150d116
 - `index.html` footer `#fall-blog-door` is clickable, opens an accessible native dialog and accepts the user-selected four-digit code to navigate to the blog draft. Wrong codes show an error.
 - **Security caveat:** The code is checked in public client-side JavaScript. This is a playful door, not access control; the direct GitHub Pages URL remains publicly accessible. Do not describe the blog as private.
 - Next checkpoint: verify live deployment and interaction in browser; later incorporate listening revisions and optional blog index.
+
+
+## United States of America blog publication — 29 November 2026
+- Added `fall-blog/united-states-of-america.html` with title “More Fuzz, Less Oompah-Pah: The American Psychedelic Nightmare,” fictional byline Perry Pierpont, essay, all 15 approved track reviews (10 LP tracks in original running order; 5 expanded-edition reviews), and personal ranking.
+- Added `fall-blog/index.html` listing the new review and the existing Post Script draft.
+- Updated the homepage 1599 door destination from `fall-blog/post-script.html` to `fall-blog/index.html`; the existing four-digit dialog remains unchanged.
+- GitHub commits: review 782063aea5054d57fba41c9df732c5ce68c507c4; index a37db4247d5c2396621b072e2fa5d77a2e3c14df; homepage f5f52f745b3488d5ea6ee7c543b839e05b25eecf.
+- Source readback verification required; live GitHub Pages deployment and browser visual QA not yet confirmed. The code is client-side only and is NOT genuine access control.
