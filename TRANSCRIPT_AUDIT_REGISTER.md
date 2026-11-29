@@ -116,3 +116,7 @@ EP31: 2 edits, e31489a41d621e4c6c87e7881518e302dc8c0703; EP32: 2, 9782b161c83ae5
 
 ### EP41–45 targeted opening repairs — 29 November 2026
 25 targeted edits: EP41 6 (4fdf498a76b3bc7780153fbeac99ee6d67bad132); EP42 6 (b2852ccfdec46d91aab91925454f2a2ebb25fae5); EP43 6 (5eee182af4311c3283dd3b54afa96bcab0c1ea9b); EP44 3 (a0c0b36acdbed9f685a2e3f853f933f8792f1289); EP45 4 (31ddfd4eaffd280b63bddbdb57f329856eb548ae). Exact repository readbacks verified. Contextual opening repairs only; uncertain labels, repeated same-speaker turns, music and full sense review outstanding. EP43 corrected speech mislabelled as music at 02:22. No audio or live visual verification; no full approvals. Next targeted batch EP46–50.
+
+### EP46–50 partial batch — 29 November 2026
+[{"ep":46,"count":2,"commit":"831652d3448829098876ce5f3acea2be61e124c5","verified":true},{"ep":47,"count":2,"commit":"15e858684c26a6a98e22300f65674fe3d61cd21a","verified":true},{"ep":49,"count":3,"commit":"06ee8cd1171cc7be7f0c7a68154cbf0a37341664","verified":true},{"ep":50,"count":2,"commit":"509b9930c2eae9fb81aff68686362d4c4cf0248e","verified":true}]
+EP48 not located in numbered index; deferred pending exact page identification. Contextual opening corrections only; EP47 raw opening has repeated ASR loop. No full audit, audio or visual approval. Next resolve EP48 then EP51–55.
