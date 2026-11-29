@@ -120,3 +120,6 @@ EP31: 2 edits, e31489a41d621e4c6c87e7881518e302dc8c0703; EP32: 2, 9782b161c83ae5
 ### EP46–50 partial batch — 29 November 2026
 [{"ep":46,"count":2,"commit":"831652d3448829098876ce5f3acea2be61e124c5","verified":true},{"ep":47,"count":2,"commit":"15e858684c26a6a98e22300f65674fe3d61cd21a","verified":true},{"ep":49,"count":3,"commit":"06ee8cd1171cc7be7f0c7a68154cbf0a37341664","verified":true},{"ep":50,"count":2,"commit":"509b9930c2eae9fb81aff68686362d4c4cf0248e","verified":true}]
 EP48 not located in numbered index; deferred pending exact page identification. Contextual opening corrections only; EP47 raw opening has repeated ASR loop. No full audit, audio or visual approval. Next resolve EP48 then EP51–55.
+
+### EP48 recovered; EP51–55 targeted repairs — 29 November 2026
+EP48 located under E48 (music-note index badge), episodes/podbean-c21100b150d116.html. 22 edits total: EP48 5 (6741be7d9143bf3025093ded437325e7470bf9b6), EP51 2 (73af7b81454f4164faabe6d537feff71d4902822), EP52 4 (fc23296baa2f5ed76e4260344de532aa9aa668b7), EP53 4 (2fce21f89c0b9fa8afae058377d4e7159d8a7da9), EP54 3 (c8237c161969cb78584542171b669d9d8e8ce06a), EP55 4 (78d36dcdad04d1352cbecd74a9431f4fd6af2e1a). All exact readbacks verified. Contextual opening edits only; EP48 index badge and music passages remain outstanding; full sense, audio and visual checks not passed. Next EP56–58.
