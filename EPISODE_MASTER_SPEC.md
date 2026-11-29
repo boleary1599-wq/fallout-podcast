@@ -463,3 +463,6 @@ Original timestamped openings inspected for all five; contextual speaker guesses
 
 ### EP31–35 targeted opening repairs — 29 November 2026
 EP31: 2 edits, e31489a41d621e4c6c87e7881518e302dc8c0703; EP32: 2, 9782b161c83ae54638931bd24fa178280d991836; EP33: 6, 635a05644e5a0ce2a52d7ea29ed62c3c31d5f406; EP34: 5, 069dd3bcd88a3c87a3b3ff6d912822cdcbc256d0; EP35: 7, 8ac0e05226c04f6a6d2253fc514b5abb23124f31. All exact readbacks verified. Original timestamped openings compared; contextual attribution only. Full sense review, markup/visual QA and audio attribution outstanding. No episode approved. Next targeted batch EP36–40.
+
+### EP36–40 targeted opening repairs — 29 November 2026
+37 targeted edits plus selected existing label changes: EP36 4 (433d1d37193fc2b694aecda4b1c372f96047c173); EP37 16 (5eb4d63adb46398abc3113e44109be8b16b3f71a); EP38 5 (8b459174fce74ff1bc9b24524e26863dbcdf44dc); EP39 8 (ee9143f45b4139cdfcb1aadf5d2c0394e913a53c); EP40 4 (3daf91a47f4cd17231e717655b54019b72d82299). All exact repository readbacks verified. Original openings compared. EP37 remains substantially unattributed and fragmented; adjacent same-speaker blocks and uncertain timestamps/wording require further review across batch. No full sentence-sense, audio or live visual approval. Next targeted batch EP41–45; new production paused.
