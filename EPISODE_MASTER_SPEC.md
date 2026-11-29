@@ -497,3 +497,7 @@ EP48 located under E48 (music-note index badge), episodes/podbean-c21100b150d116
 - Updated the homepage 1599 door destination from `fall-blog/post-script.html` to `fall-blog/index.html`; the existing four-digit dialog remains unchanged.
 - GitHub commits: review 782063aea5054d57fba41c9df732c5ce68c507c4; index a37db4247d5c2396621b072e2fa5d77a2e3c14df; homepage f5f52f745b3488d5ea6ee7c543b839e05b25eecf.
 - Source readback verification required; live GitHub Pages deployment and browser visual QA not yet confirmed. The code is client-side only and is NOT genuine access control.
+
+
+### EP55–58 structural recheck — 29 November 2026
+All four indexed episode HTML files contain essays, named transcript turns and results/album discussion sections. Repository structural counts (turns / paragraphs over 120 words / maximum paragraph words): EP55 130/18/150; EP56 199/1/124; EP57 159/9/396; EP58 124/16/274. Opening samples show sentence-sense and speaker-boundary issues, particularly EP57–58. Counts are review flags, not automatic failures. EP56 has the fewest long paragraphs, not a full quality pass. No episode HTML changes in this recheck; audio, full editorial read and live visual QA remain outstanding. EP55 remains the latest completed targeted repair batch; EP56–58 still pending targeted repairs. No new Bible approvals. New production remains paused.
