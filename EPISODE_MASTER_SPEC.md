@@ -431,3 +431,7 @@ Contextual opening repairs only, including absent Ezra in EP12 and guest Martin 
 ### EP16–20 targeted attribution batch
 
 EP16 6 edits (328b6ddb5dd7c664159b784b7eb1a309a95b0cf1); EP17 2 (f57b31a09e5b56a805d2767b7904b6b00ac8fc16); EP18 1 (8ab512ddb0a982e6db8ba0349cbb4fb1d8b9584d); EP19 10 (21d5612304390337b179b6a3cc7006404ca91685); EP20 6 (91eaddc1b042b9786c9dce85ac3573814b885402). Exact readback verified except EP19, where targeted label recheck returned true. Mixed voices within blocks remain; contextual labels only, not audio verified. EP18 spoken episode number discrepancy requires source check. All NOT APPROVED; live rendering and full audit outstanding. Next EP21–25.
+
+
+### Retrospective transcript audit checkpoint — EP21–25 (29 November 2026)
+The transcript container discovery failure was resolved: use per-episode `id="epNN-transcript"` sections and `epNN-turn` / `epNN-speaker` / `epNN-time` markup, not legacy `id="transcript"`. Four targeted contextual opening fixes in EP21, EP22, EP24 and EP25 were committed and exact-readback verified; EP23 has 112 timestamped blocks with no speaker attribution and remains untouched. None of EP21–25 has had a full sentence-level audit or audio-verified attribution and **none is Bible approved**. See TRANSCRIPT_AUDIT_REGISTER.md for exact commit SHAs and outstanding requirements. Keep new episode production paused.
