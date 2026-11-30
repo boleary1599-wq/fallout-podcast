@@ -168,3 +168,6 @@ EP58 batch 1 source comparison completed through crossing turn ending 17:09 usin
 
 
 EP58 batch 2: source inspected 19:02–32:44 including crossing discussion. 23 wording rules and 2 speaker boundary changes committed (ab5d1e9e36a9281f0905ebc3491a099746252eeb), exact readback verified. Remaining garbled wording, paragraphing and audio attribution outstanding; any unmatched proposed boundary remains open. Essay/results unchanged. Provisional editorial repair only.
+
+
+EP58 batch 3 (30:13–44:13): 34 matched wording corrections and reconstructed Tim/Ezra review boundaries, music marker, Alastair opening and voting turns. User explicitly requested best contextual speaker guesses. Commit c84c58cc11c93600a2154abe78fd4ed8e1d6df31; exact repository readback verified. Reconstruction remains provisional; uncertain wording and audio attribution not verified. Essay/results unchanged.
