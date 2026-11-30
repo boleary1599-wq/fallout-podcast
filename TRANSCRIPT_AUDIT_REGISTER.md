@@ -165,3 +165,6 @@ EP58 second pass batch 1 (00:00–15:00, including crossing turn at 14:51): 35 d
 
 
 EP58 batch 1 source comparison completed through crossing turn ending 17:09 using transcripts/ep058.txt. 3/3 approved boundary reconstructions applied and verified (7233321a5dcfa1fa7a91e36e80a436730890e615). Speaker identities inferred, not audio verified. Remaining garbled phrases and audio QA outstanding. Next: batch 2, 17:09–30:00. Essay/results unchanged.
+
+
+EP58 batch 2: source inspected 19:02–32:44 including crossing discussion. 23 wording rules and 2 speaker boundary changes committed (ab5d1e9e36a9281f0905ebc3491a099746252eeb), exact readback verified. Remaining garbled wording, paragraphing and audio attribution outstanding; any unmatched proposed boundary remains open. Essay/results unchanged. Provisional editorial repair only.
