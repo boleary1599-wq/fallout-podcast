@@ -536,3 +536,6 @@ Use approximately 15-minute batches rather than attempting an entire long transc
 
 
 EP58 second pass batch 1 (00:00–15:00, including crossing turn at 14:51): 35 distinct replacement rules applied; commit 52c9ef8dbd65848a0e5efb3918d6631b65c38705, exact readback verified. Recognition and punctuation improvements only; original timestamped source/audio not independently checked in this pass, unresolved speaker boundaries and garbled phrases remain, so batch is provisional, not fully approved. Essay/results unchanged. Next: resolve batch 1 source and speaker checks before full signoff.
+
+
+EP58 batch 1 source comparison completed through crossing turn ending 17:09 using transcripts/ep058.txt. 3/3 approved boundary reconstructions applied and verified (7233321a5dcfa1fa7a91e36e80a436730890e615). Speaker identities inferred, not audio verified. Remaining garbled phrases and audio QA outstanding. Next: batch 2, 17:09–30:00. Essay/results unchanged.
