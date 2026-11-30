@@ -545,3 +545,7 @@ EP58 batch 2: source inspected 19:02–32:44 including crossing discussion. 23 w
 
 
 EP58 batch 3 (30:13–44:13): 34 matched wording corrections and reconstructed Tim/Ezra review boundaries, music marker, Alastair opening and voting turns. User explicitly requested best contextual speaker guesses. Commit c84c58cc11c93600a2154abe78fd4ed8e1d6df31; exact repository readback verified. Reconstruction remains provisional; uncertain wording and audio attribution not verified. Essay/results unchanged.
+
+
+### Christmas special — 1 December 2026
+Reading booklet archived in ChatGPT File Library: `FALLOUT_A_Spooky_Christmas_Selected_Readings(1).docx` (stable Library ID `libfile_80aca3e12df4819190240b03a917b725`). Nine original-text extracts: Arthur Machen, The Great God Pan; H. P. Lovecraft, The Festival; M. R. James, The Ash-tree. Approximately 500 words each. Prospective participants: DB, Al, Brendan, Zaz, Emma, Hary, Steve, Mac7 (spelling as supplied). Do not assign readers yet. Final editorial review, music and running order remain open. The Library reference is a retrieval locator, not a public download URL.
