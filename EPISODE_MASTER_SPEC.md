@@ -549,3 +549,13 @@ EP58 batch 3 (30:13–44:13): 34 matched wording corrections and reconstructed T
 
 ### Christmas special — 1 December 2026
 Reading booklet archived in ChatGPT File Library: `FALLOUT_A_Spooky_Christmas_Selected_Readings(1).docx` (stable Library ID `libfile_80aca3e12df4819190240b03a917b725`). Nine original-text extracts: Arthur Machen, The Great God Pan; H. P. Lovecraft, The Festival; M. R. James, The Ash-tree. Approximately 500 words each. Prospective participants: DB, Al, Brendan, Zaz, Emma, Hary, Steve, Mac7 (spelling as supplied). Do not assign readers yet. Final editorial review, music and running order remain open. The Library reference is a retrieval locator, not a public download URL.
+
+
+## Homepage stylesheet consolidation — 3 December 2026
+
+- Audited the live-source homepage implementation in `index.html` and its inherited `styles.css` rules before editing. The homepage had **14 separate inline style blocks** (approximately 21.2 KB), including multiple successive manifesto layout/typography overrides, redundant Patreon rules, and orphaned CASH/sticker styling whose corresponding sticker markup is absent.
+- Created `homepage.css` as the single homepage-specific stylesheet and linked it after `styles.css`. Moved the active contrast repair, hero/manifesto layout, descending manifesto type scale and alternating colours, responsive adjustments, top-right Patreon callout and secret-results-door styling into that file. Removed obsolete unused sticker/CASH styling and superseded manifesto rules.
+- Preserved homepage copy, image references, archive markup, series filters, search, random-episode behaviour, Patreon destination, secret results link and Fall Blog door. No episode pages or shared episode CSS were changed.
+- Commits: `homepage.css` ee34738744c70a8525f8072233f753329eea99be; `index.html` 97acbc441b8f933baf4846d1b08d1523c76eb3e9.
+- Repository readback verification: linked stylesheet present; zero inline style blocks remain in the document head; key homepage copy and interactive destinations remain; consolidated CSS includes responsive manifesto rules and secret door. Original inline CSS 21,195 characters; new stylesheet approximately 6,493 characters.
+- **Status: source consolidation verified; visual QA NOT YET VERIFIED.** The public GitHub Pages URL could not be rendered by the available browser retrieval, so no claim is made about desktop/mobile appearance or deployed cache. Next: obtain a real browser screenshot/visual check at desktop and mobile sizes, then make any evidence-based corrections. After that, audit homepage interactions (series filters, search, random episode, Patreon and Fall Blog door).
