@@ -591,3 +591,7 @@ whisper.cpp 1.9.6, Apple M1 Metal verified, small.en-q5_1, four threads, beam/be
 
 ### EP58 Base English benchmark — 4 December 2026
 Apple M1 Metal, ggml-base.en.bin, four threads, beam/best-of 1, full 5082.1s episode. Wall time 255.98s (4:15.98), PASS five-minute ceiling by 44.02s; 33.9% faster than Small benchmark. TXT/SRT save reported. Accuracy NOT approved: obvious proper-name errors and repeated music transcription; compare against Small before adopting. Next: test Small with VAD or other speed optimisation while preserving dialogue coverage; retain Base as speed-qualified candidate.
+
+
+### EP58 benchmark — 4 December 2026
+whisper.cpp Metal, Apple M1, small.en Q5_1, 4 threads, greedy, Silero VAD: 5082.1 seconds audio in 385.39 seconds wall time; TXT/SRT saved. Failed 300-second ceiling. Quality not approved; remaining recognition errors and VAD coverage require audit. Next candidate: base.en Q5_1 with same settings; compare speed and fidelity before adoption.
