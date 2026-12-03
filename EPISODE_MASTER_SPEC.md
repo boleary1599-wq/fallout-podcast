@@ -587,3 +587,7 @@ User requires transcription to take no more than five minutes per complete episo
 
 ### EP58 accelerated benchmark — 4 December 2026
 whisper.cpp 1.9.6, Apple M1 Metal verified, small.en-q5_1, four threads, beam/best-of 1: 5082.1 seconds audio, 387.06 seconds wall time (6:27.06), SRT/TXT saved. FAIL five-minute ceiling by 87.06 seconds. Decode 245.30s, encode 78.26s. Raw output has recognition errors; quality not approved. Next candidate: base.en with identical settings, benchmark full episode and compare against small output; do not adopt if quality fails. Preserve both outputs.
+
+
+### EP58 Base English benchmark — 4 December 2026
+Apple M1 Metal, ggml-base.en.bin, four threads, beam/best-of 1, full 5082.1s episode. Wall time 255.98s (4:15.98), PASS five-minute ceiling by 44.02s; 33.9% faster than Small benchmark. TXT/SRT save reported. Accuracy NOT approved: obvious proper-name errors and repeated music transcription; compare against Small before adopting. Next: test Small with VAD or other speed optimisation while preserving dialogue coverage; retain Base as speed-qualified candidate.
