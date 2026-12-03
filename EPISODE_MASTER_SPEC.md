@@ -595,3 +595,7 @@ Apple M1 Metal, ggml-base.en.bin, four threads, beam/best-of 1, full 5082.1s epi
 
 ### EP58 benchmark — 4 December 2026
 whisper.cpp Metal, Apple M1, small.en Q5_1, 4 threads, greedy, Silero VAD: 5082.1 seconds audio in 385.39 seconds wall time; TXT/SRT saved. Failed 300-second ceiling. Quality not approved; remaining recognition errors and VAD coverage require audit. Next candidate: base.en Q5_1 with same settings; compare speed and fidelity before adoption.
+
+
+### EP58 comparative transcript screening — 4 December 2026
+Inspected uploaded SRT outputs: Small 1291 cues, Base 1531, Small VAD 720, Base VAD 939, Medium opening 46. Both VAD outputs begin at 10.24s and omit 'Hello and' compared with non-VAD outputs. Base non-VAD is the provisional speed-qualified default (255.98s), subject to mandatory editorial Paragraph Sense Gate. Base VAD runtime unconfirmed. All engines show recognition errors; no transcript approved for publication. Retain alternate outputs as EP58 cross-check evidence. Next: automate Base non-VAD and resume 00:00–05:00 editorial audit. Audio verification remains necessary for unresolved wording.
