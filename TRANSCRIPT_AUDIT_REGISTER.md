@@ -171,3 +171,7 @@ EP58 batch 2: source inspected 19:02–32:44 including crossing discussion. 23 w
 
 
 EP58 batch 3 (30:13–44:13): 34 matched wording corrections and reconstructed Tim/Ezra review boundaries, music marker, Alastair opening and voting turns. User explicitly requested best contextual speaker guesses. Commit c84c58cc11c93600a2154abe78fd4ed8e1d6df31; exact repository readback verified. Reconstruction remains provisional; uncertain wording and audio attribution not verified. Essay/results unchanged.
+
+
+### EP58 second-pass batch 4 — 3 December 2026
+44:13–60:50 completed against `transcripts/ep058.txt`, including the crossing dialogue from 59:02 through the 60:50 handoff. 45 timestamped transcript turns/segments reworked. Clear recognition/punctuation fixes, paragraph continuity and contextual speaker splits applied, especially the Phil/Brendan/Ezra exchange at 56:20–57:22 and the Alastair/Brendan dialogue from 59:02. Unrecoverable poetic wording/crowd reference retained as [unclear] rather than guessed. Commit 381804abcaadabeaefe2de66a8a02966041e9273; exact readback SHA ed582d355b0742617d8a14a9b05bfd639283f7b2; balanced HTML paragraph/turn tags verified; preceding 44:02 turn and following 61:02 Ezra turn preserved. Contextual ASR reconstruction only; no audio verification and no full EP58 approval. Next batch 5: 60:50–75:00 (assign crossing turns by their start time).
