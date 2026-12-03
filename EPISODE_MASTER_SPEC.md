@@ -583,3 +583,7 @@ Applies to every episode, including retrospective repairs. Work in approximately
 
 ## Mandatory transcription speed ceiling — 4 December 2026
 User requires transcription to take no more than five minutes per complete episode (not per five-minute excerpt). Reject slower engines/configurations for the routine pipeline. Benchmark actual wall-clock runtime on a full representative episode on the Mac before adoption; do not claim the target is achieved without measurement. Prefer free local Apple Silicon-accelerated inference; CPU Whisper Medium is not the default. Existing CLI installation succeeded, but Medium runtime is unacceptable to the user. No paid credits. Preserve the Paragraph Sense Gate and source fidelity; if speed and quality cannot both be met, report the blocker rather than silently relaxing either. Next: benchmark an accelerated engine before building permanent automation.
+
+
+### EP58 accelerated benchmark — 4 December 2026
+whisper.cpp 1.9.6, Apple M1 Metal verified, small.en-q5_1, four threads, beam/best-of 1: 5082.1 seconds audio, 387.06 seconds wall time (6:27.06), SRT/TXT saved. FAIL five-minute ceiling by 87.06 seconds. Decode 245.30s, encode 78.26s. Raw output has recognition errors; quality not approved. Next candidate: base.en with identical settings, benchmark full episode and compare against small output; do not adopt if quality fails. Preserve both outputs.
