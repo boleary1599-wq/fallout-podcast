@@ -609,3 +609,11 @@ Compared original ASR, Base and Small against published four turns. Corrected op
 
 ### EP58 10–30 minute targeted repair — 4 December 2026
 47 contextual text replacements across the 10:24–29:02 turns, commit 0111835414acdb2fa3ddfab7923da644d8a4d70c exact readback verified. Corrected album/name references and obvious malformed phrases; marked unrecoverable fragments. This was a targeted published-text screening, NOT a completed source-comparison Paragraph Sense Gate: alternate ASR and audio not rechecked in this pass, some replacements contextual guesses and omissions require source reconciliation. Essay/results unchanged. Next targeted batch 30–50; full source fidelity audit remains required for 10–30. No final approval.
+
+
+## OUT/OFF — Blur extracurricular chronology checkpoint (4 December 2026)
+- Working reference: https://docs.google.com/document/d/1be38jPXiVUsj3Kcv8lJrt9ze-C_QjeI0MQcvupDYDns/edit
+- Keep January 2017–4 December 2026 as one continuous era, with year headings and A (Albarn), B (Blur), C (Coxon), D (Rowntree), J (James) codes.
+- Credit-level audit added guest, production and session work; distinguish new performances from legacy composition credits and recording dates from release dates.
+- Repaired malformed paragraphs and duplicate entries after connector index errors; read back the complete main chronology and confirmed all ten year headings and restored reunion entries. Source register retained. Good enough for podcast preparation, not an exhaustive sessionography. Legacy tabs and strict within-year ordering remain outside this verification.
+- Next: only targeted evidence-led checks of missing credits or episode preparation; do not restart the chronology. Use native paragraph indexes, not exported-text offsets, for future edits.
