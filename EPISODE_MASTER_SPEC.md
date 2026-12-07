@@ -627,3 +627,11 @@ Compared original ASR, Base and Small against published four turns. Corrected op
 - Host role: Brendan does not take a full reading. At the start of each story he reads approximately the first 50 words of that story as the opening, then says: “We are the F.A.L.L.O.U.T. Readers, and this is [story title], by [author].” These are story openings, not newly written plot introductions. The separate “Introductions & Hot Takes” segment belongs at the very top of the running order, not before each story.
 - Provisional staggered running order: opening “Introductions & Hot Takes”; Act I *The Great God Pan* readers Al, Zaz, DB, then music selections (two songs each) from Steve, Mac7, MES; Act II *The Festival* readers Emma, Jess, Hary, then two songs each from Al, Zaz, DB; Act III *The Ash-tree* readers Steve, Mac7, MES, then two songs each from Emma, Jess, Hary. This deliberately schedules each trio’s songs before their reading contribution, avoiding any reader having to read and then immediately play their songs. Brendan hosts throughout.
 - Outstanding: reconcile and inspect all interior pages against this canonical running order, ensure reader labels and three opening extracts are correctly placed, check all 18 song slots and the enlarged running-order typography, then update this checkpoint with the verified final manuscript link. Do not claim full manuscript/Bible completion until those checks pass.
+
+
+## Production Studio checkpoint (8 December 2026)
+
+- R1 verified on the Mac. FFmpeg decoded the original episode 190 recording through 1:12:25.899. A SHA-256 comparison confirmed the source was unchanged.
+- The local review export runs 1:08:25.748. Sample accounting identified 535 shortened low-level gaps and 4:00.151 removed. The stereo MP3 is 192 kbps, −16.27 LUFS integrated and −1.73 dBTP. The source was decoded through the end. Editorial listening and final approval remain open.
+- M4A, WAV and MP3 processing passed local fixture tests, including intro and outro insertion with test audio. The browser played a processed fixture. The authentic episode theme assets still need confirmation, so the episode 190 MP3 is for review.
+- Podbean, Patreon, the website and the release archive have not been updated. Publication requires explicit approval of the finished materials and verification at each destination.
