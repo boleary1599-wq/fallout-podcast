@@ -284,3 +284,6 @@ R5 draft save failed because fetching a nonexistent draft path threw a 404 befor
 
 ### EP60 R6 retry — revised essay recovered
 Revised full essay saved at drafts/ep060-essay.md, 1805 whitespace-delimited words including headings; exact readback verified. Four thematic sections, no song=section. Added rhythmic analysis, theatrical mechanics, Hanley comparison and differentiated collaboration modes. Provisional GLC 91/100; track spelling and independent source/audio checks outstanding. Commit f0507a164fcd6e763c0e8bce20b4969581741510. Not published or user-approved.
+
+### EP60 R7 — literary polish
+Essay drafts/ep060-essay.md, 1910 words including headings, four thematic sections. Added source-grounded football/jousting passage (30:56–33:40), sharpened Oval/dub comparisons, tightened repeated formulations and italicised works. Exact readback true; commit 9b8be55782926413c1db5cfb92690b45afa9ab1f. Editorial GLC 94/100 provisional; exact release titles and audio not independently verified. User approval pending. No page changes.
