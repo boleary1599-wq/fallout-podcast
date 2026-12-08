@@ -646,3 +646,37 @@ Working title: The Enemy of Everybody. Thesis: opposition as creative method and
 - Full approved prose inserted into episodes/podbean-03fad333722401.html; 1924 words, 24 paragraphs, no song sections or host references. Word count within Bible range.
 - Page commit 24e3798a9c273bbabf3c933938f92db1539bbf64; exact source readback passed.
 - Original notes, audio, results and transcript placeholder retained. Live deployment, artwork and readable transcript still outstanding; no full release pass claimed.
+
+
+## Production, Publishing & Promotion — approved 9 December 2026
+Canonical 22-step development scope; approval of specification is not implementation acceptance. Preserve existing website standards and the Podcast Blurb Bible.
+
+### Phase 1 — Production
+1. Import raw recording from Documents.
+2. Convert audio to required format.
+3. Truncate unnecessary silences while retaining natural conversational flow.
+4. Balance speakers and music.
+5. Apply compression and limiting.
+6. Add F.A.L.L.O.U.T. intro and outro.
+7. Export complete MP3.
+8. Verify audio quality and full duration.
+
+### Phase 2 — Editorial and publishing
+9. Transcribe episode.
+10. Write episode title and blurb using established house style.
+11. Create episode cover using the next Fall release in chronological sequence from the previous episode's cover, not necessarily the current episode subject. Verify sequence before generating artwork.
+12. Assemble audio, blurb and artwork for user approval.
+13. Publish to Podbean.
+14. Publish to Patreon.
+15. Verify publication and retrieve live episode links.
+
+### Phase 3 — Promotion
+16. Generate platform-specific promotional copy.
+17. Post to relevant Facebook groups, respecting group rules.
+18. Post to X.
+19. Post to Bluesky (BS).
+20. Post to Threads.
+21. Include cover artwork and live episode link.
+22. Verify successful posts and log failures.
+
+Goal: user supplies recording, reviews finished package and approves; automate remaining work wherever permissions allow. Prefer local processing without additional subscription costs. Previous audio test had excessive silences and truncated output around 45 minutes; full-length processing, quality and automated publication/promotion remain unverified. No publication is authorized by approval of this specification alone.
