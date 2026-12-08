@@ -98,3 +98,7 @@ Before uploading, verify the Podbean dashboard shows O.U.T/O.F.F. and the expect
 
 - [Threads](https://www.threads.com/@oleary1599/post/DgsE5aLH0Yk), [X](https://x.com/falloutpodcast1/status/2130294388744171717) and [Bluesky](https://bsky.app/profile/falloutpodcast.bsky.social/post/3n45y3cf4ok25) were verified live.
 - Facebook shares were submitted in Agents of The Fall, The Fall – an album a day, Mark E. Smith & The Fall: It’s not Repetition, it’s Discipline, The Fall, The Mighty Fall, and New Wave & Post Punk Review. The Mark E. Smith Tribute Page submission was last seen pending admin approval. FallNet was paused.
+
+### EP190 website draft
+
+The local `outputs/190-website-draft.html` combines the approved blurb, cover, 1:08:43.931 release audio, ten chapter entries, public Podbean link and timestamped Whisper source. Local checks verified the asset references, episode links, chapter count and decoded audio duration. The public archive page and index update are pending the Master Episode Specification's editorial transcript review, critical essay and confirmed matchup results.
