@@ -290,3 +290,6 @@ Essay drafts/ep060-essay.md, 1910 words including headings, four thematic sectio
 
 ### EP60 R8 — page construction and factual checks
 Page commit bb0536071c7d88526414785017e586bd14a99edd; exact readback true. Draft corrected and verified true. Official Von Südenfed tracklist https://vonsudenfed.bandcamp.com/album/tromatic-reflexxions confirms Chicken Yiamas, That Sound Wiped, Jbak Lois Lane. Peel register https://peel.fandom.com/wiki/Mark_E._Smith supports Enigramatic Dream, Heads of Dead Surfers, Fistful of Credits. Second playoff loser segment title remains provisional. EP59 layout reused, original notes/audio/listing preserved, raw transcript linked, four results and automatic qualifier inserted. Readable transcript, live rendering, user essay approval and audio checks pending. Working page only, not final Bible acceptance.
+
+### EP60 R9 — working transcript installation
+1449 source entries through 102:59 grouped into 89 reading passages, all wording preserved apart from whitespace and HTML escaping. 37 post-signoff entries retained in raw source and disclosed. Passage boundaries are not speaker turns; no invented attribution. Page commit bb32be53d0cbf63c0ed1cbf0817922bcd184e928, exact readback true. Essay and results unchanged. Full contextual copyedit, speaker identification and live inspection outstanding; not Bible-standard transcript.
