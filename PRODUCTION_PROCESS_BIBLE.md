@@ -19,3 +19,47 @@
 ## Episode 190 checkpoint
 
 Twelve speech windows in the latest review export measured −19.6 to −16.2 LUFS. The opening exchange at 00:10 was the quietest at −19.6 LUFS, and two later windows measured −16.2 LUFS. This flags the opening for listening review. The loudest sampled speech peaks were −1.9 dBTP. The episode-wide measurement was −16.26 LUFS and −1.66 dBTP. This check did not change the audio.
+
+## EP190 production record — Four Songs and a Cake!
+
+Banked on 8 December 2026. The audio, blurb and cover were accepted in the local preview. This record identifies the files to use for the release; the episode has yet to be published.
+
+### 1. Find and protect the source
+
+- Original recording is `fall 190 lee kicker.m4a` in Documents/Zoom. FFmpeg decoded it through 1:12:25.899. Use the original recording for every new audio pass and write to a fresh output. Record the source SHA-256 before work and check it again after rendering. The original and theme collection both passed readback.
+- The studio suggests compatible recordings with “fall” in their filenames. Check the episode number and keyword before picking a source. M4A, WAV and MP3 imports have been tested. Preserve enough information to identify the original if similar copies exist.
+
+### 2. Edit the conversation, music and theme
+
+- Decode to 48 kHz stereo PCM. Detect conversation gaps of at least 0.32 seconds below −45 dBFS. Preserve about 0.2 seconds of each detected gap. For EP190 this shortened 535 gaps. Keep a sample-counted record of removed time and check it against the decoded export.
+- Review the specific song playback passages separately. Measure each clip against nearby speech before making any level changes. The revised EP190 music windows measured −14.4 to −13.5 LUFS and were already above nearby speech, so no song boost was applied. For track skips, inspect near-silence on the review timeline and cut only the verified breaks. EP190 uses the 13 breaks logged in `work/190-music-gaps.json`; the timestamps are relative to the edited body before the ten-second intro. Each break was shortened to about 35 ms. This removed 1.816 seconds. The final music-window rescan found no quiet interval of 100 ms or longer below −56 dBFS. Do not apply this tighter setting across conversation or indiscriminately to music.
+- The studio uses FFmpeg dynamic leveling and a 3:1 compressor, followed by limiting and two-pass loudness normalization. Recheck quiet replies and voice changes on the decoded MP3 at a fixed playback volume, using the speech-level check above. On EP190, 12 sampled speech windows measured −19.6 to −16.2 LUFS. The opening exchange at 00:10 was quietest and was flagged; the accepted cut retains that opening level.
+- The source theme collection is `fixed fallout all themes (online-audio-converter.com).mp3` in Downloads. Reserve a different uninterrupted ten-second selection for each new episode and retain it on reprocessing. The studio keeps that selection in `work/theme-selections.sqlite3`. EP190 uses **35:00–35:10** at both ends. The selected music was faded in and out, and both ends of the export were matched back to the source excerpt.
+- Final decoded master runs **1:08:43.931** at **192 kbps stereo, −16.26 LUFS integrated and −1.66 dBTP**. Total time removed from the original body was 4:01.967; the intro and outro add 20 seconds. Decode and seek near the end so a cut-off or missing sign-off cannot pass solely on the basis of a filename or a loudness reading.
+
+### 3. Prepare the transcript and blurb
+
+- Transcribe the episode locally with Whisper Small EN. Keep its raw timestamped output, then update timings to match the actual review export. For EP190, the cues and chapter markers were shifted by the ten-second intro and adjusted for the 13 music cuts. The final review SRT has 1,592 cues, beginning at 00:10 and ending with the sign-off at 1:08:33.304. This is the machine transcript. Website speaker attribution and editorial cleanup follow the Master Episode Specification.
+- Use the [Podcast Blurb Bible](https://docs.google.com/document/d/1b503rt3VY-al7OxoLhG5N6GkqdPeAmARxbpI1PdIduo/edit). Use the EP189 structure: “T’neet!!”, bold matchups up front, the guest or quiz afterwards, then the usual sign-off. Give each matchup one short paragraph with specific details the recording supports. EP190 uses the feedback and The Tube, the Stirling Albion or Burnley exchange, and Lee’s cake quiz. Keep the show’s own humour, opinions and the occasional earned exaggeration. A plain transcript report loses the voice; generic hype and invented punchlines lose the trust. Read the copy aloud as the final GLC.
+- Put the approved blurb **directly below the player** in the local preview. Keep the [Patreon link](https://www.patreon.com/c/FALLOUTPODCAST238) with the wording “Cash for questions on Patreon!” before the sign-off. The accepted copy is the HTML blurb in `190-site-preview.html`. The show-notes Markdown predates the final blurb revision and remains useful for the chapter timings.
+
+### 4. Make and verify the cover
+
+- Continue the Fall sleeve-parody series. Confirm the sleeve to use with the user and work from the supplied original cover or crop. Keep the original sleeve’s visual structure, title placement, paper texture and balance between light pen and heavy ink. EP190 uses *Hex Enduction Hour* as the visual reference.
+- Use the show’s own character artwork as the identity reference. Al is the pink-faced, bald figure with square glasses. The other visual cues used here are spiky hair, headphones and the tilted beret. The approved inset combines the four hints into one thin, branching rune inside the small pale disc in the original upper-right position. The olive-green triangular surround remains; the loose pencil scratches between the quotes were removed.
+- Use checked fragments from the episode to supply the sleeve writing. EP190 keeps the green F.A.L.L.O.U.T. PODCAST headline, **(2hr?) (3h?) (4??)** at the top and **HAVE A BLEEDING GUESS** in heavy ink as a sleeve reference. The final changes removed the banter line and used “My peculiar brand of ignorance” and “Close your eyes, you wouldn’t notice a difference.” Keep successive drafts as separate files and switch the preview to the selected one only after checking the image, spelling and link.
+- The accepted PNG is **1254 × 1254 px**. The preview shows it below the blurb, at its natural square aspect ratio. Keep the preview, its MP3 and its PNG in the same directory so the relative references resolve.
+
+### 5. Identify the accepted files and release status
+
+The accepted local files are in the Episode 190 chat workspace’s `outputs/` directory. Match these hashes if several revisions are present.
+
+| Role | Filename | SHA-256 |
+| --- | --- | --- |
+| Approved audio | `190-music-checked.mp3` | `d668a756ac59a5d504d201fd49d2d89a075057925c3b9326b1c4ec40e8b228c0` |
+| Synced machine transcript | `190-transcript-music-checked.srt` | `83e64b4e1c9452874254bbe902a7436f12fbf70d9936fd7053d63251845c9d61` |
+| Sync and chapter notes | `190-show-notes-music-checked.md` | `e5f0b27f0d38e10574e593877154bae67b58d49958237a391cbf5b425ae21044` |
+| Approved artwork | `190-cover-hex-combined-rune-v2.png` | `4839c43d6e14667107e92a38c4c2f3c834f35c4cb7ae62b96878ac8e574ef40e` |
+| Local audio, approved blurb and artwork preview | `190-site-preview.html` | `3f5ecbaf40d81b441674e05b9cdca1d3b67fd868dc115898d5c8b5b7ba1f0efb` |
+
+Banking identifies the accepted local package. Podbean, Patreon and the live website have not been published or updated for EP190. A verified public audio URL, the publishing integrations and the site’s editorial release checks remain outstanding. Wait for explicit release approval and verify each public destination before closing the publication archive.
