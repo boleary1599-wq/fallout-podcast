@@ -2,13 +2,41 @@
 
 ## Episode workflow
 
-1. Find the original recording in Documents/Zoom by its episode number and keywords. Accept M4A, WAV or MP3. Decode through the end, record the source duration and checksum, and keep the original read-only.
-2. Shorten detected gaps in conversation to about 200 ms. Review the song excerpts for dead air from skips and tighten verified near-silent breaks without clipping musical attacks or tails. Compare music levels with nearby speech.
-3. Balance the voices, then compress and limit the mix. Use the original theme collection to select an unused ten-second excerpt for the intro and outro. Keep the selection on reprocessing.
-4. Export 192 kbps stereo MP3 targeting −16 LUFS integrated and no peaks above −1 dBTP. Verify the decoded export duration against the edit and check playback near the end.
-5. Generate a local Whisper Small EN transcript and draft the episode description, show notes and chapters. Keep timings aligned to the actual review export. Follow the [Master Episode Specification](EPISODE_MASTER_SPEC.md) for website editorial material.
-6. Review the final audio, transcript and copy. Wait for explicit approval before publishing to Podbean or Patreon or updating the website.
-7. Verify the published destinations and archive the approved MP3, transcript, notes and publication links. The publishing integrations are pending.
+### Find, edit and verify the audio
+
+1. Find the original in Documents/Zoom by episode number and keywords. Accept M4A, WAV or MP3.
+2. Record the source path, duration and checksum. Keep the original read-only.
+3. Decode the source through the end. Work from the original rather than any previous export.
+4. Shorten detected conversational gaps to around 200 ms. Listen across edits for clipped words.
+5. Tighten near-silent skips within song excerpts. Preserve attacks and tails.
+6. Compare music levels against nearby speech. Listen to comparable speech turns at a fixed volume and adjust hard-to-hear presenters.
+7. Choose fresh ten-second cuts from the existing Fall themes for the intro and outro. Record the offsets and reuse them if the episode is reprocessed.
+8. Compress, limit and normalize. Export a 192 kbps stereo MP3 targeting −16 LUFS integrated and a −1 dBTP ceiling.
+9. Decode the exported MP3. Check its loudness, true peak, and duration against the edit. Listen near the end and confirm the closing exchange and outro are there.
+
+### Write the episode and make the cover
+
+10. Run local Whisper Small EN on the final edit. Keep transcript timestamps aligned to the audio.
+11. Pull out the matchups, memorable exchanges and quotes. Write the title, blurb, show notes and chapters. Put the Patreon link in the blurb. Follow the [Master Episode Specification](EPISODE_MASTER_SPEC.md) for website editorial material.
+12. Put the audio and blurb in the local review preview.
+13. Pick the Fall sleeve reference with the producer. Iterate on the cover lettering, artwork and quotes together, then add the accepted cover to the preview.
+14. Prepare the Podbean cover variant as a square JPG or PNG, 1400–2048 pixels per side and under 2 MB.
+
+### Draft, approve and launch
+
+15. Check the existing browser sessions for Podbean, Facebook, Threads, X and Bluesky. Reuse the signed-in sessions and verify the posting identity before composing. A Chrome login and a Codex side-panel login can be separate. Ask the producer to sign in only if a session expires, is signed out or the platform requests verification.
+16. Verify the Podbean dashboard is O.U.T/O.F.F. and shows the expected episode history. Use OUTOFFPOD, whose login address has no dot before the numerical suffix.
+17. Upload the approved MP3, title, expanded blurb and cover. Save as a draft. Reopen it and check the filename, title, image and full blurb, including the Patreon link.
+18. Wait for explicit launch approval. Publish to the approved destinations only.
+19. Open the public Podbean episode. Verify the title, cover, blurb and link. Start playback and verify the expected runtime.
+
+### Share and archive
+
+20. Prepare the social caption with the full episode title on the first line so it appears before “See more.” Follow it with the matchups and a short hook.
+21. Paste the direct public episode URL and wait for the platform’s link card. Check that the card shows the correct episode title and cover where supported.
+22. Share to the requested Facebook groups and social accounts. Check group rules and existing posts before submission. Keep admin-pending submissions distinct from live posts.
+23. Open each published post and record the permalink or the reason publication is pending.
+24. Archive the approved MP3, transcript, show notes, artwork and publication links. Update this Bible with verified changes.
 
 ## Speech-level check before approval
 
@@ -65,3 +93,8 @@ The accepted local files are in the Episode 190 chat workspace’s `outputs/` di
 The accepted local package was banked. On 8 December 2026, EP190 was saved as a draft in the O.U.T/O.F.F. Podbean channel. The saved form shows the title **F.A.L.L.O.U.T. PODCAST EP190 — Four Songs and a Cake!**, the full `190-music-checked.mp3`, and the expanded blurb from `190-site-preview-expanded-blurb.html`, including the two matchup headings, Lee’s cake quiz and the Patreon link. The approved cover was resized and exported as `190-cover-podbean-1600.jpg` to fit Podbean’s 2 MB image limit.
 
 Before uploading, verify the Podbean dashboard shows O.U.T/O.F.F. and the expected episode history. A similarly named channel can appear in a separate session. Use the OUTOFFPOD sign-in address with no dot before the numerical suffix. Save the episode as a draft and reopen it to verify the media and description. EP190 was published to Podbean on 8 December 2026 after explicit approval. The [public episode page](https://falloutpodcast3557.podbean.com/e/fallout-podcast-ep190-%e2%80%94-four-songs-and-a-cake/) showed the episode title, artwork, full blurb and Patreon link. The public audio player started and showed 0:01 elapsed with 1:08:42 remaining. The approved local MP3 listed above is the archived release master.
+
+### EP190 social distribution
+
+- [Threads](https://www.threads.com/@oleary1599/post/DgsE5aLH0Yk), [X](https://x.com/falloutpodcast1/status/2130294388744171717) and [Bluesky](https://bsky.app/profile/falloutpodcast.bsky.social/post/3n45y3cf4ok25) were verified live.
+- Facebook shares were submitted in Agents of The Fall, The Fall – an album a day, Mark E. Smith & The Fall: It’s not Repetition, it’s Discipline, The Fall, The Mighty Fall, and New Wave & Post Punk Review. The Mark E. Smith Tribute Page submission was last seen pending admin approval. FallNet was paused.
