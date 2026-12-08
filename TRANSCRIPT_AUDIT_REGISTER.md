@@ -214,3 +214,6 @@ Split 5 contextual blocks at sentence boundaries, applied 9 contextual recogniti
 
 ### EP59 — R6 coverage extension (9 December 2026)
 Added 396 source chunks from 15:06–29:59 in 19 contextual blocks, 21 targeted recognition corrections. Recording excerpts identified, raw uncertain wording retained; mixed labels and paragraph punctuation remain provisional. Page commit 9839c908fe27979b12270c6504b1ac7a1262c379; exact readback passed. Approved essay and original source preserved. Next 30:00–45:00. No audio/visual verification or Bible approval.
+
+### EP59 — R7 coverage extension (9 December 2026)
+Added 385 source chunks from 30:01–44:59 in 27 contextual blocks, 24 recognition corrections. First vote and Gross Chapel / Black Monk discussion included; recording excerpts distinguished. Mixed labels, uncertain phrases and punctuation remain provisional. Page commit 7a2cf155714dafd772c6d03f2225e2e0f3826d1b; exact readback passed. Approved essay and original source preserved. Next 45:00–60:00. No audio/visual verification or Bible approval.
