@@ -259,3 +259,6 @@ Second ten-round battery finished. Navigation width and box sizing explicit, spa
 
 ### EP59 — user visual reference correction (9 December 2026)
 User supplied EP6 screenshot and requested horizontal boxes and cover artwork. EP6 and adjacent EP58 both reference assets/faloout%20early.png. Reused that original early series cover, not a claimed unique EP59 image. Navigation above artwork per explicit user visual reference, overriding prior master order for EP59. Existing equal-width three-column navigation retained; 12px gap. Commit 8f28c05d7b5b4d4aec5d2105dc09ec8fefc96de7; exact readback true. Live render and audio verification outstanding.
+
+### EP59 — horizontal navigation regression fix
+User confirmed cover visible but buttons stacked. Root cause MASTER55 shared display:flex!important and flex-wrap:wrap!important overriding local grid while links were 100% wide. Replaced existing local nav rules with higher-specificity important three-column grid and responsive link typography. No global changes. Commit 8d9cd14824bdec1b8858ff553622324e84485fe7; exact readback true. Live visual confirmation pending.
