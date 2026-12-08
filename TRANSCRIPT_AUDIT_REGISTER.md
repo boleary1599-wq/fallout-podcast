@@ -311,3 +311,7 @@ User feedback: residual song=section and transcript insufficiently attributed. R
 
 ### EP60 battery 2 R5 — transcript 20:00–40:00
 66 contextually attributed passages, 37 correction applications. Explicit prompts used; uncertain boundaries and probable identities marked, no audio verification. R4 edited passages retained, remaining source regrouped at 40-minute boundary. Raw source unchanged. Page commit 28c9d897a40810e2939a77cb381014583fa068f6; exact readback true. Next 40:00–60:00.
+
+
+### EP60 fresh five-round battery — R1 (9 December 2026)
+Essay paragraph-opening variation committed `588f25bc4667c33ce108d20c301dd35302223631`. Eleven body paragraphs previously opened with “The”; zero now do. Replacement openings checked in page readback; episode cover asset, three-column navigation, source transcript and results retained. This is a targeted rhythm repair, not proof of 95/100 or audio-grounded full editorial acceptance. Next R2: more substantive GLC/source-continuity improvements.
