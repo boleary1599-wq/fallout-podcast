@@ -232,3 +232,6 @@ Reduced essay bottom padding to 18px, removed last paragraph margin, set inter-p
 
 ### EP59 — polish battery R2 (9 December 2026)
 Consolidated 5 adjacent same-label blocks (124 → 119), retaining every dialogue paragraph exactly and first timestamp. Merges: 14:36 + 15:06 (Recording excerpt); 29:33 + 30:01 (Brendan — reading Tim's notes); 35:43 + 36:45 (Brendan); 42:47 + 43:37 (Brendan); 44:52 + 45:02 (Alastair). Mixed/Panel labels deliberately not merged because they may contain different speakers. Commit ae77ed3fd2816ab82413fc0eb833b866c08d0c1a; exact readback true; dialogue preserved=true. Next R3 attribution audit; audio verification outstanding.
+
+### EP59 — polish battery R3 (9 December 2026)
+Split 4 mixed-speaker blocks using explicit question/answer cues and source timestamps; all dialogue words preserved. Attribution contextual, not audio-confirmed; ambiguous exchanges remain collective. Commit f6d264d6e180bd9f291dd9b8740ba7e6c36cf4fe; exact readback true. Next R4 opening 00–15 editorial pass.
