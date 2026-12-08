@@ -639,3 +639,10 @@ Canonical shell committed `336af42c37449f386ae3241f4ae305474cdbb6c2`, exact read
 
 ### EP59 R5 — essay research brief (8 December 2026)
 Working title: The Enemy of Everybody. Thesis: opposition as creative method and its risk of becoming convention; Lewis/Smith comparison is critical interpretation, not proof of shared politics. Target 1,800 words: opening 200; BLAST typography 350; industrial England 300; musical construction 400; limits of opposition 350; conclusion 200. Integrate musical examples organically, not song-by-song sections. Research leads checked: Tate Vorticism art-term entry (https://www.tate.org.uk/art/art-terms/v/vorticism), National Galleries of Scotland (https://www.nationalgalleries.org/art-and-artists/glossary-terms/vorticism), Wyndham Lewis: A Critical Guide (https://www.jstor.org/stable/10.3366/j.ctt1g0b6sv), Ben Uri biography (https://www.buru.org.uk/contributor/wyndham-lewis). Episode source 01:55–13:00 anchors literary discussion; 69:20–74:37 anchors Pacifying Joint debate. Further source reading for other musical examples and exact quotations required before final essay. R3 transcript incomplete; R4 opening audit in TRANSCRIPT_AUDIT_REGISTER.md. R5 brief only, no page changes. Next R6 draft.
+
+
+## EP059 — approved essay publication checkpoint (8 December 2026)
+- User explicitly approved The Architecture of the Kitchen Sink by G. R. Osschapel, GLC 95/100 (editorial assessment).
+- Full approved prose inserted into episodes/podbean-03fad333722401.html; 1924 words, 24 paragraphs, no song sections or host references. Word count within Bible range.
+- Page commit 24e3798a9c273bbabf3c933938f92db1539bbf64; exact source readback passed.
+- Original notes, audio, results and transcript placeholder retained. Live deployment, artwork and readable transcript still outstanding; no full release pass claimed.
