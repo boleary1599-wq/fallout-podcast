@@ -102,3 +102,5 @@ Before uploading, verify the Podbean dashboard shows O.U.T/O.F.F. and the expect
 ### EP190 website draft
 
 The local `outputs/190-website-draft.html` combines the approved blurb, cover, 1:08:43.931 release audio, ten chapter entries, public Podbean link and timestamped Whisper source. Local checks verified the asset references, episode links, chapter count and decoded audio duration. The public archive page and index update are pending the Master Episode Specification's editorial transcript review, critical essay and confirmed matchup results.
+
+The checkpoint branch now contains the [Episode 190 listening page](episodes/190-four-songs-and-a-cake.html) and the full [1,592-cue Whisper source](transcripts/ep190-whisper.srt). The page uses the public Podbean player and square cover plus the archive styles. The main archive has not been updated.
