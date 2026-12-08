@@ -205,3 +205,6 @@ Source `transcripts/ep059.txt`, 00:00–05:12. Contextual audit only; no audio c
 
 ### EP59 — R3 opening working edition (9 December 2026)
 Committed 144 original timestamp chunks through 14:57 with 22 targeted recognition corrections to episodes/podbean-03fad333722401.html; commit 59dcef707399875f7987bd99c6ddfba309bca973, exact readback passed. This is an interim timestamped working edition, NOT a speaker-attributed or fully reconstructed transcript. Original source, approved essay and results preserved. Audio verification, paragraph grouping, speaker boundaries, remaining transcript and visual QA outstanding. Next: reconstruct contextual turns and continue 15:00 onward. Not Bible-approved.
+
+### EP59 — R4 contextual grouping (9 December 2026)
+Grouped 144 timestamp fragments into 22 contextual reading blocks, preserving all R3 passage text and start timestamps; original detailed timestamps remain in source TXT. Separate BLAST reading and archival Smith/Lewis excerpts. Mixed panel labels deliberately retained where identity is unresolved; not full named diarization or sentence-sense approval. Page commit b965fd659b58424d6fdcea49f06ee253a08a0645; exact readback passed. Essay/results unchanged. Next: split mixed voices, resolve recognition errors and long paragraphs, then continue 15:00 onward. Audio and visual QA outstanding.
