@@ -269,3 +269,6 @@ Reviewed 16 uncertain main-discussion blocks; revised 12 labels, including four 
 ### EP59 speaker battery R5 — acceptance audit
 {"total":140,"panel":20,"unidentified":8,"contextual":8,"essayUnchanged":true,"navMarkup":"<nav class=\"jump\" aria-label=\"Episode navigation\">","navRule":"body .page-body.wrap > nav.jump{width:100%;box-sizing:border-box;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;margin:0 0 12px!important;align-items:stretch!important}","cover":true}
 R2 and R4 have no verified completion. Speaker attribution acceptance failed; do not mark episode fully approved. Audio and live visual confirmation outstanding. No page edits in this audit.
+
+### EP59 — user acceptance, 9 December 2026
+User reviewed latest page and said “close enough!” Accepted for publication by user despite documented speaker attribution limitations. Close active EP59 work; next episode EP60. This is user acceptance, not independent audio or browser verification. Preserve approved essay and layout.
