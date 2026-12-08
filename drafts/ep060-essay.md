@@ -8,8 +8,6 @@ Mark E. Smith was not necessarily the most interesting person in the Fall. He wa
 
 The usual cartography of Smith's career relegates his solo recordings and collaborations to outlying provinces of the Fall, granting them significance according to their proximity to the capital. Yet the electronic contortions of Von Südenfed, the theatrical debris of *The Post Nearly Man* and the muscular pop of the Inspiral Carpets suggest that the traffic was not exclusively in one direction. Smith, too, could be somebody else's raw material.
 
-## Conditions of employment
-
 On “I Want You”, Craig Gill's drumming does considerably more than maintain the tempo. Its insistent forward motion provides a common rhythmic environment for two singers whose approaches to phrasing are almost comically incompatible. Tom Hingley's melodic continuity and Smith's interventions make competing demands upon the same accompaniment. The economy of the guitar part is crucial: a more elaborately decorated arrangement might have turned the additional voice into an encumbrance.
 
 Compare the final eruption of Long Fin Killie's “Heads of Dead Surfers”, where Smith arrives amid the saxophone's abrasive commotion. The appearance is exhilarating, although the arrangement keeps its two vocal personalities in separate compartments. The clipped violin, muted guitar and articulated percussion have already established an environment in which the resident singer can sound as much like an observer of the music as its principal attraction. Smith's arrival is consequently less startling than it might have been in the company of a more orthodox vocalist. What is startling is the sudden increase in pressure. The saxophone seems to have acquired permission to become considerably less polite.
@@ -18,9 +16,7 @@ One wants to hear what might have happened had the two voices been obliged to ne
 
 The television appearance, with Smith consulting his words, brings the incompatibility into the visual realm. The conventions of television pop demand that the work of remembering a song remain invisible. Smith makes it conspicuous. Whatever his reasons, the spectacle of a singer reading on television exposes an absurdity in the etiquette of performance. Nobody complains that the newsreader has brought notes.
 
-## The disobedient object
-
-Mouse on Mars need not accommodate Smith in the manner of a conventional backing group because the recorded voice is susceptible to precisely the same indignities as any other sound. It can be interrupted, repeated, submerged or made rhythmically significant through its relationship with a synthesiser. The hierarchy of the Fall is effectively abolished at the mixing desk.
+The distinction between the two bands becomes less useful once the singer is treated as recorded material. Mouse on Mars need not accommodate Smith in the manner of a conventional backing group because the recorded voice is susceptible to precisely the same indignities as any other sound. It can be interrupted, repeated, submerged or made rhythmically significant through its relationship with a synthesiser. The hierarchy of the Fall is effectively abolished at the mixing desk.
 
 The bluesy guitar of “Chicken Yiamas” establishes a recognisable musical territory, but the electronic production keeps destabilising its dimensions. Smith's enthusiasm for poultry becomes increasingly detached from any conceivable culinary occasion. The absurdity resides in the disproportion between the sophistication of the production and the magnificently stupid thing occupying its centre. The production does not insist that the words be profound. It gives them consequences.
 
@@ -32,9 +28,7 @@ On “Jbak Lois Lane”, an apparent dispute involving workmen becomes a small d
 
 The drill is a particularly useful piece of casting. A sound resembling a drill can be understood as an intrusion into the conversation, an element of the accompaniment or the very reason the conversation is taking place. In each case its dramatic function is different. It is the ambiguity, rather than the mere presence of an unusual noise, that gives the construction its fascination.
 
-## Administrative surrealism
-
-Technological sophistication is hardly a prerequisite for such transformations. On *The Post Nearly Man*, the mechanical percussion of “Typewriter” achieves a comparable displacement with considerably fewer resources. The clattering keys and carriage return give the spoken material an eccentric rhythmic architecture. The office appliance becomes an instrument; the office itself becomes a plausible location for experimental music.
+The drill suggests a connection between the electronic collaborations and Smith's theatrical work that has little to do with technology. On *The Post Nearly Man*, the mechanical percussion of “Typewriter” achieves a comparable displacement with considerably fewer resources. The clattering keys and carriage return give the spoken material an eccentric rhythmic architecture. The office appliance becomes an instrument; the office itself becomes a plausible location for experimental music.
 
 The material associated with *Hey! Luciani* brings together the vocabulary of science fiction and the unromantic practicalities of machinery. Space travel is susceptible to the same administrative incompetence as a badly maintained municipal vehicle. Philip K. Dick repeatedly found extraordinary imaginative possibilities in the inability of ordinary people to comprehend the systems in which they were obliged to function. Smith's attraction to the collision between the cosmic and the bureaucratic belongs to a related imaginative territory. His universe has a great many defective hatches.
 
@@ -48,9 +42,7 @@ Dividing that recording into individual pieces risks obscuring the relationship 
 
 The silent interval invites comparison with John Cage, although silence in the company of Smith is liable to acquire a different comic significance. The absence of an utterance from somebody so associated with utterances becomes an event in itself. The audience is left with the disconcerting responsibility of supplying the incident.
 
-## The pleasures of insufficient control
-
-The recordings with Ed Blaney complicate the distinction between fruitful disorder and the mere absence of discipline. The live treatment of Nervous Norvus's “Transfusion” is instructive. The guitar is initially scarcely audible; the vocal and electronic interventions suggest a performance whose constituent elements are not entirely reconciled. The atmosphere is recognisable to anyone who has attended a small gig at which the musicians' relationship with the equipment is at least as absorbing as their relationship with the material.
+The theatrical fragments also raise a less flattering possibility: that the listener's willingness to supply connections may occasionally be doing more work than the musicians. The recordings with Ed Blaney complicate the distinction between fruitful disorder and the mere absence of discipline. The live treatment of Nervous Norvus's “Transfusion” is instructive. The guitar is initially scarcely audible; the vocal and electronic interventions suggest a performance whose constituent elements are not entirely reconciled. The atmosphere is recognisable to anyone who has attended a small gig at which the musicians' relationship with the equipment is at least as absorbing as their relationship with the material.
 
 Norvus's original possesses a sweetness that survives its grotesque subject matter. Smith's performance shifts the emphasis towards the precariousness of the event itself. One listens partly to discover whether the performance will continue to function. There is pleasure in that uncertainty, but it is a different pleasure from the satisfaction of a well-constructed record.
 
