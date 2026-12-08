@@ -208,3 +208,6 @@ Committed 144 original timestamp chunks through 14:57 with 22 targeted recogniti
 
 ### EP59 — R4 contextual grouping (9 December 2026)
 Grouped 144 timestamp fragments into 22 contextual reading blocks, preserving all R3 passage text and start timestamps; original detailed timestamps remain in source TXT. Separate BLAST reading and archival Smith/Lewis excerpts. Mixed panel labels deliberately retained where identity is unresolved; not full named diarization or sentence-sense approval. Page commit b965fd659b58424d6fdcea49f06ee253a08a0645; exact readback passed. Essay/results unchanged. Next: split mixed voices, resolve recognition errors and long paragraphs, then continue 15:00 onward. Audio and visual QA outstanding.
+
+### EP59 — R5 paragraph and recognition pass (9 December 2026)
+Split 5 contextual blocks at sentence boundaries, applied 9 contextual recognition corrections. Maximum resulting paragraph 214 words. Page commit d3fc8042972716060938bf9a74bedbd5f2241852; exact readback passed. Original source and essay/results unchanged. Speaker labels remain provisional and mixed; audio and full sentence-sense verification outstanding. No Bible approval. Next: continue source coverage from 15:00.
