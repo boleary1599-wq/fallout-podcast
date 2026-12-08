@@ -110,3 +110,15 @@ Round 1 expanded the checkpoint page with the essay “What a Score Can’t Tell
 Round 2 copyedited 00:00–10:00 against the original timestamped Whisper source. Corrected track names, the round and track count, aligned conversational paragraphs and speaker turns, marked the intro and Frenz excerpt as music, and flagged unresolved words and references for listening. Attribution is contextual, not audio-verified. Verified the saved page by exact repository readback and checked the transcript from 10:00 onward and the results section were unchanged. Continue at 10:00 and revisit the marked audio passages before final approval.
 
 Round 3 copyedited the cues starting at 10:01 through 19:58, covering the two songs’ earlier rounds, the TV and LP versions of Smile, and Stu’s comments. Marked the on-air lyric readings and flagged uncertain words, references and interruptions. Speaker identification remains contextual. Verified exact repository readback and confirmed the transcript from 20:01 onward and the results section were unchanged. Resume at 20:01.
+
+## Bside the Bsides cover workflow
+
+1. Confirm the series episode number from the recording and identify the album. Pull up the immediately preceding published episode’s cover as the typography and logo reference.
+2. Find the official album sleeve and, when possible, the complete source artwork from the artist or other documented source. Compare crops, scale, figure and background before choosing an alternate view. The cover should feel like the other side of the same sleeve.
+3. Choose the alternate crop with the producer. For Blur’s *13*, use the lower part of Graham Coxon’s [The Apprentice](https://www.grahamcoxonart.com/the-apprentice), with just the bottom edge of its ochre backdrop visible. The red belongs to the full painting. Use [Episode 5’s cover](https://falloutpodcast3557.podbean.com/e/bside-the-bsides-%e2%80%94-episode-5-blur-st/) as the series reference.
+4. Add the blue blur logo and stacked Bside the Bsides wordmark. Review position, weight, size and clearance at thumbnail size. Save each pass separately. The accepted *13* version uses the original figure position, a slightly smaller top-left blur logo, heavier stacked lettering at bottom right, and a reduced skull at bottom left.
+5. Bank the approved cover separately, prepare a square upload JPG, and use that exact version in the local review and Podbean draft. Keep the earlier variants available for reference.
+
+### Bside the Bsides Episode 6 — Blur’s 13
+
+Approved cover: `outputs/blur-13-cover-approved.jpg`, 1600 × 1600, SHA-256 `8473e45eac54c58f0e0883b7cf23c01264f70af61059ac23adaf8d435555fd94`. Audio: `outputs/blur-13-7s-review.mp3`, 1:11:29.093, 192 kbps stereo, −16.3 LUFS, −1.8 dBTP. Twenty cuts from on-air playback form a seven-second collage at each end. Machine transcript: `outputs/blur-13-transcript-7s.srt`; timestamps shifted seven seconds to match the intro. Wait for the user’s launch approval before public release.
