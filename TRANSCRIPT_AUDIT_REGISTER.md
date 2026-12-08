@@ -238,3 +238,6 @@ Split 4 mixed-speaker blocks using explicit question/answer cues and source time
 
 ### EP59 — polish battery R4 (9 December 2026)
 Opening 00–15 contextual editorial pass: 47 targeted wording, punctuation and capitalization changes; unclear readings flagged rather than invented. Archival excerpts, BLAST reading and recording excerpts left untouched pending audio/source checks. Essay unchanged. Some inferred readings remain provisional; opening still needs audio verification and further punctuation. Commit 328c427ed2d29e3c0494da783fc8ac84939b91fa; exact readback true. Next R5 15–30.
+
+### EP59 — polish battery R5 (9 December 2026)
+15–30 editorial pass: 7 manually punctuated blocks, 29 targeted replacements plus case normalization of remaining dialogue. Recording excerpts unchanged. Unclear passages flagged; inferred readings and remaining punctuation need audio/editorial confirmation. Essay unchanged. Commit e7966c20445ed732922cad3aca0eede8d49bed7a; exact readback true. Next R6 30–45.
