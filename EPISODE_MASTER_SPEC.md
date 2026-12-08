@@ -680,3 +680,10 @@ Canonical 22-step development scope; approval of specification is not implementa
 22. Verify successful posts and log failures.
 
 Goal: user supplies recording, reviews finished package and approves; automate remaining work wherever permissions allow. Prefer local processing without additional subscription costs. Previous audio test had excessive silences and truncated output around 45 minutes; full-length processing, quality and automated publication/promotion remain unverified. No publication is authorized by approval of this specification alone.
+
+## EP59 visual standard clarification — 9 December 2026
+User-confirmed EP6 reference: three navigation boxes side by side in ONE horizontal row, followed by the original cover, then essay. This supersedes the earlier artwork-before-navigation order for early-cover pages. Use the original early series collage at assets/faloout%20early.png where appropriate (EP6, EP58, EP59); do not claim it is unique episode artwork. MASTER55 forces display:flex!important and wrapping, so a normal local grid declaration is insufficient and 100%-wide links stack. Use the existing page style block with a higher-specificity rule:
+```css
+body .page-body.wrap > nav.jump{width:100%;box-sizing:border-box;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;margin:0 0 12px!important;align-items:stretch!important}
+```
+Keep each link border-box, min-width:0, responsive type and equal cell widths; suppress MASTER56 pseudo-art spacer. Do not modify global styles without regression testing. EP59 implementation verified by repository readback; live visual confirmation still pending. Apply this check before publishing subsequent episodes.
