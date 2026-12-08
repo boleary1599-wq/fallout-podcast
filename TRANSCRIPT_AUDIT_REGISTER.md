@@ -272,3 +272,6 @@ R2 and R4 have no verified completion. Speaker attribution acceptance failed; do
 
 ### EP59 — user acceptance, 9 December 2026
 User reviewed latest page and said “close enough!” Accepted for publication by user despite documented speaker attribution limitations. Close active EP59 work; next episode EP60. This is user acceptance, not independent audio or browser verification. Preserve approved essay and layout.
+
+### EP60 — battery R1 source audit (9 December 2026)
+Target episodes/podbean-b91814d8caa9b9.html, 27 November 2022. Existing page falsely says no transcript supplied; canonical transcripts/ep060.txt recovered, SHA 9c2540af63d63dafc9d97d0b5b8b2f3b5401cd98, 94469 characters. Opening and ending inspected; spoken signoff 102:59 followed by repeated Thank you through 108:55, suspected ASR tail, not audio verified. Preserve original notes/audio/Podbean URL. Master spec inspected including EP59 horizontal navigation clarification. No page edits yet. Next R2 source mapping and results extraction, then essay and readable transcript; verify before publication.
