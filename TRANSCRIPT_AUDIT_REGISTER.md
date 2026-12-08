@@ -281,3 +281,6 @@ Scanned timestamped source for competition transitions and closing summary. Zero
 
 ### EP60 R6 — provisional editorial audit
 R5 draft save failed because fetching a nonexistent draft path threw a 404 before creation. Draft remains in conversation, not repository. Provisional editorial assessment 86/100; strengthen musical specificity, reduce repeated integration/intrusion thesis, verify exact track titles and distinguish interpretation from source facts. No song=section. No page change or final essay approval. Recover complete draft before further publication work.
+
+### EP60 R6 retry — revised essay recovered
+Revised full essay saved at drafts/ep060-essay.md, 1805 whitespace-delimited words including headings; exact readback verified. Four thematic sections, no song=section. Added rhythmic analysis, theatrical mechanics, Hanley comparison and differentiated collaboration modes. Provisional GLC 91/100; track spelling and independent source/audio checks outstanding. Commit f0507a164fcd6e763c0e8bce20b4969581741510. Not published or user-approved.
