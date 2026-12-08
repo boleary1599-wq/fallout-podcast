@@ -315,3 +315,6 @@ User feedback: residual song=section and transcript insufficiently attributed. R
 
 ### EP60 fresh five-round battery — R1 (9 December 2026)
 Essay paragraph-opening variation committed `588f25bc4667c33ce108d20c301dd35302223631`. Eleven body paragraphs previously opened with “The”; zero now do. Replacement openings checked in page readback; episode cover asset, three-column navigation, source transcript and results retained. This is a targeted rhythm repair, not proof of 95/100 or audio-grounded full editorial acceptance. Next R2: more substantive GLC/source-continuity improvements.
+
+### EP60 fresh battery R2 — essay argument/cadence (9 December 2026)
+Five targeted comparisons/cadence replacements committed `749bb89899d314cead3695a51a3c9707a1437a58`; exact GitHub page readback verified. Tightened recorded-voice hierarchy, poultry production and silence/voice contrast without introducing song sections or host names. Layout untouched. GLC 95 remains a provisional earlier editorial target rather than independently revalidated score. Next R3 transcript 40:00 onward.
