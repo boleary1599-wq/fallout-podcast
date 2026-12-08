@@ -302,3 +302,6 @@ User feedback: residual song=section and transcript insufficiently attributed. R
 
 ### EP60 battery 2 R2 — cross-recording synthesis
 7 cross-recording edits, 2000 whitespace words including headings; compared Gill/Von Südenfed rhythmic foundations, saxophone/drill, drill/typewriter, silence/posthumous voice, Norvus/poultry production. Tightened prose. Draft and page readback true; page commit adefc228a56d8156fddca7fdf9ff168439adb96a. Residual single-recording paragraphs require GLC review. Transcript unchanged. No final acceptance.
+
+### EP60 battery 2 R3 — GLC and S=S refinement
+5 targeted edits, 1970 whitespace words. Continuous essay, no internal headings; strengthened comparative argument and removed mechanical transitions. Provisional editorial GLC 95/100 (24+19+19+13+10+10), source fidelity still limited by lack of audio verification. Some individual-recording paragraphs retained for specificity; user acceptance pending. Draft and page exact readback true; page commit 9728ef1b229abf6299fe4436324e3e5ff56f956f. Transcript unchanged. R4 begin 00–20 minute contextual transcript editing.
