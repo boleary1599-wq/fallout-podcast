@@ -247,3 +247,6 @@ Opening 00–15 contextual editorial pass: 47 targeted wording, punctuation and 
 
 ### EP59 — polish battery R7 (9 December 2026)
 45–60 editorial pass: 56 targeted contextual recognition, punctuation and title corrections. Recording excerpts and recognition-loop notices preserved; uncertain readings flagged. Essay byte-identical. Audio confirmation outstanding. Commit 1578f036aa115c875bf089575638d7a2a4e1ceae; exact readback true. Next R8 60–76.
+
+### EP59 — polish battery R8 (9 December 2026)
+60–76 editorial pass: 78 contextual recognition, punctuation and title corrections; uncertain speech flagged, recording excerpts untouched. Essay byte-identical. Full contextual editorial coverage now reached signoff, not audio-verified. Commit a2896bdf7f44afe02ee330c48912c5e84dc04e5e; exact readback true. Next R9 original artwork and layout.
