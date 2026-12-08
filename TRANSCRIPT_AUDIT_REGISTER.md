@@ -318,3 +318,6 @@ Essay paragraph-opening variation committed `588f25bc4667c33ce108d20c301dd353022
 
 ### EP60 fresh battery R2 — essay argument/cadence (9 December 2026)
 Five targeted comparisons/cadence replacements committed `749bb89899d314cead3695a51a3c9707a1437a58`; exact GitHub page readback verified. Tightened recorded-voice hierarchy, poultry production and silence/voice contrast without introducing song sections or host names. Layout untouched. GLC 95 remains a provisional earlier editorial target rather than independently revalidated score. Next R3 transcript 40:00 onward.
+
+### EP60 fresh battery R3 — 40:04–42:39 (9 December 2026)
+Commit `913c0297e02a4ce2997ccec777f13c0d16a048cb`: two 40–42:39 ASR source passages reorganised into nine contextual turns. Concatenated dialogue was checked exactly against the two original page passages before write; no dialogue text or ordering changed. GitHub readback confirms nine labels (eight after first marker), new passage structure and disappearance of old two source headers. Original 40-minute+ timestamps are RANGE labels, not per-turn measured positions; some voices marked probable/unidentified. Initial exact whole-file readback comparison returned false; targeted post-write readback passed for changed segment. No audio verification, no clean-ASR claim. Next R4 42:47 onward.
