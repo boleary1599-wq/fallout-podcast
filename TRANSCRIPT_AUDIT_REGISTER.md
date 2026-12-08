@@ -226,3 +226,6 @@ Processed 305 source chunks from 60:01–76:15 in 30 contextual blocks, 26 targe
 
 ### EP59 — R10 structural audit (9 December 2026)
 Verified approved essay byte-for-byte against 24e3798a9c273bbabf3c933938f92db1539bbf64: true. Four results, player, source link, navigation anchors, header/footer present. Applied existing transcript-turn styling to 124 blocks, split 14 oversized paragraphs at sentence boundaries, disabled jump pseudo-element gap. Page commit 799b6ab155cde0806c7a8d08efaf2c57a282b3e3; exact readback true. FAIL full Bible acceptance: original artwork missing, live visual and audio verification outstanding, mixed speaker attribution and substantial ASR errors remain. Working edition only; do not mark complete.
+
+### EP59 — polish battery R1 (9 December 2026)
+Reduced essay bottom padding to 18px, removed last paragraph margin, set inter-panel gap to 16px and transcript top padding to 20px. Removed inherited 32px transcript-turn margins and strengthened navigation pseudo-element suppression. CSS-only change; body markup unchanged=true. Commit f454263f5637b6e8e580ac8d4ee16b406eab1248; exact readback true. Live visual confirmation outstanding; next R2 repeated speaker consolidation.
