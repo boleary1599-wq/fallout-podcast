@@ -22,6 +22,14 @@
 13. Pick the Fall sleeve reference with the producer. Iterate on the cover lettering, artwork and quotes together, then add the accepted cover to the preview.
 14. Prepare the Podbean cover variant as a square JPG or PNG, 1400–2048 pixels per side and under 2 MB.
 
+### Human review order
+
+1. **Audio first.** Send the finished review MP3 or player. Pause for the producer to listen and approve the audio before requesting a blurb check.
+2. **Blurb second.** Present the episode title and blurb for review. Resolve any copy edits before requesting artwork approval.
+3. **Artwork third.** Present the cover for approval and bank the accepted version. Record any approvals already given, so the producer does not have to repeat a check.
+
+Keep explicit launch approval as the final publishing gate.
+
 ### Draft, approve and launch
 
 15. Check the existing browser sessions for Podbean, Facebook, Threads, X and Bluesky. Reuse the signed-in sessions and verify the posting identity before composing. A Chrome login and a Codex side-panel login can be separate. Ask the producer to sign in only if a session expires, is signed out or the platform requests verification.
