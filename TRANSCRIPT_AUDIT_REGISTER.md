@@ -211,3 +211,6 @@ Grouped 144 timestamp fragments into 22 contextual reading blocks, preserving al
 
 ### EP59 — R5 paragraph and recognition pass (9 December 2026)
 Split 5 contextual blocks at sentence boundaries, applied 9 contextual recognition corrections. Maximum resulting paragraph 214 words. Page commit d3fc8042972716060938bf9a74bedbd5f2241852; exact readback passed. Original source and essay/results unchanged. Speaker labels remain provisional and mixed; audio and full sentence-sense verification outstanding. No Bible approval. Next: continue source coverage from 15:00.
+
+### EP59 — R6 coverage extension (9 December 2026)
+Added 396 source chunks from 15:06–29:59 in 19 contextual blocks, 21 targeted recognition corrections. Recording excerpts identified, raw uncertain wording retained; mixed labels and paragraph punctuation remain provisional. Page commit 9839c908fe27979b12270c6504b1ac7a1262c379; exact readback passed. Approved essay and original source preserved. Next 30:00–45:00. No audio/visual verification or Bible approval.
