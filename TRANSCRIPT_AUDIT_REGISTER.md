@@ -250,3 +250,6 @@ Opening 00–15 contextual editorial pass: 47 targeted wording, punctuation and 
 
 ### EP59 — polish battery R8 (9 December 2026)
 60–76 editorial pass: 78 contextual recognition, punctuation and title corrections; uncertain speech flagged, recording excerpts untouched. Essay byte-identical. Full contextual editorial coverage now reached signoff, not audio-verified. Commit a2896bdf7f44afe02ee330c48912c5e84dc04e5e; exact readback true. Next R9 original artwork and layout.
+
+### EP59 — polish battery R9 (9 December 2026)
+Confirmed R1 spacing rules present. Explicit equal-width border-box essay/transcript panels, removed essay top margin and redundant final paragraph margins inside turns, added 6px speaker-label separation. Original Podbean listing inaccessible; repository index and approved historical page contain no confirmed episode artwork. No substitute inserted. Live visual and artwork checks outstanding. Commit 411036a9b801bafcf5c3ae872777461bb502375f; exact readback true. Next R10 acceptance audit.
