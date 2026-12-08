@@ -262,3 +262,6 @@ User supplied EP6 screenshot and requested horizontal boxes and cover artwork. E
 
 ### EP59 — horizontal navigation regression fix
 User confirmed cover visible but buttons stacked. Root cause MASTER55 shared display:flex!important and flex-wrap:wrap!important overriding local grid while links were 100% wide. Replaced existing local nav rules with higher-specificity important three-column grid and responsive link typography. No global changes. Commit 8d9cd14824bdec1b8858ff553622324e84485fe7; exact readback true. Live visual confirmation pending.
+
+### EP59 speaker battery R3
+Reviewed 16 uncertain main-discussion blocks; revised 12 labels, including four contextually inferred Brendan turns. Remaining mixed voices explicitly unidentified, not invented. Dialogue unchanged. R2 opening attribution remains outstanding. Audio verification unavailable. Commit 4a470c0267a022c12c8b172d6459b4a60f15343f; exact readback true.
