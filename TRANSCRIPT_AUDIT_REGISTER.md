@@ -235,3 +235,6 @@ Consolidated 5 adjacent same-label blocks (124 → 119), retaining every dialogu
 
 ### EP59 — polish battery R3 (9 December 2026)
 Split 4 mixed-speaker blocks using explicit question/answer cues and source timestamps; all dialogue words preserved. Attribution contextual, not audio-confirmed; ambiguous exchanges remain collective. Commit f6d264d6e180bd9f291dd9b8740ba7e6c36cf4fe; exact readback true. Next R4 opening 00–15 editorial pass.
+
+### EP59 — polish battery R4 (9 December 2026)
+Opening 00–15 contextual editorial pass: 47 targeted wording, punctuation and capitalization changes; unclear readings flagged rather than invented. Archival excerpts, BLAST reading and recording excerpts left untouched pending audio/source checks. Essay unchanged. Some inferred readings remain provisional; opening still needs audio verification and further punctuation. Commit 328c427ed2d29e3c0494da783fc8ac84939b91fa; exact readback true. Next R5 15–30.
