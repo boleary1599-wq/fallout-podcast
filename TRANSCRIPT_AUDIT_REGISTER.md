@@ -278,3 +278,6 @@ Target episodes/podbean-b91814d8caa9b9.html, 27 November 2022. Existing page fal
 
 ### EP60 R2 — source mapping
 Scanned timestamped source for competition transitions and closing summary. Zero-point tracks opening; ranked discussion through 47:08; playoffs 47:17–59:00, 59:09–69:05, 69:11–81:04, 81:24–93:13; automatic qualifier discussion follows; closing summary 102:25–102:35. Winners transcribed as Chicken Yamas, Back to Animals, That Sound Wiped, Heads of Dead Surfers and Inspiral Carpets I Want You (automatic). Exact title spellings and opposing tracks require verification; do not publish provisional spellings as facts. Essay direction: The Art of Being Somebody Else's Problem (provisional), Smith's disruptive presence in other artists' working methods. No page edits. R3 develop source-grounded essay.
+
+### EP60 R6 — provisional editorial audit
+R5 draft save failed because fetching a nonexistent draft path threw a 404 before creation. Draft remains in conversation, not repository. Provisional editorial assessment 86/100; strengthen musical specificity, reduce repeated integration/intrusion thesis, verify exact track titles and distinguish interpretation from source facts. No song=section. No page change or final essay approval. Recover complete draft before further publication work.
