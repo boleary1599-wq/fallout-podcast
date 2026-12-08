@@ -223,3 +223,6 @@ Processed 251 source chunks from 45:02–59:58 in 26 contextual blocks, 23 targe
 
 ### EP59 — R9 signoff and tail audit (9 December 2026)
 Processed 305 source chunks from 60:01–76:15 in 30 contextual blocks, 26 targeted corrections. All four matchup outcomes present. Post-signoff tail: 149 entries, all identical=true, 76:16–101:16; excluded from readable edition with explicit notice, original TXT intact. Audio confirmation still required. Page commit 8b0a4884806fb10b9a16855e809d3d89d8ea28fc; exact readback passed. Approved essay unchanged. R10: full structural, editorial and visual QA; no Bible approval yet.
+
+### EP59 — R10 structural audit (9 December 2026)
+Verified approved essay byte-for-byte against 24e3798a9c273bbabf3c933938f92db1539bbf64: true. Four results, player, source link, navigation anchors, header/footer present. Applied existing transcript-turn styling to 124 blocks, split 14 oversized paragraphs at sentence boundaries, disabled jump pseudo-element gap. Page commit 799b6ab155cde0806c7a8d08efaf2c57a282b3e3; exact readback true. FAIL full Bible acceptance: original artwork missing, live visual and audio verification outstanding, mixed speaker attribution and substantial ASR errors remain. Working edition only; do not mark complete.
