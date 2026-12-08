@@ -220,3 +220,6 @@ Added 385 source chunks from 30:01–44:59 in 27 contextual blocks, 24 recogniti
 
 ### EP59 — R8 coverage extension (9 December 2026)
 Processed 251 source chunks from 45:02–59:58 in 26 contextual blocks, 23 targeted corrections. Suspected ASR repetition at 46:34–47:30 and 59:41–59:58 condensed into explicit uncertainty notices, original TXT unchanged; audio review required before final approval. Second vote and $500 Bottle of Wine / Beatle Bones discussion included. Page commit cdca11cbd7768dd349f8596caec4c043c707cde1; exact readback passed. Essay unchanged. Next 60:00–spoken signoff, then audit tail. No Bible approval.
+
+### EP59 — R9 signoff and tail audit (9 December 2026)
+Processed 305 source chunks from 60:01–76:15 in 30 contextual blocks, 26 targeted corrections. All four matchup outcomes present. Post-signoff tail: 149 entries, all identical=true, 76:16–101:16; excluded from readable edition with explicit notice, original TXT intact. Audio confirmation still required. Page commit 8b0a4884806fb10b9a16855e809d3d89d8ea28fc; exact readback passed. Approved essay unchanged. R10: full structural, editorial and visual QA; no Bible approval yet.
