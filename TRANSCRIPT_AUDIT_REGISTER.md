@@ -217,3 +217,6 @@ Added 396 source chunks from 15:06–29:59 in 19 contextual blocks, 21 targeted 
 
 ### EP59 — R7 coverage extension (9 December 2026)
 Added 385 source chunks from 30:01–44:59 in 27 contextual blocks, 24 recognition corrections. First vote and Gross Chapel / Black Monk discussion included; recording excerpts distinguished. Mixed labels, uncertain phrases and punctuation remain provisional. Page commit 7a2cf155714dafd772c6d03f2225e2e0f3826d1b; exact readback passed. Approved essay and original source preserved. Next 45:00–60:00. No audio/visual verification or Bible approval.
+
+### EP59 — R8 coverage extension (9 December 2026)
+Processed 251 source chunks from 45:02–59:58 in 26 contextual blocks, 23 targeted corrections. Suspected ASR repetition at 46:34–47:30 and 59:41–59:58 condensed into explicit uncertainty notices, original TXT unchanged; audio review required before final approval. Second vote and $500 Bottle of Wine / Beatle Bones discussion included. Page commit cdca11cbd7768dd349f8596caec4c043c707cde1; exact readback passed. Essay unchanged. Next 60:00–spoken signoff, then audit tail. No Bible approval.
