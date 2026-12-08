@@ -253,3 +253,6 @@ Opening 00–15 contextual editorial pass: 47 targeted wording, punctuation and 
 
 ### EP59 — polish battery R9 (9 December 2026)
 Confirmed R1 spacing rules present. Explicit equal-width border-box essay/transcript panels, removed essay top margin and redundant final paragraph margins inside turns, added 6px speaker-label separation. Original Podbean listing inaccessible; repository index and approved historical page contain no confirmed episode artwork. No substitute inserted. Live visual and artwork checks outstanding. Commit 411036a9b801bafcf5c3ae872777461bb502375f; exact readback true. Next R10 acceptance audit.
+
+### EP59 — polish battery R10 acceptance (9 December 2026)
+Second ten-round battery finished. Navigation width and box sizing explicit, spacer selector aligned to master spec. Approved essay exact match to 24e3798a9c273bbabf3c933938f92db1539bbf64; 140 contextual transcript blocks, raw source SHA 52b9fc8662249bcb50ca1dc16ea4275a7e1f25e1, four result rows, source audio and Podbean link preserved. Six adjacent generic/mixed labels remain because individual identities uncertain. Original episode artwork missing, audio attribution and recognition verification outstanding, no live browser visual acceptance. Status: improved working edition, NOT full Bible acceptance. Page commit 10c8ee2a45793a42989de6c21d094c81d898bd04; exact readback true.
