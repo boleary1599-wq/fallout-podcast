@@ -241,3 +241,6 @@ Opening 00–15 contextual editorial pass: 47 targeted wording, punctuation and 
 
 ### EP59 — polish battery R5 (9 December 2026)
 15–30 editorial pass: 7 manually punctuated blocks, 29 targeted replacements plus case normalization of remaining dialogue. Recording excerpts unchanged. Unclear passages flagged; inferred readings and remaining punctuation need audio/editorial confirmation. Essay unchanged. Commit e7966c20445ed732922cad3aca0eede8d49bed7a; exact readback true. Next R6 30–45.
+
+### EP59 — polish battery R6 (9 December 2026)
+30–45 editorial pass: 13 manually edited blocks, 21 targeted recognition replacements plus case normalization. Recording excerpts untouched; 44:52 merged turn includes early 45-minute material. Essay byte-identical. Inferred readings provisional; remaining long passages and audio require verification. Commit ea63dc1849ac33b4feb190c734dac0f0b495bb3d; exact readback true. Next R7 45–60.
