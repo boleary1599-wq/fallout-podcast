@@ -265,3 +265,7 @@ User confirmed cover visible but buttons stacked. Root cause MASTER55 shared dis
 
 ### EP59 speaker battery R3
 Reviewed 16 uncertain main-discussion blocks; revised 12 labels, including four contextually inferred Brendan turns. Remaining mixed voices explicitly unidentified, not invented. Dialogue unchanged. R2 opening attribution remains outstanding. Audio verification unavailable. Commit 4a470c0267a022c12c8b172d6459b4a60f15343f; exact readback true.
+
+### EP59 speaker battery R5 — acceptance audit
+{"total":140,"panel":20,"unidentified":8,"contextual":8,"essayUnchanged":true,"navMarkup":"<nav class=\"jump\" aria-label=\"Episode navigation\">","navRule":"body .page-body.wrap > nav.jump{width:100%;box-sizing:border-box;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;margin:0 0 12px!important;align-items:stretch!important}","cover":true}
+R2 and R4 have no verified completion. Speaker attribution acceptance failed; do not mark episode fully approved. Audio and live visual confirmation outstanding. No page edits in this audit.
