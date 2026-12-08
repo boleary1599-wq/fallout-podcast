@@ -305,3 +305,6 @@ User feedback: residual song=section and transcript insufficiently attributed. R
 
 ### EP60 battery 2 R3 — GLC and S=S refinement
 5 targeted edits, 1970 whitespace words. Continuous essay, no internal headings; strengthened comparative argument and removed mechanical transitions. Provisional editorial GLC 95/100 (24+19+19+13+10+10), source fidelity still limited by lack of audio verification. Some individual-recording paragraphs retained for specificity; user acceptance pending. Draft and page exact readback true; page commit 9728ef1b229abf6299fe4436324e3e5ff56f956f. Transcript unchanged. R4 begin 00–20 minute contextual transcript editing.
+
+### EP60 battery 2 R4 — transcript 00:00–20:00
+97 context-based passages, 32 correction applications; named speakers from explicit prompts, probable labels marked, unresolved contributors unidentified. Original raw retained. Later source entries preserved and regrouped at exact 20-minute boundary. No audio verification; unclear ASR wording remains. Page commit f1144d83a0ca151f1f3128dd8d156bb20be25699, exact readback true. Next 20:00–40:00.
