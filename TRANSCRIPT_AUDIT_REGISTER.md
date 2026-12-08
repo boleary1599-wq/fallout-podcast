@@ -299,3 +299,6 @@ Repository page inspected against master spec. {"essayWords":1905,"sections":["C
 
 ### EP60 battery 2 R1 — structural correction
 User feedback: residual song=section and transcript insufficiently attributed. Removed four internal essay headings, added connective argument across former divisions; paragraph-level song clustering still requires further editing. Draft and page exact readback true. Page commit f35c18488c55d89bc351db0e027ab92e61f50a06. Transcript unchanged. Next round prioritise cross-recording synthesis and source-based speaker-turn copyedit; no invented attribution. No final acceptance.
+
+### EP60 battery 2 R2 — cross-recording synthesis
+7 cross-recording edits, 2000 whitespace words including headings; compared Gill/Von Südenfed rhythmic foundations, saxophone/drill, drill/typewriter, silence/posthumous voice, Norvus/poultry production. Tightened prose. Draft and page readback true; page commit adefc228a56d8156fddca7fdf9ff168439adb96a. Residual single-recording paragraphs require GLC review. Transcript unchanged. No final acceptance.
