@@ -11,14 +11,19 @@
 .page-body.wrap{padding:0 0 28px}
 .episode-original-art{margin:0 0 12px;padding:0}.episode-original-art img{display:block;width:100%;height:auto;object-fit:contain}
 .page-body .jump{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 20px}
-.page-body .jump::after{content:none;display:none}
+.page-body .jump::after{content:none!important;display:none!important;height:0!important;margin:0!important}
 .page-body .jump>a{display:flex;align-items:center;justify-content:center;min-width:0;min-height:54px;padding:8px;text-align:center;border:2px solid #ffe000;color:#ffe000;font:800 clamp(15px,2.5vw,25px)/1.1 'Barlow Condensed',Impact,sans-serif}
 .page-body .jump>a:hover{background:#ffe000;color:#080d21}
-.episode-archive-paper,.episode-transcript{background:#f2efe4;color:#18243c;padding:clamp(22px,4vw,42px);margin:0 0 24px;overflow-wrap:anywhere}
+.episode-archive-paper,.episode-transcript{background:#f2efe4;color:#18243c;padding:clamp(22px,4vw,42px);margin:0 0 16px;overflow-wrap:anywhere}
+.page-body > #essay{padding-bottom:18px}
+.page-body > #essay > p:last-child{margin-bottom:0}
+.page-body > #transcript{margin-top:0;padding-top:20px;min-height:0}
+#transcript > h2{margin-top:0;margin-bottom:12px}
+#transcript > .ep59-working-transcript{margin:0;padding:0;min-height:0}
 .episode-archive-paper h2,.episode-transcript h2{font:900 clamp(30px,4vw,43px)/1.12 'Barlow Condensed',Impact,sans-serif;color:#17223a;margin:0 0 18px}
 .episode-archive-paper p,.episode-transcript p{font:clamp(16px,1.65vw,18px)/1.82 Georgia,serif;color:#18243c;margin:0 0 18px}
 .episode-transcript a{color:#173b77;text-decoration:underline}
-.episode-transcript .transcript-turn{background:transparent;border:0;border-bottom:1px solid #d7d2c7;border-radius:0;box-shadow:none;padding:16px 0}
+.episode-transcript .transcript-turn{background:transparent;border:0;border-bottom:1px solid #d7d2c7;border-radius:0;box-shadow:none;padding:12px 0;margin:0;max-width:100%}
 .episode-transcript .speaker-tag{display:flex;justify-content:space-between;gap:12px;color:#24365e;font:800 13px/1.5 system-ui,sans-serif;background:transparent}
 .episode-transcript .turn-time{color:#6d7181;font-size:11px;white-space:nowrap}
 .episode-back-to-top a{color:#ffe000;border:1px solid #ffe000;padding:12px 18px;text-decoration:none}
