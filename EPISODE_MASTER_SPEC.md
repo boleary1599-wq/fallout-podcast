@@ -687,3 +687,7 @@ User-confirmed EP6 reference: three navigation boxes side by side in ONE horizon
 body .page-body.wrap > nav.jump{width:100%;box-sizing:border-box;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;margin:0 0 12px!important;align-items:stretch!important}
 ```
 Keep each link border-box, min-width:0, responsive type and equal cell widths; suppress MASTER56 pseudo-art spacer. Do not modify global styles without regression testing. EP59 implementation verified by repository readback; live visual confirmation still pending. Apply this check before publishing subsequent episodes.
+
+
+### EP60 ten-round battery R1 — 44:59–50:17 (9 December 2026)
+Page commit `5135743cdfbc973f86b4f3b8c1fd9f8df03a1a49`; exact full-page readback passed. Compared 78 timestamped raw entries against original page before editing; reorganised four passages into 13 contextual turns, separated recording excerpt, corrected Goodison Park, Mouse on Mars, Von Südenfed, Tromatic Reflexxions and Boer War. Speaker labels inferred, not audio verified; uncertain ASR retained. Essay/layout unchanged; 43 raw passages remain. Next R2 at 50:19. No final approval.
