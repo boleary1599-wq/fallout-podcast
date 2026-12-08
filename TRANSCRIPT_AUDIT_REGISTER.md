@@ -308,3 +308,6 @@ User feedback: residual song=section and transcript insufficiently attributed. R
 
 ### EP60 battery 2 R4 — transcript 00:00–20:00
 97 context-based passages, 32 correction applications; named speakers from explicit prompts, probable labels marked, unresolved contributors unidentified. Original raw retained. Later source entries preserved and regrouped at exact 20-minute boundary. No audio verification; unclear ASR wording remains. Page commit f1144d83a0ca151f1f3128dd8d156bb20be25699, exact readback true. Next 20:00–40:00.
+
+### EP60 battery 2 R5 — transcript 20:00–40:00
+66 contextually attributed passages, 37 correction applications. Explicit prompts used; uncertain boundaries and probable identities marked, no audio verification. R4 edited passages retained, remaining source regrouped at 40-minute boundary. Raw source unchanged. Page commit 28c9d897a40810e2939a77cb381014583fa068f6; exact readback true. Next 40:00–60:00.
