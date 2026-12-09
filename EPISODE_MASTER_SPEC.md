@@ -743,3 +743,7 @@ Source audit: episodes/podbean-e61e6c460ffd7f.html legacy archive shell; transcr
 
 ### EP61 R2 — 9 December 2026
 Canonical shell installed from EP60 reference, commit 730303366252b37881186ca03eda0b3756ed612c; exact repository readback passed. 850px column, split title, Patreon, original audio and Podbean URL, three horizontal navigation boxes with high-specificity grid rule, shared early cover asset verified present, cream essay/transcript panels, four confirmed results, footer and back-to-top. Original notes preserved in details; raw transcript linked. Shared early cover chosen by precedent, not independently confirmed as unique EP61 art. Essay and readable transcript pending; live rendering and audio not verified. Next R3 transcript reconstruction.
+
+
+### EP61 R3 — 9 December 2026
+Page commit e2588ebbe93ff379b271bdc44a6f1c740ef99e22; exact full-page repository readback passed. Reconstructed 1082 timestamped source entries into 118 provisional reading blocks, preserving source wording and order. Isolated 91:57 post-signoff greeting retained in raw source and flagged on page. Raw transcript unchanged. Essay, layout, artwork and results unchanged. Blocks are not verified speaker turns; recognition errors, contextual paragraph sense, audio and live rendering remain outstanding. Next R4 contextual transcript copyedit and speaker attribution, starting at 00:00. No final Bible approval.
