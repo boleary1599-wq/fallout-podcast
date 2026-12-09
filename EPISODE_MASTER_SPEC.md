@@ -759,3 +759,7 @@ Commit a20fb85fdae380bedfc0a48818c0353b10566f6c. Contextual copyedit 10:31–20:
 
 ### EP61 R6 — 9 December 2026
 Commit 88914f8710f2b6968f223897c30ef5aa9fcaf782. Contextual copyedit 20:56–31:09 boundary: 27 correction patterns, 15 paragraph/speaker breaks. Barmy discussion and first vote; Kicker Conspiracy advances. Uncertain Monkees song title retained rather than guessed. Contextual labels not audio verified. Essay, layout, results and later transcript unchanged. Exact readback passed. Next R7 starts 31:09.
+
+
+### EP61 R7 — 9 December 2026
+Commit 83c6135358f7680bc0e66c108923ef094841fdb3. Contextual copyedit 31:09–45:30 boundary: 38 correction patterns and 17 speaker/paragraph breaks. Rose and Bad News Girl discussion; contextual attribution only, uncertain machine wording retained. Essay, results, layout and later transcript unchanged. Exact page readback passed. Next R8 starts 45:30. Audio verification pending.
