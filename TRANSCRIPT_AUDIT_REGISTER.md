@@ -351,3 +351,7 @@ Page commit `36c65ca4f3e2cca3872f61cb2d3173464dad2047`; exact full-page readback
 
 ### EP60 ten-round battery R6 — 70:55–74:55 (9 December 2026)
 Page commit `d4e23696003da4824c13e5d8b260521bd9ebb5df`; exact full-page readback passed. Compared 68 timestamped raw entries against source passage; reconstructed 10 contextual turns, separating Phil, Tim's written comments, Alistair and Ezra's extended reading of That Sound Wiped. Corrected obvious track/artist spellings and likely references; uncertain 'Orbital and Sleaford Mods' recognition retained as a best-effort correction pending audio. Speaker attribution contextual/probable, not audio verified. Essay/layout/results unchanged. 22 raw passages remain. Next R7 at 75:00. No final approval.
+
+
+### EP60 ten-round battery R7 — 75:00–77:14 (9 December 2026)
+Page commit `8442e7854e8479ef8f534770dc8274c7b95ffc43`; exact full-page readback passed. Compared 30 raw timestamped entries with the monolithic source passage; separated Brendan's introduction to Jbak Lois Lane, the recording excerpt and Ezra's response into three contextual turns. Corrected title to Jbak Lois Lane and obvious Mark E. Smith transcription. Ezra attribution is probable, not audio verified; excerpt wording remains raw where unclear. Essay/layout/results unchanged. 21 raw passages remain. Next R8 at 77:20. No final approval.
