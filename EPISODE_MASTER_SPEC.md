@@ -735,3 +735,7 @@ User accepts EP61 and authorizes EP62 R1. EP62 A Cast Gone Maude, page episodes/
 
 ### EP61 status correction — 9 December 2026
 Repository readback confirms EP61 episodes/podbean-e61e6c460ffd7f.html remains a legacy shell without essay or readable transcript. Previous EP62 R1 statement of EP61 acceptance is withdrawn; user questioned completion and repository evidence confirms incomplete. Pause EP62 after source audit; resume EP61 R1. No episode page changes.
+
+
+### EP61 R1 — 9 December 2026
+Source audit: episodes/podbean-e61e6c460ffd7f.html legacy archive shell; transcripts/ep061.txt exists, 92,427 characters, 1,083 timestamped entries, last timestamp 91:57. Opening confirms EP61 and Steve from Church of the Fall. Closing recap 90:30–90:42 confirms Kicker Conspiracy over Barmy, Bad News Girl over Rose, The Acute over W.B., Fibre Book Troll over The Usher. Signoff 91:32; isolated 91:57 greeting flagged for audio review. Essay leads from 84:24–87:26 include lists, narrative, Alain Robbe-Grillet and Robert Aickman; verify exact references before drafting. Preserve original audio, notes, source and Podbean link. R2 canonical layout with horizontal navigation and verified cover. No page edits in R1; audio and speaker verification outstanding. EP62 remains parked.
