@@ -799,3 +799,7 @@ Second contextual pass 45:30–55:21 boundary: 57 correction patterns and 23 add
 
 ### EP61 battery 2 R6 — 9 December 2026
 Second contextual pass 55:21–61:40 boundary: 42 correction patterns and 18 additional paragraph/turn breaks. William Blake, W.B. vocal hook, The Acute and Mark E. Smith solo recordings. Repeated question consolidated with explicit source note; uncertain recitations and speaker changes flagged. Raw source retained; essay/layout/results and later transcript unchanged. Page commit 557834b26398a90b94670e0dc8d01cc63c0b640f; exact readback passed. Next R7 starts 61:40. Audio attribution and live rendering outstanding.
+
+
+### EP61 battery 2 R7 — 9 December 2026
+Second contextual pass 61:40–68:46 boundary: 55 correction patterns and 25 additional paragraph/turn breaks. The Acute lyrics discussion, minor seventh/ninth harmony debate, guitar comparison and vote. Uncertain titles, recognition and attribution flagged; panel banter distinguished from verified facts. Raw source retained; essay/layout/results and later transcript unchanged. Page commit 4177c12efc207e07c68710303c4f8c511be1f17f; exact readback passed. Next R8 starts 68:46. Audio attribution and live rendering outstanding.
