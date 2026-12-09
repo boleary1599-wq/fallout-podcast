@@ -803,3 +803,7 @@ Second contextual pass 55:21–61:40 boundary: 42 correction patterns and 18 add
 
 ### EP61 battery 2 R7 — 9 December 2026
 Second contextual pass 61:40–68:46 boundary: 55 correction patterns and 25 additional paragraph/turn breaks. The Acute lyrics discussion, minor seventh/ninth harmony debate, guitar comparison and vote. Uncertain titles, recognition and attribution flagged; panel banter distinguished from verified facts. Raw source retained; essay/layout/results and later transcript unchanged. Page commit 4177c12efc207e07c68710303c4f8c511be1f17f; exact readback passed. Next R8 starts 68:46. Audio attribution and live rendering outstanding.
+
+
+### EP61 battery 2 R8 — 9 December 2026
+Second contextual pass 68:46–79:32 boundary: 68 correction patterns and 33 additional paragraph/turn breaks. Fibre Book Troll, technology critique, late-era instrumentation, compilation versus album version and panel commentary. Uncertain recognition and speaker changes flagged; raw source retained. Essay/layout/results and later transcript unchanged. Page commit 0e821959143b57dd08833e9d24da69fce0556a35; exact readback passed. Next R9 starts 79:32. Audio attribution and live rendering outstanding.
