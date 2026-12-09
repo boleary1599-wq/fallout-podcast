@@ -715,3 +715,7 @@ Page commit `d4e23696003da4824c13e5d8b260521bd9ebb5df`; exact full-page readback
 
 ### EP60 ten-round battery R7 — 75:00–77:14 (9 December 2026)
 Page commit `8442e7854e8479ef8f534770dc8274c7b95ffc43`; exact full-page readback passed. Compared 30 raw timestamped entries with the monolithic source passage; separated Brendan's introduction to Jbak Lois Lane, the recording excerpt and Ezra's response into three contextual turns. Corrected title to Jbak Lois Lane and obvious Mark E. Smith transcription. Ezra attribution is probable, not audio verified; excerpt wording remains raw where unclear. Essay/layout/results unchanged. 21 raw passages remain. Next R8 at 77:20. No final approval.
+
+
+### EP60 ten-round battery R8 — 77:20–80:47 (9 December 2026)
+Page commit `3c549b0542a36078394bcb302be15dec95729bbf`; exact full-page readback passed. Compared 38 raw timestamped entries with source passages; reconstructed 13 contextual turns across the Jbak Lois Lane studio-sk it discussion, Alistair's response, the listening/whispering comparison, voting and That Sound Wiped preference. Corrected Mouse on Mars, hip-hop and Jbak Lois Lane spellings. Several speaker identities remain unverified and marked probable/unknown; heavily garbled phrases retained rather than invented. Essay/layout/results unchanged. 18 raw passages remain. Next R9 at 80:53. No final approval.
