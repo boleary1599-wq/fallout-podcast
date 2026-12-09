@@ -787,3 +787,7 @@ Second contextual pass 09:40–19:59 boundary: 29 correction patterns, 15 paragr
 
 ### EP61 battery 2 R3 — 9 December 2026
 Second contextual pass 19:59–31:09 boundary: 31 correction patterns, 20 paragraph/turn breaks. Barmy discussion, songwriting and vote, Rose transition. Uncertain Monkees title and other garbled references explicitly flagged; raw source preserved. Audio attribution not verified. Essay/layout/results unchanged. Commit 59fa85aeea20948ddcc4fed34a47a8415a687061; exact readback passed. Next R4 31:09.
+
+
+### EP61 battery 2 R4 — 9 December 2026
+Second contextual pass 31:09–45:30 boundary: 62 correction patterns and additional reading/turn breaks. Rose, Marcia's keyboards, Bad News Girl introduction and soundtrack discussion. Uncertain wording explicitly flagged; raw source preserved. Speaker attribution contextual, not audio verified. Essay/layout/results and later transcript unchanged by scoped replacement. Page commit 482120d34089882d317078d788efcb315c9640a1; exact full-page readback passed. Next R5 starts 45:30. Final audio and live rendering checks outstanding.
