@@ -827,3 +827,7 @@ Reviewed unidentified passages against surrounding questions, musical commentary
 
 ### EP61 final attribution battery R3/5 — 9 December 2026
 Guest attribution: 14 previously unidentified passages assigned provisionally to Steve using interview continuity, personal recollections, Manchester event attendance and Church of the Fall show references. Some brief exchanges are weaker contextual guesses. 25 unidentified labels remain. Dialogue and all non-transcript content unchanged. Page commit 2ba9d34caab3cea4912b142e8f93e42d82615b88; exact readback passed. No audio verification. Next R4 residual speaker attribution.
+
+
+### EP61 final attribution battery R4/5 — 9 December 2026
+User confirmed live roster: Brendan, Phil, Ezra, Al and Steve (sole guest). Tim/Stu may contribute written comments read aloud, not live speech. Assigned all 25 remaining unidentified labels by contextual best guess, plus generic panel label to Brendan; standardized Phil and Al labels and identified Tim readings as provisionally read by Phil. Some short exchanges and the former panel passage are low-confidence guesses, not audio-confirmed. No dialogue wording or non-transcript content changed. Page commit 45309dc0b257527dc1e79233e47cd1585b543629; exact readback passed. Next R5 audit and explicit provisional attribution notice verification.
