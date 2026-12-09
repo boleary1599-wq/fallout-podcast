@@ -731,3 +731,7 @@ Page commit `8f57e3c17b551bf15ef00ee546dff9c42e827754`; exact full-page readback
 
 ### EP62 R1 — 9 December 2026
 User accepts EP61 and authorizes EP62 R1. EP62 A Cast Gone Maude, page episodes/podbean-0573e2045c8e2a.html, legacy archive shell. Raw source transcripts/ep062.txt (61275 characters, 1125 timestamped entries, last timestamp 62:11) exists despite obsolete page placeholder. Closing recap 61:07–61:14 supports Spectre vs Rector, The Littlest Rebel, Cab Driver and Cowboy George as winners. Opening includes cold-open sketch, guest Froze and Spinal Tap feature. Preserve raw source, original notes, audio and Podbean link. Next R2 canonical layout with horizontal navigation boxes and verified cover; essay and readable transcript outstanding. Audio duration and speaker identities not independently verified. No episode-page edits in R1; EP62 not approved.
+
+
+### EP61 status correction — 9 December 2026
+Repository readback confirms EP61 episodes/podbean-e61e6c460ffd7f.html remains a legacy shell without essay or readable transcript. Previous EP62 R1 statement of EP61 acceptance is withdrawn; user questioned completion and repository evidence confirms incomplete. Pause EP62 after source audit; resume EP61 R1. No episode page changes.
