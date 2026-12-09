@@ -695,3 +695,7 @@ Page commit `5135743cdfbc973f86b4f3b8c1fd9f8df03a1a49`; exact full-page readback
 
 ### EP60 ten-round battery R2 — 50:19–55:17 (9 December 2026)
 Page commit `97cfdf6fa1459b3f794beccdb10c4a133d8aef54`; exact full-page readback passed. Compared 65 raw timestamped entries with four original passages, reconstructed 13 contextual turns, separated recording excerpt and Tim's written comments, corrected MES and DBL references. Speaker assignments contextual, not audio verified; unclear ASR retained and full Paragraph Sense Gate not passed. Essay/layout/results unchanged. 39 raw passages remain. Next R3 at 55:20. No final approval.
+
+
+### EP60 ten-round battery R3 — 55:20–60:02 (9 December 2026)
+Page commit `adb183bb652e8dbad850d342a3e34dd9519cc573`; exact full-page readback passed. Compared 83 raw entries against four original passages; reconstructed 33 contextual turns, including Blue Jam discussion, Tim's written comments, vote and next recording introduction. Corrected Wrexham, Dr. Buck, Chicken Yiamas, Jan St. Werner, Mouse on Mars, Pander! Panda! Panzer! and obvious voting ASR. Nervous Norvus marked probable; other garbled wording retained. Speaker assignments not audio verified; full Paragraph Sense Gate not passed. Essay/layout/results unchanged. 35 raw passages remain. Next R4 at 60:06. No final approval.
