@@ -839,3 +839,7 @@ Final repository acceptance audit: {"labels":227,"rosterOnly":true,"generic":0,"
 
 ### SEO campaign R1–R2 — 10 December 2026
 R1: Search Console screenshots confirm 2 indexed pages, sitemap submission accepted but processing failed with 0 discovered; live URL test confirms sitemap accessible to Google. Repository sitemap contains 215 unique in-scope URLs. Recheck after 48 hours; root cause not established. R2: self-referencing canonical tags added to index.html, episode-1.html, episode-2.html and episodes/podbean-fa2d58cfa40cb1.html; exact repository readback passed for all four. Homepage canonical is project root. No other HTML changed. Pilot only; remaining pages and live deployment verification outstanding. Next R3 canonical rollout audit.
+
+
+### SEO R3 — canonical rollout
+GitHub Actions run 48417363202 completed successfully; guarded sitemap-wide script validates existing canonical tags, adds missing tags, checks exact byte readback and reruns after commit. Five independent repository spot checks at sitemap positions 25, 60, 100, 150, 214 (zero-based) passed. User screenshot shows Pages deployment #806 successful. 215 sitemap URLs covered by workflow; independent live HTML audit and Google indexing remain outstanding. R3 banked at repository/workflow level. Next R4 live canonical and crawl audit.
