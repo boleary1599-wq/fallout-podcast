@@ -703,3 +703,7 @@ Page commit `adb183bb652e8dbad850d342a3e34dd9519cc573`; exact full-page readback
 
 ### EP60 ten-round battery R4 — 60:06–65:40 (9 December 2026)
 Page commit `9631cccfa2657c55d80f29022af17f0a3d32975e`; exact full-page readback passed. Compared source passages with timestamped raw text; edited 92 entries into 12 contextual turns, separating Back to Animals recording, Phil/Ezra/Alistair responses, Tim's comments and appraisal recording. Corrected clear names and ASR (MES, Back to Animals, St. Werner, cheerful Charlie). Remaining garbled phrases at 60:50–60:57, 63:43, 64:28–64:31 and 65:03–65:36 require audio review; speaker assignments contextual, not audio verified. Full Paragraph Sense Gate not passed. Essay/layout/results unchanged. 30 raw passages remain. Next R5 at 65:43.
+
+
+### EP60 ten-round battery R5 — 65:43–70:52 (9 December 2026)
+Page commit `36c65ca4f3e2cca3872f61cb2d3173464dad2047`; exact full-page readback passed. Compared 78 raw timestamped entries against the existing source passage; reconstructed 22 contextual turns across the appraisal discussion, Ezra's post-capitalist/post-colonialist observation, Alien/working-class comparison, voting and the That Sound Wiped excerpt. Corrected clear episode references including English Dreaming, That Sound Wiped and Jbak Lois Lane. Speaker labels remain contextual/probable, not audio verified; garbled ASR wording retained where uncertain. Full Paragraph Sense Gate not passed. Essay/layout/results unchanged. 26 raw passages remain. Next R6 at 70:55. No final approval.
