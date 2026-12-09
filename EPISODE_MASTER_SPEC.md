@@ -707,3 +707,7 @@ Page commit `9631cccfa2657c55d80f29022af17f0a3d32975e`; exact full-page readback
 
 ### EP60 ten-round battery R5 — 65:43–70:52 (9 December 2026)
 Page commit `36c65ca4f3e2cca3872f61cb2d3173464dad2047`; exact full-page readback passed. Compared 78 raw timestamped entries against the existing source passage; reconstructed 22 contextual turns across the appraisal discussion, Ezra's post-capitalist/post-colonialist observation, Alien/working-class comparison, voting and the That Sound Wiped excerpt. Corrected clear episode references including English Dreaming, That Sound Wiped and Jbak Lois Lane. Speaker labels remain contextual/probable, not audio verified; garbled ASR wording retained where uncertain. Full Paragraph Sense Gate not passed. Essay/layout/results unchanged. 26 raw passages remain. Next R6 at 70:55. No final approval.
+
+
+### EP60 ten-round battery R6 — 70:55–74:55 (9 December 2026)
+Page commit `d4e23696003da4824c13e5d8b260521bd9ebb5df`; exact full-page readback passed. Compared 68 timestamped raw entries against source passage; reconstructed 10 contextual turns, separating Phil, Tim's written comments, Alistair and Ezra's extended reading of That Sound Wiped. Corrected obvious track/artist spellings and likely references; uncertain 'Orbital and Sleaford Mods' recognition retained as a best-effort correction pending audio. Speaker attribution contextual/probable, not audio verified. Essay/layout/results unchanged. 22 raw passages remain. Next R7 at 75:00. No final approval.
