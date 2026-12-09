@@ -807,3 +807,7 @@ Second contextual pass 61:40–68:46 boundary: 55 correction patterns and 25 add
 
 ### EP61 battery 2 R8 — 9 December 2026
 Second contextual pass 68:46–79:32 boundary: 68 correction patterns and 33 additional paragraph/turn breaks. Fibre Book Troll, technology critique, late-era instrumentation, compilation versus album version and panel commentary. Uncertain recognition and speaker changes flagged; raw source retained. Essay/layout/results and later transcript unchanged. Page commit 0e821959143b57dd08833e9d24da69fce0556a35; exact readback passed. Next R9 starts 79:32. Audio attribution and live rendering outstanding.
+
+
+### EP61 battery 2 R9 — 9 December 2026
+Second contextual pass 79:32–91:32 sign-off: 96 correction patterns and 43 additional paragraph/turn breaks. Late-era discussion, Louder Than Words, The Usher, literary references, final vote and farewell. Uncertain recognition and attribution flagged; raw source retained, including 91:57 apparent restart outside sign-off. Essay/layout/results unchanged. Page commit cd382724e35d34f0fdfc52ce1639c1b603cd1dfd; exact readback passed. Second contextual pass now covers the full episode through sign-off. Next R10 acceptance audit; audio attribution and live rendering outstanding.
