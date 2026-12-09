@@ -783,3 +783,7 @@ User inspection: essay and formatting close; transcript needs work. Essay title 
 
 ### EP61 battery 2 R2 — 9 December 2026
 Second contextual pass 09:40–19:59 boundary: 29 correction patterns, 15 paragraph/turn breaks. Football discussion, prescience and opening Barmy exchange. Ambiguities flagged, raw source preserved; audio attribution not verified. Essay/layout/results unchanged. Commit 623d0dcfb5a6a2dd363f22568c1f1b5fe18aeffc; exact readback passed. Next R3 19:59.
+
+
+### EP61 battery 2 R3 — 9 December 2026
+Second contextual pass 19:59–31:09 boundary: 31 correction patterns, 20 paragraph/turn breaks. Barmy discussion, songwriting and vote, Rose transition. Uncertain Monkees title and other garbled references explicitly flagged; raw source preserved. Audio attribution not verified. Essay/layout/results unchanged. Commit 59fa85aeea20948ddcc4fed34a47a8415a687061; exact readback passed. Next R4 31:09.
