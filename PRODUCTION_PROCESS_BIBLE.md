@@ -146,3 +146,9 @@ The Round 10 companion page was approved for publication and deployed to [Episod
 For GLC FALL, start with the whole episode transcript. Use the B-sides to carry the argument and bring in the album and wider conversation wherever they sharpen a musical judgment. Check word choice, sentences, paragraphs, tone and the substance of the argument. Write independent criticism with no host names and no song-by-song sections. Mark speculation and credit outside factual sources. Show the complete essay for approval before publishing it.
 
 Live readback verified the essay heading, loaded cover, all 654 cues through the outro, three results rows, and working embedded playback. The live page had no horizontal overflow in the 349 px viewport tested. The published page matches the approved Round 10 preview.
+
+### GLC FALL — check the essay for disguised track-by-track writing
+
+Check the paragraph outline as well as the headings. If the outline reads like the track list, the essay still has a song-per-section structure even as continuous prose. Flag runs of consecutive paragraphs that each introduce, assess and leave behind one song. Rebuild those passages around a disagreement, a musical decision or a comparison. Let songs recur where a later example changes the earlier judgment. The B-sides can carry the argument, with the album and the whole episode transcript supplying context and counterexamples. A track can have a close-reading paragraph when it earns that space inside the larger argument.
+
+For transcripts, use speaker names only where the audio or isolated tracks support the attribution. Split cues that contain a speaker change and keep unverified passages explicitly unassigned. Keep the full transcript visible on the page.
