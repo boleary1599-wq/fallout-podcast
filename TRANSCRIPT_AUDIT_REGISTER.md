@@ -339,3 +339,7 @@ Page commit `97cfdf6fa1459b3f794beccdb10c4a133d8aef54`; exact full-page readback
 
 ### EP60 ten-round battery R3 — 55:20–60:02 (9 December 2026)
 Page commit `adb183bb652e8dbad850d342a3e34dd9519cc573`; exact full-page readback passed. Compared 83 raw entries against four original passages; reconstructed 33 contextual turns, including Blue Jam discussion, Tim's written comments, vote and next recording introduction. Corrected Wrexham, Dr. Buck, Chicken Yiamas, Jan St. Werner, Mouse on Mars, Pander! Panda! Panzer! and obvious voting ASR. Nervous Norvus marked probable; other garbled wording retained. Speaker assignments not audio verified; full Paragraph Sense Gate not passed. Essay/layout/results unchanged. 35 raw passages remain. Next R4 at 60:06. No final approval.
+
+
+### EP60 ten-round battery R4 — 60:06–65:40 (9 December 2026)
+Page commit `9631cccfa2657c55d80f29022af17f0a3d32975e`; exact full-page readback passed. Compared source passages with timestamped raw text; edited 92 entries into 12 contextual turns, separating Back to Animals recording, Phil/Ezra/Alistair responses, Tim's comments and appraisal recording. Corrected clear names and ASR (MES, Back to Animals, St. Werner, cheerful Charlie). Remaining garbled phrases at 60:50–60:57, 63:43, 64:28–64:31 and 65:03–65:36 require audio review; speaker assignments contextual, not audio verified. Full Paragraph Sense Gate not passed. Essay/layout/results unchanged. 30 raw passages remain. Next R5 at 65:43.
