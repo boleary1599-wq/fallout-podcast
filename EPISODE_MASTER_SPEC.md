@@ -823,3 +823,7 @@ User practical review: page acceptable apart from speaker attribution, particula
 
 ### EP61 final attribution battery R2/5 — 9 December 2026
 Reviewed unidentified passages against surrounding questions, musical commentary and voting sequences. 25 best-effort contextual labels assigned to Brendan, Ezra and Phillip (including reading Tim’s votes); 39 unidentified labels remain for guest and residual attribution rounds. No spoken wording or non-transcript content changed. Page commit a7109c47b1d566559ee860d0bd1a72b38dea773d; exact readback passed. Guesses are not audio-confirmed. Next R3 guest attribution.
+
+
+### EP61 final attribution battery R3/5 — 9 December 2026
+Guest attribution: 14 previously unidentified passages assigned provisionally to Steve using interview continuity, personal recollections, Manchester event attendance and Church of the Fall show references. Some brief exchanges are weaker contextual guesses. 25 unidentified labels remain. Dialogue and all non-transcript content unchanged. Page commit 2ba9d34caab3cea4912b142e8f93e42d82615b88; exact readback passed. No audio verification. Next R4 residual speaker attribution.
