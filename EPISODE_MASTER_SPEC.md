@@ -795,3 +795,7 @@ Second contextual pass 31:09–45:30 boundary: 62 correction patterns and additi
 
 ### EP61 battery 2 R5 — 9 December 2026
 Second contextual pass 45:30–55:21 boundary: 57 correction patterns and 23 additional paragraph/turn breaks. Bad News Girl, Michael Clark exhibition, Sonic Youth comparison, vote and W.B. opening discussion. Unclear recognition flagged; raw source unchanged. Speaker attribution contextual, not audio verified. Essay/layout/results and later transcript unchanged by scoped replacement. Page commit ee139cf98ec03e9a22cb9bec03fc48cbbc16d710; exact full-page readback passed. Next R6 starts 55:21. Audio and live rendering checks outstanding.
+
+
+### EP61 battery 2 R6 — 9 December 2026
+Second contextual pass 55:21–61:40 boundary: 42 correction patterns and 18 additional paragraph/turn breaks. William Blake, W.B. vocal hook, The Acute and Mark E. Smith solo recordings. Repeated question consolidated with explicit source note; uncertain recitations and speaker changes flagged. Raw source retained; essay/layout/results and later transcript unchanged. Page commit 557834b26398a90b94670e0dc8d01cc63c0b640f; exact readback passed. Next R7 starts 61:40. Audio attribution and live rendering outstanding.
