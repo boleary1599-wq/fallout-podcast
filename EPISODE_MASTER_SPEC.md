@@ -691,3 +691,7 @@ Keep each link border-box, min-width:0, responsive type and equal cell widths; s
 
 ### EP60 ten-round battery R1 — 44:59–50:17 (9 December 2026)
 Page commit `5135743cdfbc973f86b4f3b8c1fd9f8df03a1a49`; exact full-page readback passed. Compared 78 timestamped raw entries against original page before editing; reorganised four passages into 13 contextual turns, separated recording excerpt, corrected Goodison Park, Mouse on Mars, Von Südenfed, Tromatic Reflexxions and Boer War. Speaker labels inferred, not audio verified; uncertain ASR retained. Essay/layout unchanged; 43 raw passages remain. Next R2 at 50:19. No final approval.
+
+
+### EP60 ten-round battery R2 — 50:19–55:17 (9 December 2026)
+Page commit `97cfdf6fa1459b3f794beccdb10c4a133d8aef54`; exact full-page readback passed. Compared 65 raw timestamped entries with four original passages, reconstructed 13 contextual turns, separated recording excerpt and Tim's written comments, corrected MES and DBL references. Speaker assignments contextual, not audio verified; unclear ASR retained and full Paragraph Sense Gate not passed. Essay/layout/results unchanged. 39 raw passages remain. Next R3 at 55:20. No final approval.
