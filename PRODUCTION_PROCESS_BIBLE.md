@@ -130,3 +130,10 @@ Round 3 copyedited the cues starting at 10:01 through 19:58, covering the two so
 ### Bside the Bsides Episode 6 — Blur’s 13
 
 Approved cover: `outputs/blur-13-cover-approved.jpg`, 1600 × 1600, SHA-256 `8473e45eac54c58f0e0883b7cf23c01264f70af61059ac23adaf8d435555fd94`. Audio: `outputs/blur-13-7s-review.mp3`, 1:11:29.093, 192 kbps stereo, −16.3 LUFS, −1.8 dBTP. Twenty cuts from on-air playback form a seven-second collage at each end. Machine transcript: `outputs/blur-13-transcript-7s.srt`; timestamps shifted seven seconds to match the intro. Wait for the user’s launch approval before public release.
+
+### Blur’s 13 — human review sign-off, 9 December 2026
+
+- **Audio approved.** Bank `outputs/blur-13-stronger-review.mp3` (SHA-256 `a34aead10029964ea781d9e9f135e18b1b74e71f46df8718c23662c5e085643d`). Compared level-matched samples before applying the selected stronger room-sound reduction to shared dialogue, with the identified music passing around that treatment. Verified 1:11:29.093, 192 kbps stereo, −16.5 LUFS, −1.9 dBTP, closing speech and both seven-second collages.
+- **Blurb approved.** Use the `13 + 6!!` copy in `outputs/blur-13-episode-review-v13.html`. Keep the clues in the body, then list the six tracks at the end without spoiling the results.
+- **Artwork approved.** Use the banked `outputs/blur-13-cover-approved.jpg` documented above.
+- Next, save and verify the Podbean draft in O.U.T/O.F.F. Obtain explicit launch approval before publishing.
