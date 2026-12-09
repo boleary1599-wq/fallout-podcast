@@ -1,0 +1,24 @@
+name: SEO canonical rollout
+on:
+  push:
+    paths:
+      - '.github/workflows/seo-canonical-rollout.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rollout:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/seo_canonical_rollout.py
+      - run: |
+          git diff --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- '*.html'
+          if ! git diff --cached --quiet; then
+            git commit -m "SEO R3: sitemap canonical rollout"
+            git push
+          fi
+          python3 scripts/seo_canonical_rollout.py
