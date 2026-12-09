@@ -819,3 +819,7 @@ Acceptance audit of page at R9 commit cd382724e35d34f0fdfc52ce1639c1b603cd1dfd. 
 
 ### EP61 final attribution battery R1/5 — 9 December 2026
 User practical review: page acceptable apart from speaker attribution, particularly Brendan labelled Host. User requests best contextual guesses rather than generic labels when uncertain. Keep one explicit provisional attribution disclaimer; do not claim audio verification. Reviewed all 95 Host-labelled excerpts; renamed to Brendan based on recurring moderator role and user confirmation, retaining existing two Brendan labels. No generic Host labels remain. Essay, artwork, layout, results and spoken wording unchanged. Page commit cef518ced49abc4909d3dfe330ababbba1931118; exact readback passed. Next R2 regular contributors; R3 guest attribution; R4 remaining unidentified turns; R5 final acceptance. Audio verification remains outstanding.
+
+
+### EP61 final attribution battery R2/5 — 9 December 2026
+Reviewed unidentified passages against surrounding questions, musical commentary and voting sequences. 25 best-effort contextual labels assigned to Brendan, Ezra and Phillip (including reading Tim’s votes); 39 unidentified labels remain for guest and residual attribution rounds. No spoken wording or non-transcript content changed. Page commit a7109c47b1d566559ee860d0bd1a72b38dea773d; exact readback passed. Guesses are not audio-confirmed. Next R3 guest attribution.
