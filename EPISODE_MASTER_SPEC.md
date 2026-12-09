@@ -763,3 +763,7 @@ Commit 88914f8710f2b6968f223897c30ef5aa9fcaf782. Contextual copyedit 20:56–31:
 
 ### EP61 R7 — 9 December 2026
 Commit 83c6135358f7680bc0e66c108923ef094841fdb3. Contextual copyedit 31:09–45:30 boundary: 38 correction patterns and 17 speaker/paragraph breaks. Rose and Bad News Girl discussion; contextual attribution only, uncertain machine wording retained. Essay, results, layout and later transcript unchanged. Exact page readback passed. Next R8 starts 45:30. Audio verification pending.
+
+
+### EP61 R8 — 9 December 2026
+Commit da473dcfa8354d0d4f380fa990ac9e572e991512. Contextual copyedit 45:30–61:40 boundary: 37 correction patterns and 24 paragraph/speaker breaks. Bad News Girl vote, W.B. and opening The Acute discussion. Contextual attribution and unresolved recognition errors require audio review; essay, layout, results and later transcript unchanged. Exact page readback passed. Next R9 starts 61:40.
