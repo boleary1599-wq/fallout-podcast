@@ -779,3 +779,7 @@ Commit 9273200394206ec37a9eb69d81d9fdb2437f5d99. Installed 1722-word thematic cr
 
 ### EP61 battery 2 R1 — 9 December 2026
 User inspection: essay and formatting close; transcript needs work. Essay title must not repeat episode title. Renamed essay The Art of Productive Damage, preserved body and layout. Opening 00:00–09:40 second pass: 23 correction patterns, 14 reading breaks, unclear wording flagged. Original raw source retained; attribution/audio review pending. Commit 87c4fff3f791f429c314ab60c9898567290ad41f; exact readback passed. Next R2 starts 09:40.
+
+
+### EP61 battery 2 R2 — 9 December 2026
+Second contextual pass 09:40–19:59 boundary: 29 correction patterns, 15 paragraph/turn breaks. Football discussion, prescience and opening Barmy exchange. Ambiguities flagged, raw source preserved; audio attribution not verified. Essay/layout/results unchanged. Commit 623d0dcfb5a6a2dd363f22568c1f1b5fe18aeffc; exact readback passed. Next R3 19:59.
