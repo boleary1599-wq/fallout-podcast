@@ -747,3 +747,7 @@ Canonical shell installed from EP60 reference, commit 730303366252b37881186ca03e
 
 ### EP61 R3 — 9 December 2026
 Page commit e2588ebbe93ff379b271bdc44a6f1c740ef99e22; exact full-page repository readback passed. Reconstructed 1082 timestamped source entries into 118 provisional reading blocks, preserving source wording and order. Isolated 91:57 post-signoff greeting retained in raw source and flagged on page. Raw transcript unchanged. Essay, layout, artwork and results unchanged. Blocks are not verified speaker turns; recognition errors, contextual paragraph sense, audio and live rendering remain outstanding. Next R4 contextual transcript copyedit and speaker attribution, starting at 00:00. No final Bible approval.
+
+
+### EP61 R4 — 9 December 2026
+Commit 24f34519bd8ceabc3a550ad8d46cd5f88ec74ae8. Contextual opening copyedit 00:00–10:31 boundary: 24 recognition correction patterns and 15 contextual speaker breaks, with host role used where name not established. Unclear machine wording retained pending audio; speaker labels contextual, not audio verified. Later transcript, essay, layout and results unchanged. Exact page readback passed. Next R5 resumes at 10:31. Not final transcript acceptance.
