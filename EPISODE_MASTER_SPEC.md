@@ -775,3 +775,7 @@ Commit d5f98401c35de5b9c82e916eb1eb15fe6c957345. Contextual copyedit 61:40–91:
 
 ### EP61 R10 — 9 December 2026
 Commit 9273200394206ec37a9eb69d81d9fdb2437f5d99. Installed 1722-word thematic critical essay, 17 paragraphs, three thematic headings, no host names, source-grounded musical and literary detail. Exact page readback passed; transcript, artwork, navigation and four results unchanged. GLC self-audit: thematic integration and specificity pass; final 95/100 acceptance withheld pending independent editorial polish, byline confirmation, audio review and live rendering. Existing R2 navigation-before-artwork order retained as approved checkpoint but differs from canonical spec; requires user review. First battery complete, not final Bible acceptance.
+
+
+### EP61 battery 2 R1 — 9 December 2026
+User inspection: essay and formatting close; transcript needs work. Essay title must not repeat episode title. Renamed essay The Art of Productive Damage, preserved body and layout. Opening 00:00–09:40 second pass: 23 correction patterns, 14 reading breaks, unclear wording flagged. Original raw source retained; attribution/audio review pending. Commit 87c4fff3f791f429c314ab60c9898567290ad41f; exact readback passed. Next R2 starts 09:40.
