@@ -137,3 +137,12 @@ Approved cover: `outputs/blur-13-cover-approved.jpg`, 1600 × 1600, SHA-256 `847
 - **Blurb approved.** Use the `13 + 6!!` copy in `outputs/blur-13-episode-review-v13.html`. Keep the clues in the body, then list the six tracks at the end without spoiling the results.
 - **Artwork approved.** Use the banked `outputs/blur-13-cover-approved.jpg` documented above.
 - Next, save and verify the Podbean draft in O.U.T/O.F.F. Obtain explicit launch approval before publishing.
+
+
+## Bside the Bsides Episode 6 website release — 9 December 2026
+
+The Round 10 companion page was approved for publication and deployed to [Episode 6: 13!](https://boleary1599-wq.github.io/fallout-podcast/bside-the-bsides-13.html). It includes the Bside the Bsides logo above the episode title, approved cover, embedded Podbean audio, the 1,881-word essay “How Much Song Does Blur Need?” by Kit Vale (pen name), all 654 transcript cues open by default, episode results, and the listener vote.
+
+For GLC FALL, start with the whole episode transcript. Use the B-sides to carry the argument and bring in the album and wider conversation wherever they sharpen a musical judgment. Check word choice, sentences, paragraphs, tone and the substance of the argument. Write independent criticism with no host names and no song-by-song sections. Mark speculation and credit outside factual sources. Show the complete essay for approval before publishing it.
+
+Live readback verified the essay heading, loaded cover, all 654 cues through the outro, three results rows, and working embedded playback. The live page had no horizontal overflow in the 349 px viewport tested. The published page matches the approved Round 10 preview.
