@@ -10,3 +10,6 @@ Release title (year) first; essay title in quotation marks second; byline Arthur
 
 ## Latest checkpoint — 2026-12-10
 001 Forever Since Breakfast approved Draft 2 uploaded; index links both essays, release-first titles and quoted essay titles with fictional byline. Next release: Sandbox, subject to chronology verification. Exact bibliography URLs, artwork, full GLC protocol and live deployment remain unverified. Earlier provisional GLC score 96/100 is not independently validated.
+
+## Checkpoint — entry 003
+Sandbox (1987), approved Draft 2 uploaded and indexed. Provisional GLC FALL score 95/100. Bibliography URLs, factual and musical attributions, original GLC protocol, artwork and live deployment remain unverified. Next candidate: Self-Inflicted Aerial Nostalgia (1989), verify chronology before proceeding.
