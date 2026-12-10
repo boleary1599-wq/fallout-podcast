@@ -13,3 +13,6 @@ Release title (year) first; essay title in quotation marks second; byline Arthur
 
 ## Checkpoint — entry 003
 Sandbox (1987), approved Draft 2 uploaded and indexed. Provisional GLC FALL score 95/100. Bibliography URLs, factual and musical attributions, original GLC protocol, artwork and live deployment remain unverified. Next candidate: Self-Inflicted Aerial Nostalgia (1989), verify chronology before proceeding.
+
+## Fanzine design checkpoint
+Approved cream/black/muted-red masthead, shared stylesheet, chronological index and previous/next essay navigation implemented. Preserve essay text. Original cover artwork only; numbered placeholders until verified image URLs are available. No invented drawings. Live rendering and bibliography links pending verification.
