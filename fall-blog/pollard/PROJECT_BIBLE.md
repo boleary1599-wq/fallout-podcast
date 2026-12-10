@@ -7,3 +7,6 @@ Chronological original releases across all Pollard projects, including singles, 
 
 ## Editorial format
 Release title (year) first; essay title in quotation marks second; byline Arthur P. Hargreaves (fictional pen name). Apply to every entry and index. Forever Since Breakfast second draft approved; publication and source validation pending.
+
+## Latest checkpoint — 2026-12-10
+001 Forever Since Breakfast approved Draft 2 uploaded; index links both essays, release-first titles and quoted essay titles with fictional byline. Next release: Sandbox, subject to chronology verification. Exact bibliography URLs, artwork, full GLC protocol and live deployment remain unverified. Earlier provisional GLC score 96/100 is not independently validated.
