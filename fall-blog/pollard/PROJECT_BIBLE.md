@@ -16,3 +16,6 @@ Sandbox (1987), approved Draft 2 uploaded and indexed. Provisional GLC FALL scor
 
 ## Fanzine design checkpoint
 Approved cream/black/muted-red masthead, shared stylesheet, chronological index and previous/next essay navigation implemented. Preserve essay text. Original cover artwork only; numbered placeholders until verified image URLs are available. No invented drawings. Live rendering and bibliography links pending verification.
+
+## OMS registration — 10 December 2026
+Archive linked from https://boleary1599-wq.github.io/documenting-my-shhh/writing-hub.html . Annual BOB retrospectives for every year, separate from release numbering. Each release essay uses a distinct fictional critic derived from Suitcase 1 tracks in order; tracklist and bylines pending verification. BOB ’88 ‘The Imaginary Rock Star’ remains a draft pending full GLCF and source verification. Live design and original sleeve installation outstanding.
