@@ -96,3 +96,7 @@ Use original release month and year in numbered record essay headings, browser t
 
 ## BOB ’84 Draft 1 checkpoint — 12 December 2026
 Before the Basement Closed, Arthur P. Hargreaves. Draft presented, not approved. Fresh verification: https://www.concertarchives.org/bands/guided-by-voices?year=1984 lists four dates, but https://www.gbvdb.com/albums.asp?formatid=33 attributes two 1984 Gilly’s gigs to fig. 4; do not assume same dates until individual entries inspected. Thesis: public local band and private recording practice coexisted; do not imply 1984 withdrawal. Other provisional references: Terrascope 1993, Dayton Voice 1998, Melody Maker 1995, academic study 2024 DOI 10.1080/19401159.2024.2346995, Critics’ Choice 1994, Marc Allan 1995, CMJ July 1994, Pollard discography, Concert Archives 1985. Eleven bibliography entries but only ten numbered inline citations; source gate fails until all contribute explicitly and original passages checked. Draft 2 required, no publication. Master index not freshly retrieved.
+
+
+## Pre-1984 editorial boundary — CEO decision
+BOB ’84 is the earliest full-length annual retrospective, revised working title The Unrecorded Life: conflicting dates, pre-fame undocumented lives, retrospective myth-making and limits of evidence. Earlier Pollard history belongs in a separate appendix/addendum of shorter pieces, not additional main annual essays, to avoid overwhelming the blog with pre-GBV material. Keep uncertainty explicit; appendix format and individual topics pending approval.
