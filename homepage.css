@@ -78,7 +78,7 @@
 .site-head .head-row nav .header-patreon-link:hover{text-decoration:underline!important}
 .patreon-cash-label{color:#f5f0de;font-size:.75em;display:inline-block;margin-right:.5em;letter-spacing:.03em}
 @media(max-width:600px){.site-head .head-row nav .header-patreon-link{font-size:12px!important}.patreon-cash-label{display:block;margin:0 0 3px}}
-.secret-results-door{display:flex;justify-content:center;align-items:center;margin:34px auto 10px;width:26px;height:39px;background:#ffe000;border:2px solid #14192a;border-radius:11px 11px 2px 2px;box-shadow:inset -4px 0 #d8b600,2px 3px 0 #050916;transform:rotate(-3deg);text-decoration:none;transition:transform .15s,filter .15s}
+.secret-results-door{display:flex;justify-content:center;align-items:center;margin:34px auto 10px;width:36px;height:54px;background:#ffe000;border:2px solid #14192a;border-radius:11px 11px 2px 2px;box-shadow:inset -4px 0 #d8b600,2px 3px 0 #050916;transform:rotate(-3deg);text-decoration:none;transition:transform .15s,filter .15s}
 .secret-results-door:hover,.secret-results-door:focus-visible{transform:rotate(0deg) scale(1.2);filter:brightness(1.1)}
 .secret-results-door::after{content:"";width:4px;height:4px;border-radius:50%;background:#14192a;margin-left:11px}
 .secret-results-door:focus-visible{outline:2px solid #ffe000;outline-offset:5px}
