@@ -82,3 +82,6 @@
 .secret-results-door:hover,.secret-results-door:focus-visible{transform:rotate(0deg) scale(1.2);filter:brightness(1.1)}
 .secret-results-door::after{content:"";width:4px;height:4px;border-radius:50%;background:#14192a;margin-left:11px}
 .secret-results-door:focus-visible{outline:2px solid #ffe000;outline-offset:5px}
+
+/* Weathered panel doors */
+.homepage-yellow-doors .secret-results-door{width:48px;height:72px;border-radius:2px;border:3px solid #b79b54;background:repeating-linear-gradient(91deg,#0000 0 8px,#80500622 9px 10px),linear-gradient(105deg,#e2a80b,#ffd62e 48%,#c58b09);box-shadow:inset 0 0 0 2px #74520e,inset -5px 0 #9c6d18,3px 4px 0 #050916;transform:none}.homepage-yellow-doors .secret-results-door::before{content:"";position:absolute;inset:23px 7px 7px;border:2px groove #b17d16;background:linear-gradient(transparent 44%,#93620e 45% 50%,#ffe05a 51% 55%,transparent 56%)}.homepage-yellow-doors .secret-results-door::after{position:absolute;right:5px;top:39px;background:#41371e;box-shadow:1px 1px #eee0a2}.homepage-yellow-doors .secret-results-door span{top:10px!important;background:#f6e5ae;font-size:8px!important;padding:2px 0;z-index:1}.homepage-yellow-doors .secret-results-door:hover{transform:scale(1.12)}
