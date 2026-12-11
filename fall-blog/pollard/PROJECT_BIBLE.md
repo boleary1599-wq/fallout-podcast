@@ -104,3 +104,7 @@ BOB ’84 is the earliest full-length annual retrospective, revised working titl
 
 ## BOB ’84 publication
 CEO approved Draft 2, The Unrecorded Life, Arthur P. Hargreaves. Published bob-84.html and indexed first; eleven references, provisional GLC 96/100, HRILS 19/20. Historical uncertainty central; direct source rechecks and live deployment remain outstanding. Earliest main retrospective; pre-1984 appendix deferred. Eleven essays total.
+
+
+## Public launch preparation
+CEO approved redesign, transparency and outreach. Original SVG cut-paper masthead and olive/tobacco CSS implemented; index and eleven essays switched to index,follow, repository readback verified. Index includes AI-assisted drafting/human editorial direction and fictional byline disclosure. Live visual review, source audit, site-wide robots restrictions and actual outreach remain outstanding. Do not claim public launch complete. Outreach priority GBV specialists and historical corrections, then indie communities; verify community rules first.
