@@ -127,3 +127,7 @@ CEO directed implementation using existing actual sleeve fragments, not faded wa
 
 ## Four-fragment correction — 12 December 2026
 CEO supplied four distinct original crops: ochre/turquoise texture, standing figure/field, foliage/path/red rule, blue/red sleeve lettering. All four embedded as separate compressed WebP CSS assets; repeated strips, opaque panels, page surround, number tiles and footer use them rather than the circular portrait. Blue heavy sans typography approximates original lettering; exact font unknown. CSS and index exact readback passed, CSS commit d1c3a701d8bcb9de1f3ff2fc97d70a8efe35a04e. Live rendering, image decode in browser, artwork rights and visual acceptance pending. No essay content changed.
+
+
+## Continuous sleeve refinement
+CEO confirmed newer version visible and improved, but rejected visible joins. CSS now extends and overlaps the four supplied fragments with feathered transitions, removes tile gutters and retains red sleeve-inspired rules and blue typography. CSS and index readback verified; live visual acceptance pending. Extension is CSS scaling/blending, not reconstructed original artwork.
