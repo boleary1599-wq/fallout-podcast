@@ -112,3 +112,7 @@ CEO approved redesign, transparency and outreach. Original SVG cut-paper masthea
 
 ## GLC anecdotal vitality audit
 CEO requests all eleven essays rechecked for developed mini-anecdotes, without word-count inflation. Replace abstract exposition with documented human stakes, irony and narrative movement; never invent dialogue, setting, emotions or details. Retain citations, qualifications and 1000-word ceiling; compare before/after counts and preserve strong existing anecdotes. BOB84 Sprout paragraph revised and repository verified; remaining ten detailed audits pending. Live deployment unresolved; stylesheet cache-bust attempted, no push workflow returned.
+
+
+## Anecdotal vitality first archive-wide pass
+All eleven essays inspected and one targeted passage revised per essay: Sprout spectator/performer; Highwaymen rivalry; opening pressing boxes; Heustat duet; abandoned finished master; smashing surplus records; borrowed money/500 copies; Sprout recording; advertised missing EP; glossy sleeve compensation; disputed fly incident. All replacements no longer than originals (combined reduction 112 words by whitespace counts if all applied). Existing strong anecdotes preserved. Ten exact readbacks passed; glossy sleeve edit exact readback initially failed, subsequent readback confirms revised opening present. This is a targeted first pass, not exhaustive source revalidation or full GLC rescoring. Live deployment remains unverified.
