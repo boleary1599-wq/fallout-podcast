@@ -19,3 +19,6 @@ Approved cream/black/muted-red masthead, shared stylesheet, chronological index 
 
 ## OMS registration — 10 December 2026
 Archive linked from https://boleary1599-wq.github.io/documenting-my-shhh/writing-hub.html . Annual BOB retrospectives for every year, separate from release numbering. Each release essay uses a distinct fictional critic derived from Suitcase 1 tracks in order; tracklist and bylines pending verification. BOB ’88 ‘The Imaginary Rock Star’ remains a draft pending full GLCF and source verification. Live design and original sleeve installation outstanding.
+
+## Index navigation — 11 December 2026
+Quoted essay titles are direct links to their essays; redundant READ ESSAY links removed. Release headings and existing design retained. All three index links verified by source readback, commit 30df6204102e69210f83d0500a7b38bc90090e53. Live rendering pending.
