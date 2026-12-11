@@ -135,3 +135,7 @@ CEO confirmed newer version visible and improved, but rejected visible joins. CS
 
 ## Sleeve palette refinement v7
 CEO liked seamless v6 composition but requested full palette, other fragments, red line and closer typography. Expanded landscape and foliage layers, turquoise surround, ochre/orange entry surfaces, explicit vertical red rule and wider heavy blue sans approximation. CSS/index exact readback passed; actual font unidentified and live visual review pending.
+
+
+## Full-page landscape v8
+CEO rejected solid blue surround in v7. Background now uses three extended original photographic fragment layers across viewport, feathered lower landscape, translucent reading surface, retained red rules and blue type. CSS/index exact readback verified; live appearance pending. CSS stretching, not literal outpainting.
