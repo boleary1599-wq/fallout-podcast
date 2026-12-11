@@ -100,3 +100,7 @@ Before the Basement Closed, Arthur P. Hargreaves. Draft presented, not approved.
 
 ## Pre-1984 editorial boundary — CEO decision
 BOB ’84 is the earliest full-length annual retrospective, revised working title The Unrecorded Life: conflicting dates, pre-fame undocumented lives, retrospective myth-making and limits of evidence. Earlier Pollard history belongs in a separate appendix/addendum of shorter pieces, not additional main annual essays, to avoid overwhelming the blog with pre-GBV material. Keep uncertainty explicit; appendix format and individual topics pending approval.
+
+
+## BOB ’84 publication
+CEO approved Draft 2, The Unrecorded Life, Arthur P. Hargreaves. Published bob-84.html and indexed first; eleven references, provisional GLC 96/100, HRILS 19/20. Historical uncertainty central; direct source rechecks and live deployment remain outstanding. Earliest main retrospective; pre-1984 appendix deferred. Eleven essays total.
