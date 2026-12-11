@@ -22,3 +22,7 @@ Archive linked from https://boleary1599-wq.github.io/documenting-my-shhh/writing
 
 ## Index navigation — 11 December 2026
 Quoted essay titles are direct links to their essays; redundant READ ESSAY links removed. Release headings and existing design retained. All three index links verified by source readback, commit 30df6204102e69210f83d0500a7b38bc90090e53. Live rendering pending.
+
+
+## BOB ’88 publication — 11 December 2026
+User approved publication of The Imaginary Rock Star. Essay bob-88.html and chronological index verified by exact repository readback (commits 547aa12d15e7bdf39b18b2cfad53c02d47d57b47 and c0352ea1115cff9063bfb7e58c2a5bf2ab0a2697). Annual retrospective separate from release numbering; existing fictional byline and noindex retained. Editorial assessment 95/100, HRILS 19/20 using recovered PROCESS CP078 rubric, with JOCK CP85U MRQ and vitality checks; not independently certified or a verified dedicated GLCF protocol. Source framework: https://docs.google.com/document/d/1Kdp8_3rPxc54C61TGiHL44IeN2opjQQAyOcFnrv0sy8/edit and https://docs.google.com/document/d/18sQ2J58IF48ScHCuyIOmvVpU_j5dd74c0vzMcH_-zA/edit . Outstanding: full bibliography and ten-source target, exact 1988–89 chronology, direct listening, live deployment, distinct Suitcase-derived bylines. Next release Self-Inflicted Aerial Nostalgia (1989), subject to chronology verification.
