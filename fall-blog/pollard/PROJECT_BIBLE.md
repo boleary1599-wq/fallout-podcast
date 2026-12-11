@@ -131,3 +131,7 @@ CEO supplied four distinct original crops: ochre/turquoise texture, standing fig
 
 ## Continuous sleeve refinement
 CEO confirmed newer version visible and improved, but rejected visible joins. CSS now extends and overlaps the four supplied fragments with feathered transitions, removes tile gutters and retains red sleeve-inspired rules and blue typography. CSS and index readback verified; live visual acceptance pending. Extension is CSS scaling/blending, not reconstructed original artwork.
+
+
+## Sleeve palette refinement v7
+CEO liked seamless v6 composition but requested full palette, other fragments, red line and closer typography. Expanded landscape and foliage layers, turquoise surround, ochre/orange entry surfaces, explicit vertical red rule and wider heavy blue sans approximation. CSS/index exact readback passed; actual font unidentified and live visual review pending.
