@@ -108,3 +108,7 @@ CEO approved Draft 2, The Unrecorded Life, Arthur P. Hargreaves. Published bob-8
 
 ## Public launch preparation
 CEO approved redesign, transparency and outreach. Original SVG cut-paper masthead and olive/tobacco CSS implemented; index and eleven essays switched to index,follow, repository readback verified. Index includes AI-assisted drafting/human editorial direction and fictional byline disclosure. Live visual review, source audit, site-wide robots restrictions and actual outreach remain outstanding. Do not claim public launch complete. Outreach priority GBV specialists and historical corrections, then indie communities; verify community rules first.
+
+
+## GLC anecdotal vitality audit
+CEO requests all eleven essays rechecked for developed mini-anecdotes, without word-count inflation. Replace abstract exposition with documented human stakes, irony and narrative movement; never invent dialogue, setting, emotions or details. Retain citations, qualifications and 1000-word ceiling; compare before/after counts and preserve strong existing anecdotes. BOB84 Sprout paragraph revised and repository verified; remaining ten detailed audits pending. Live deployment unresolved; stylesheet cache-bust attempted, no push workflow returned.
