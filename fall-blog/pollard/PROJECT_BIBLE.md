@@ -154,3 +154,7 @@ Draft 5 approved for banking: [A Private Cosmology in an Unreleased Republic](bo
 
 ## BOB ’91 publication — 12 December 2026
 CEO requested website publication. bob-91.html and chronological index updated; exact repository readback verified. Annual byline Arthur P. Hargreaves follows existing convention. Source audit caveat displayed; live deployment unverified. Twelve essays in repository.
+
+
+## BOB ’91 citation repair
+Website article now includes 14 numbered linked sources and inline citations. Qualified dream chronology; replaced unverified Unpeeled and Valania claims with accessible evidence; Terrascope cited indirectly via Rogers. Exact HTML readback verified. Approved original manuscript retained as historical version; website citation-corrected version is authoritative for publication. Provisional score not recertified; independent listening and HRILS/MRQ outstanding.
