@@ -150,3 +150,7 @@ ChatGPT serves as both Head Writer and Editor. These are distinct responsibiliti
 
 ## BOB ’91 CEO approval — 12 December 2026
 Draft 5 approved for banking: [A Private Cosmology in an Unreleased Republic](bob-91-approved.md). Exact manuscript readback verified. Body 937 words (whitespace count). Provisional GLC FALL v1.0 95/100, not certified; HRILS/MRQ, independent listening and full source audit outstanding. Not published. Word ceiling met. Replacement framework: https://docs.google.com/document/d/10-jtGJl1bnB9GyIvDh21d_rUGI1WT_nrI3MxAlSrozU/edit .
+
+
+## BOB ’91 publication — 12 December 2026
+CEO requested website publication. bob-91.html and chronological index updated; exact repository readback verified. Annual byline Arthur P. Hargreaves follows existing convention. Source audit caveat displayed; live deployment unverified. Twelve essays in repository.
