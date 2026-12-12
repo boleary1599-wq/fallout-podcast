@@ -1,5 +1,8 @@
 # Robert Pollard Archive
 
+## MANDATORY FIRST STEP — Bible access gate
+Before ANY drafting, redrafting, editing, or editorial scoring, retrieve and read the Master Bible Index, relevant Project Bible, and applicable original editorial rubric (GLC FALL, HRILS and MRQ). Confirm actual contents are accessible, not merely links or remembered summaries. If missing, actively search and recover them before proceeding; never substitute invented criteria or scores. This is a hard gate for both Head Writer and Editor, including resumed chats. Master Index: https://docs.google.com/document/d/1qo2sspFOyT3Ao56d7TBevvuEE7MuNqVBDKHQamaUDTo/edit . Record Blog Bible: https://docs.google.com/document/d/1iU5Wo9PU6MJBh915DXNXRBesIUHogfkDfLHQN3YtNo0/edit . Original GLC FALL rubric location still to be verified.
+
 Chronological original releases across all Pollard projects, including singles, EPs and LPs. One original critical synthesis per release, maximum 1,000 words, target ten distinct sources; apply GLC FALL editorial principles. Separate index within existing blog entrance; retain noindex policy. 
 
 ## Checkpoint
