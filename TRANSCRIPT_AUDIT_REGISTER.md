@@ -390,3 +390,6 @@ Episode HTML updated on repository with 292 reading blocks, approved essay uncha
 
 ### EP62 EP6 reference formatting correction — 13 December 2026
 Compared actual EP6 and EP61 HTML. Applied approved early-cover nav-before-art order, reused EP61 early artwork (episode-specific artwork not independently established), labelled player, split title, archive link, standard results heading and back-to-top/footer. Original notes preserved in collapsible transcript introduction. Essay unchanged, 292 transcript blocks retained, exact HTML readback verified. Live visual QA outstanding.
+
+
+EP62 user preview: formatting acceptable except undersized heads. Enlarged four-head banner to full 850px responsive column width; exact page readback verified. No other page changes. Live visual confirmation pending.
