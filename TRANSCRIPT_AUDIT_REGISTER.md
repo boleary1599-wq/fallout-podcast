@@ -378,3 +378,7 @@ All seven batch files `transcripts/ep062-edited-batch01.txt` through `ep062-edit
 
 ### EP62 — Editorial pass 2 checkpoint (2026-12-13)
 All seven editorial batch files `transcripts/ep062-editorial-batch01.md` through `transcripts/ep062-editorial-batch07.md` saved with individual readback verification. Source coverage: 00:00–62:11; 1125 preliminary fragments across seven batches. Contextual speaker attribution, dialogue reconstruction and music markers applied. Not audio-certified; source comparisons and historical claims require final review. Batch 5 allegation withheld pending verification. Batch 7 results explicit. Next: consolidate, independently compare against source, resolve or mark uncertainty, construct canonical layout and verify deployed page. Live page fetch unavailable via web tool on this date.
+
+
+### EP62 consolidation and structural editorial audit — 13 December 2026
+Consolidated seven editorial batches into `transcripts/ep062-editorial.md`; {"exact":true,"turns":292,"ordered":true,"first":0,"last":3731,"unclear":66,"rawEntries":1125,"words":9141,"results":true}. Removed batch headers and unverified reference-check assertions, retained editorial hold and uncertainty. Structural audit only: semantic completeness not certified; previous batches include paraphrases and uncertain labels contrary to strict verbatim gate. Independent line-by-line source comparison and named attribution pass still required. No episode HTML changed.
