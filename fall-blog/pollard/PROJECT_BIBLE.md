@@ -158,3 +158,8 @@ CEO requested website publication. bob-91.html and chronological index updated; 
 
 ## BOB ’91 citation repair
 Website article now includes 14 numbered linked sources and inline citations. Qualified dream chronology; replaced unverified Unpeeled and Valania claims with accessible evidence; Terrascope cited indirectly via Rogers. Exact HTML readback verified. Approved original manuscript retained as historical version; website citation-corrected version is authoritative for publication. Provisional score not recertified; independent listening and HRILS/MRQ outstanding.
+
+
+### MRQ original framework — access route (13 December 2026)
+- [Jock Bible](https://docs.google.com/document/d/18sQ2J58IF48ScHCuyIOmvVpU_jJ5dd74c0vzMcH_-zA/edit), CP85U and CP86H: Macro-Rhythmic Quality. Corrected link from Master Index; direct read currently rate-limited.
+- [Master Bible Index](https://docs.google.com/document/d/1qo2sspFOyT3Ao56d7TBevvuEE7MuNqVBDKHQamaUDTo/edit) preserves the approved CP85U and CP86H criteria, directly retrieved and verified: paragraph structure and length variation, cadence, sustained development, rhetorical variety, organic transitions, audit blocks of 5–10 paragraphs, no arbitrary quotas or double counting.
