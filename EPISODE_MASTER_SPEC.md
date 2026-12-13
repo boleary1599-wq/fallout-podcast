@@ -855,3 +855,7 @@ Page episodes/podbean-d18fd85a1996b2.html previously contained a placeholder. In
 
 ### EP63 acceptance audit — 14 December 2026
 Opening attribution commit 19be0a55449b22f0752ea34b064e3abfc3c3010a verified. Audit: 1375 raw entries, 146 reading blocks, only 8 blocks contain named speakers (20 labels); 138 remain unnamed, starting 04:43. Pem appears in opening contextual introduction; roster not independently audio verified. Audio element and raw link present. Essay unchanged. Canonical three-button navigation, original episode artwork and results section absent in inspected source. Paragraph Sense Gate, independent editorial review, GLC certification and live desktop/mobile rendering not established. FAIL full acceptance. Next contextual speaker and sense pass from 04:43; then canonical layout and results.
+
+
+### EP63 quick layout repair — 14 December 2026
+Commit deaba725343383db0deb679ff0ee2e2161d4527b exact readback verified; essay unchanged. Added three equal horizontal jump links, instant anchor scrolling, 850px column, full-width audio, larger section headings and results after transcript. Winners from raw closing recap 82:14–82:22: Protein Protection, Unutterable, Bournemouth Runner, Paint Work. Original episode artwork still missing; live rendering and transcript attribution/sense remain outstanding. No full acceptance.
