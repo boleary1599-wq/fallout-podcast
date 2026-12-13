@@ -374,3 +374,7 @@ CEO approved Draft 3, The Fall, Such Is the Case; inserted in episodes/podbean-0
 
 ### EP62 preliminary transcript cleanup — seven batches
 All seven batch files `transcripts/ep062-edited-batch01.txt` through `ep062-edited-batch07.txt` retrieved and checked: 115, 261, 226, 241, 165, 97, 20 timestamp entries respectively; total 1125 of 1125 raw entries. Original source unchanged. Preliminary recognition corrections only; speaker attribution, paragraph sense gate, music artefact handling, uncertain claims and publication layout remain outstanding. No final acceptance claimed.
+
+
+### EP62 — Editorial pass 2 checkpoint (2026-12-13)
+All seven editorial batch files `transcripts/ep062-editorial-batch01.md` through `transcripts/ep062-editorial-batch07.md` saved with individual readback verification. Source coverage: 00:00–62:11; 1125 preliminary fragments across seven batches. Contextual speaker attribution, dialogue reconstruction and music markers applied. Not audio-certified; source comparisons and historical claims require final review. Batch 5 allegation withheld pending verification. Batch 7 results explicit. Next: consolidate, independently compare against source, resolve or mark uncertainty, construct canonical layout and verify deployed page. Live page fetch unavailable via web tool on this date.
