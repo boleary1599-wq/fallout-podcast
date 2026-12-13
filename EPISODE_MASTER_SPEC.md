@@ -847,3 +847,7 @@ GitHub Actions run 48417363202 completed successfully; guarded sitemap-wide scri
 
 ## Source scepticism — CEO instruction, 13 December 2026
 Treat Mark E. Smith's recollections as potentially unreliable. Attribute his accounts explicitly (e.g. ‘if Smith is to be believed’), distinguish other participants' recollections from independently corroborated facts, and do not promote entertaining anecdotes into established history without evidence.
+
+
+### EP63 transcript reconstruction — 13 December 2026
+Page episodes/podbean-d18fd85a1996b2.html previously contained a placeholder. Installed 146 provisional reading blocks covering 1375 timestamped entries from transcripts/ep063.txt; limited clear name/title normalization. Commit d5fdd9f0413f259cdfdc2fa4b381f3a4d7b3126a; exact repository readback and unchanged preceding essay verified. Raw source retained. This is structural reconstruction, not a completed contextual copyedit or speaker attribution pass. Full Paragraph Sense Gate, independent editorial review, canonical EP6 formatting and live rendering remain outstanding. Next: contextual transcript correction and attribution before final acceptance.
