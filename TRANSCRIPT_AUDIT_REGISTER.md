@@ -397,3 +397,7 @@ EP62 user preview: formatting acceptable except undersized heads. Enlarged four-
 
 ### EP63 Draft 2 editorial checkpoint — 13 December 2026
 Working title Gonking Against the Grain: A Fantastical Life in the Accidental Avant-Garde; byline Terry Stoate's Missing Backdrop. Provisional GLC FALL v1 replacement rubric editorial score 91/100 (23/25,19/20,18/20,12/15,9/10,10/10). Not certified: exact word count and external claim verification outstanding. Draft 3 should incorporate opening fan taxonomy, verify Hanley chocolate anecdote, strengthen late Fall counterargument and reduce repeated diction. Preserve opening joke and closing lines. Essay remains in working chat, not published or approved; transcript editing follows essay approval.
+
+
+### EP63 Draft 3 provisional GLC assessment — 13 December 2026
+Gonking Against the Grain: A Fantastical Life in the Accidental Avant-Garde, by Terry Stoate's Missing Backdrop. Provisional literary assessment 95/100 (24,19,19,13,10,10); not certified pending exact word count and independent external source verification. Draft 3 incorporates fan taxonomy, Hanley chocolate anecdote, Anderson perspective and late-lineup counterargument. Draft remains in chat; no publication or user approval yet.
