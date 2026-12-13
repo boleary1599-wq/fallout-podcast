@@ -851,3 +851,7 @@ Treat Mark E. Smith's recollections as potentially unreliable. Attribute his acc
 
 ### EP63 transcript reconstruction — 13 December 2026
 Page episodes/podbean-d18fd85a1996b2.html previously contained a placeholder. Installed 146 provisional reading blocks covering 1375 timestamped entries from transcripts/ep063.txt; limited clear name/title normalization. Commit d5fdd9f0413f259cdfdc2fa4b381f3a4d7b3126a; exact repository readback and unchanged preceding essay verified. Raw source retained. This is structural reconstruction, not a completed contextual copyedit or speaker attribution pass. Full Paragraph Sense Gate, independent editorial review, canonical EP6 formatting and live rendering remain outstanding. Next: contextual transcript correction and attribution before final acceptance.
+
+
+### EP63 acceptance audit — 14 December 2026
+Opening attribution commit 19be0a55449b22f0752ea34b064e3abfc3c3010a verified. Audit: 1375 raw entries, 146 reading blocks, only 8 blocks contain named speakers (20 labels); 138 remain unnamed, starting 04:43. Pem appears in opening contextual introduction; roster not independently audio verified. Audio element and raw link present. Essay unchanged. Canonical three-button navigation, original episode artwork and results section absent in inspected source. Paragraph Sense Gate, independent editorial review, GLC certification and live desktop/mobile rendering not established. FAIL full acceptance. Next contextual speaker and sense pass from 04:43; then canonical layout and results.
