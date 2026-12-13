@@ -863,3 +863,7 @@ Commit deaba725343383db0deb679ff0ee2e2161d4527b exact readback verified; essay u
 
 ### Transcript editorial clarification — CEO 14 December 2026
 Use bold contextual best guesses for named speaker attribution, including low-confidence guesses; one general provisional disclaimer suffices. Read every sentence for actual English sense, repair recognition errors, preserve Northern English dialect, slang, deliberate absurdity, obscure references and non sequiturs. Do not invent substantive dialogue. Independently reread for conversational sense. EP63 04:43–10:23 pass: ten blocks revised, contextual names and recording markers, source retained; commit f2cede3ddffb04be50b0a85c221efa05780d82cd exact readback verified. Some unclear phrases condensed or omitted in reading version; must reconcile against raw source before final fidelity approval. Next 10:23. No audio or live verification.
+
+
+### EP63 EP6 formatting parity — 14 December 2026
+Commit 87e743715fc3a1fe26944af6431adf3a7f5a691a exact readback verified; essay and transcript unchanged. Added early cover asset matching EP6/EP62, nav-before-artwork exception, archive backlink, split title, player bar, natural artwork ratio, consistent panel padding and larger headings. Source-level formatting repair only; desktop/mobile visual verification outstanding. Transcript resumes 10:23; 128 blocks remain unnamed. EP64 parked pending EP63 acceptance.
