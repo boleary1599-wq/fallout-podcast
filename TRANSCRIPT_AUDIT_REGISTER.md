@@ -382,3 +382,7 @@ All seven editorial batch files `transcripts/ep062-editorial-batch01.md` through
 
 ### EP62 consolidation and structural editorial audit — 13 December 2026
 Consolidated seven editorial batches into `transcripts/ep062-editorial.md`; {"exact":true,"turns":292,"ordered":true,"first":0,"last":3731,"unclear":66,"rawEntries":1125,"words":9141,"results":true}. Removed batch headers and unverified reference-check assertions, retained editorial hold and uncertainty. Structural audit only: semantic completeness not certified; previous batches include paraphrases and uncertain labels contrary to strict verbatim gate. Independent line-by-line source comparison and named attribution pass still required. No episode HTML changed.
+
+
+### EP62 publication checkpoint — 13 December 2026
+Episode HTML updated on repository with 292 reading blocks, approved essay unchanged, original audio and raw transcript link, four results and 850px layout. Exact HTML readback passed. Attribution normalization includes weak contextual guesses for residual unidentified turns; not audio-certified. Full independent semantic fidelity audit not completed; condensed exchanges remain. Original episode artwork not located; no substitute invented. Live browser QA pending. Practical preview published, not full Bible certification.
