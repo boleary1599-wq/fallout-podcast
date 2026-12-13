@@ -393,3 +393,7 @@ Compared actual EP6 and EP61 HTML. Applied approved early-cover nav-before-art o
 
 
 EP62 user preview: formatting acceptable except undersized heads. Enlarged four-head banner to full 850px responsive column width; exact page readback verified. No other page changes. Live visual confirmation pending.
+
+
+### EP63 Draft 2 editorial checkpoint — 13 December 2026
+Working title Gonking Against the Grain: A Fantastical Life in the Accidental Avant-Garde; byline Terry Stoate's Missing Backdrop. Provisional GLC FALL v1 replacement rubric editorial score 91/100 (23/25,19/20,18/20,12/15,9/10,10/10). Not certified: exact word count and external claim verification outstanding. Draft 3 should incorporate opening fan taxonomy, verify Hanley chocolate anecdote, strengthen late Fall counterargument and reduce repeated diction. Preserve opening joke and closing lines. Essay remains in working chat, not published or approved; transcript editing follows essay approval.
