@@ -401,3 +401,7 @@ Working title Gonking Against the Grain: A Fantastical Life in the Accidental Av
 
 ### EP63 Draft 3 provisional GLC assessment — 13 December 2026
 Gonking Against the Grain: A Fantastical Life in the Accidental Avant-Garde, by Terry Stoate's Missing Backdrop. Provisional literary assessment 95/100 (24,19,19,13,10,10); not certified pending exact word count and independent external source verification. Draft 3 incorporates fan taxonomy, Hanley chocolate anecdote, Anderson perspective and late-lineup counterargument. Draft remains in chat; no publication or user approval yet.
+
+
+### EP63 approved essay publication — 13 December 2026
+CEO approved Draft 3. Complete 1,892-word prose banked at transcripts/ep063-approved-essay.md and inserted into episodes/podbean-d18fd85a1996b2.html; exact readback passed for both. Original audio and notes preserved, false missing-transcript notice replaced with raw transcript link and editorial preparation notice. GLC 95 provisional; external historical source verification and live deployment/visual QA outstanding. Existing legacy layout retained for essay-only publication. Next: contextual transcript editing and attribution, canonical layout and final acceptance.
