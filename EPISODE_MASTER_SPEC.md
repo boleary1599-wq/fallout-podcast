@@ -843,3 +843,7 @@ R1: Search Console screenshots confirm 2 indexed pages, sitemap submission accep
 
 ### SEO R3 — canonical rollout
 GitHub Actions run 48417363202 completed successfully; guarded sitemap-wide script validates existing canonical tags, adds missing tags, checks exact byte readback and reruns after commit. Five independent repository spot checks at sitemap positions 25, 60, 100, 150, 214 (zero-based) passed. User screenshot shows Pages deployment #806 successful. 215 sitemap URLs covered by workflow; independent live HTML audit and Google indexing remain outstanding. R3 banked at repository/workflow level. Next R4 live canonical and crawl audit.
+
+
+## Source scepticism — CEO instruction, 13 December 2026
+Treat Mark E. Smith's recollections as potentially unreliable. Attribute his accounts explicitly (e.g. ‘if Smith is to be believed’), distinguish other participants' recollections from independently corroborated facts, and do not promote entertaining anecdotes into established history without evidence.
