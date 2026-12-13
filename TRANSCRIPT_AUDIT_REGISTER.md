@@ -386,3 +386,7 @@ Consolidated seven editorial batches into `transcripts/ep062-editorial.md`; {"ex
 
 ### EP62 publication checkpoint — 13 December 2026
 Episode HTML updated on repository with 292 reading blocks, approved essay unchanged, original audio and raw transcript link, four results and 850px layout. Exact HTML readback passed. Attribution normalization includes weak contextual guesses for residual unidentified turns; not audio-certified. Full independent semantic fidelity audit not completed; condensed exchanges remain. Original episode artwork not located; no substitute invented. Live browser QA pending. Practical preview published, not full Bible certification.
+
+
+### EP62 EP6 reference formatting correction — 13 December 2026
+Compared actual EP6 and EP61 HTML. Applied approved early-cover nav-before-art order, reused EP61 early artwork (episode-specific artwork not independently established), labelled player, split title, archive link, standard results heading and back-to-top/footer. Original notes preserved in collapsible transcript introduction. Essay unchanged, 292 transcript blocks retained, exact HTML readback verified. Live visual QA outstanding.
