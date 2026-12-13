@@ -371,3 +371,6 @@ Page commit `8f57e3c17b551bf15ef00ee546dff9c42e827754`; exact full-page readback
 
 ## EP62 — 13 December 2026 checkpoint
 CEO approved Draft 3, The Fall, Such Is the Case; inserted in episodes/podbean-0573e2045c8e2a.html, commit d6b945d308539f3a342c65731dc97a775558a9b0; exact HTML readback verified. GLC 95/100 provisional, source certification outstanding. Raw transcript linked; edited attribution, canonical layout, results and live browser verification pending. Workflow: raw transcript → essay → assessment/redraft and CEO approval → transcript edit/attribution → layout/check → verify/bank. Live web fetch inaccessible; deployment not certified.
+
+### EP62 preliminary transcript cleanup — seven batches
+All seven batch files `transcripts/ep062-edited-batch01.txt` through `ep062-edited-batch07.txt` retrieved and checked: 115, 261, 226, 241, 165, 97, 20 timestamp entries respectively; total 1125 of 1125 raw entries. Original source unchanged. Preliminary recognition corrections only; speaker attribution, paragraph sense gate, music artefact handling, uncertain claims and publication layout remain outstanding. No final acceptance claimed.
