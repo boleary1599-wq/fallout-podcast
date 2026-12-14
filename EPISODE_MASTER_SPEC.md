@@ -871,3 +871,7 @@ Commit 87e743715fc3a1fe26944af6431adf3a7f5a691a exact readback verified; essay a
 
 ### EP63 actual EP6 template migration
 Commit f30dcc604b885b6667da3444af44fb1d9aa1bf98 exact readback verified. Replaced legacy archive shell with EP6 header, hero, shared episode-layout.css and episode-navigation.js, jump navigation, artwork, essay and transcript containers, results and footer. Preserved essay and all 146 transcript blocks; original notes moved into collapsible details after essay. Live visual verification blocked; transcript acceptance remains outstanding.
+
+### EP63 public trailer · 14 December 2026
+Homepage CSS 707740d and index 5cfe162.
+https://boleary1599-wq.github.io/fallout-podcast/#trailer-63 — public homepage, between hero and archive. Verified clean link after reload. Browser playback advanced from 40:23 through the cut to 81:35 and stopped at 81:39. Full episode link opened EP63. Streamed Podbean excerpts, no exported file or social posts. No transcript acceptance implied.
