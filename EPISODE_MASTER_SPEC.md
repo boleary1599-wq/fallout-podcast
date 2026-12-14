@@ -867,3 +867,7 @@ Use bold contextual best guesses for named speaker attribution, including low-co
 
 ### EP63 EP6 formatting parity — 14 December 2026
 Commit 87e743715fc3a1fe26944af6431adf3a7f5a691a exact readback verified; essay and transcript unchanged. Added early cover asset matching EP6/EP62, nav-before-artwork exception, archive backlink, split title, player bar, natural artwork ratio, consistent panel padding and larger headings. Source-level formatting repair only; desktop/mobile visual verification outstanding. Transcript resumes 10:23; 128 blocks remain unnamed. EP64 parked pending EP63 acceptance.
+
+
+### EP63 actual EP6 template migration
+Commit f30dcc604b885b6667da3444af44fb1d9aa1bf98 exact readback verified. Replaced legacy archive shell with EP6 header, hero, shared episode-layout.css and episode-navigation.js, jump navigation, artwork, essay and transcript containers, results and footer. Preserved essay and all 146 transcript blocks; original notes moved into collapsible details after essay. Live visual verification blocked; transcript acceptance remains outstanding.
