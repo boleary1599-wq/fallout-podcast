@@ -179,3 +179,7 @@ CEO confirms BOB90 finished (publication/full-text banking not verified). Read p
 
 ### Retrospective implementation — 13 December 2026
 All twelve indexed HTML essays received targeted vitality/economy edits on main and each changed file was fetched back to verify exact saved content. Preserved cited paragraphs and bibliography; moved Snakepit, unreleased EP advertisement, Learning to Hunt, record smashing and fly/spider anecdotes forward; trimmed uncited repetitive exposition and polished BOB87/91. Original versions retained in Git history. This is a prose-only pass, not renewed primary-source verification, independent listening, formal GLC certification or live deployment verification. Existing source caveats remain. CEO confirms BOB90 finished; separate publication verification pending.
+
+
+## BOB ’83 — The Other Singer
+User approved Draft 8 unchanged at provisional GLC FALL 93/100, below the 95 target. Cynthia Skelton (Suitcase 1 track 6, Cinnamon Flavored Skulls). Rotate annual bylines too, per user clarification. Short prehistory entry bob-83.html. Eleven references on page. Direct listening inconclusive. Vocal exchanges based on transcriptions, individual line assignments unconfirmed. No formal certification. Distinguish retrospective mythmaking and fallible memory from documented facts throughout BOB.
