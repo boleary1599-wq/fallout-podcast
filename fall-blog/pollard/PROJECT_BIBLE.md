@@ -226,3 +226,6 @@ Full draft presented in chat, pending CEO approval. No site publication or appro
 15. https://thequietus.com/opinion-and-essays/anniversary/guided-by-voices-propeller
 16. https://www.robertpollard.net/oldgbvsite/bruce.html
 17. https://rustedgearrecs.bandcamp.com/track/bright-paper-werewolves
+
+## 14 December 2026 — BOB ’92 published and live
+CEO approved Draft 3 at provisional 93/100. Rotating byline Cynthia Skelton. [The Uses of Obscurity](https://boleary1599-wq.github.io/fallout-podcast/fall-blog/pollard/bob-92.html) follows Propeller in the 1992 index. Verified GitHub readback and live archive click through to title, opening, Robinson ending and 17 source links (14 core plus three supporting, GBVDB for the lyric). Article commit 4825efa09d56f389e2ca12f7f9cbc0a50f477dbc, index 3485ed8cec5e25362b6d03a44583d1877db44520. Earlier evidence caveats stand. Next year 1993.
