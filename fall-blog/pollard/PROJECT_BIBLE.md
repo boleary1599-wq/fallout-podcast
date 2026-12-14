@@ -1,5 +1,9 @@
 # Robert Pollard Archive
 
+## GOVERNING EDITORIAL PRINCIPLE — THE WRITING MUST BE ENGAGING
+CEO directive, 14 December 2026. BOB is a living critical musical biography, not an encyclopaedia, information digest or academic dissertation. Passion, life, narrative momentum, discovered humour, human personality and musical excitement are essential, not optional decoration. Let documented actions, relationships, contradictions and anecdotes carry the intellectual argument; make the reader want to keep reading. Give collaborators agency and personality. Research supplies evidence, not the structure of a report. Intellectual sophistication must deepen reading pleasure; reject dry, repetitive, reverential or abstract prose even when factually correct. The Editor must explicitly challenge readability and vitality before presenting each draft. No invented scenes, dialogue or emotions; existing GLC FALL, HRILS, MRQ and source-integrity gates and weights remain unchanged. Apply throughout the archive. Immediate application: BOB ’92 — The Uses of Obscurity, Draft 3 pending; 1996 Bright Paper Werewolves lyric only as retrospective coda.
+
+
 ## MANDATORY FIRST STEP — Bible access gate
 Before ANY drafting, redrafting, editing, or editorial scoring, retrieve and read the Master Bible Index, relevant Project Bible, and applicable original editorial rubric (GLC FALL, HRILS and MRQ). Confirm actual contents are accessible, not merely links or remembered summaries. If missing, actively search and recover them before proceeding; never substitute invented criteria or scores. This is a hard gate for both Head Writer and Editor, including resumed chats. Master Index: https://docs.google.com/document/d/1qo2sspFOyT3Ao56d7TBevvuEE7MuNqVBDKHQamaUDTo/edit . Record Blog Bible: https://docs.google.com/document/d/1iU5Wo9PU6MJBh915DXNXRBesIUHogfkDfLHQN3YtNo0/edit . Original GLC FALL rubric location still to be verified.
 
