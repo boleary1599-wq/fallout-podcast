@@ -205,3 +205,24 @@ Editorial vulnerabilities requiring independent Editor revision: (1) *Billboard*
 
 ## BOB ’82 — Nobody Was Supposed to Hear This
 Approved Draft 4 for publication as bob-82.html. Barry Rare (Suitcase track 8, Bad and Rare). Prehistory, 723 words. GLC FALL provisional 94/100, accepted below target. Ten linked references. Independent listening outstanding. Session dates approximate.
+
+
+## 14 December 2026 — BOB ’92 — The Uses of Obscurity, Draft 3
+Full draft presented in chat, pending CEO approval. No site publication or approved manuscript. Opening Trader Vic’s budget bins, Hollies first-listen argument, Genesis ambition versus T. Rex comparison, Sandbox debt, conflicting Demos/Pollard dispatch accounts, 1992 versus 1993, 1996 coda followed by Robinson on Suitcase. 1999 testimony replaces unconfirmed Drag City scene. Independent editor challenged and reassessed revision. Provisional GLC FALL 93 (24/16/20/14/10/9), HRILS 19/20, PROCESS 92, MRQ pass. Below target. Causality inferred, no independent listening, several sources via indexed excerpts (including Spin and Billboard). 14 core references plus three supporting checks below. Preserve draft in chat pending approval.
+1. https://stubermania.substack.com/p/a-conversation-with-robert-pollard
+2. https://www.terrascope.co.uk/MyBackPages/gbv.html
+3. https://www.tandfonline.com/doi/full/10.1080/19401159.2024.2346995
+4. https://guidedbyvoices.bandcamp.com/album/propeller
+5. https://www.allmusic.com/album/mw0000098675
+6. https://www.unm.edu/~zurn/bob/bob3.htm
+7. https://www.beermelodies.com/guided-by-voices-the-%E2%80%9997-bob-pollard-interview/
+8. https://www.gbvdb.com/album.asp?albumid=1611
+9. https://exclaim.ca/music/article/guided_by_voices-flamboyant_careers_in
+10. https://www.washingtonpost.com/archive/lifestyle/1995/11/03/guided-by-voices-of-experience/b0870843-aaf1-426b-ad8f-02e057176c33/
+11. https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1995/BB-1995-02-25.pdf#page=12
+12. https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1994/BB-1994-03-19.pdf#page=23
+13. https://bostonphoenix.com/archive/music/00/12/21/GUIDED.html
+14. https://www.spinmagazine.com/2019/06/guided-by-voices-our-1994-interview-the-basement-tapes/
+15. https://thequietus.com/opinion-and-essays/anniversary/guided-by-voices-propeller
+16. https://www.robertpollard.net/oldgbvsite/bruce.html
+17. https://rustedgearrecs.bandcamp.com/track/bright-paper-werewolves
