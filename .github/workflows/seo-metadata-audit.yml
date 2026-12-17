@@ -51,8 +51,8 @@ jobs:
                   return dict(url=url,status=status,final=final,title=norm(p.titles),description=norm(p.descriptions),h1=norm(p.h1),robots=p.robots,xrobots=h.get_all('X-Robots-Tag') or [])
               except Exception as e: return dict(url=url,error=str(e))
           # Allow the Pages build to publish this batch before auditing all URLs.
-          probe=base+"episodes/podbean-71b3e88cd95ce2.html"
-          local=P(); local.feed(pathlib.Path("episodes/podbean-71b3e88cd95ce2.html").read_text(encoding='utf-8'))
+          probe=base+"episodes/podbean-73d473faa5c84d.html"
+          local=P(); local.feed(pathlib.Path("episodes/podbean-73d473faa5c84d.html").read_text(encoding='utf-8'))
           for attempt in range(24):
               try:
                   raw,_,_,_=get(probe); test=P(); test.feed(raw.decode('utf-8',errors='replace'))
@@ -89,3 +89,4 @@ jobs:
 
 # R6D batch 1 post-deployment verification; corrected noindex word-boundary regex.
 # R6D batch 2 verification trigger
+# R6D batch 3 verification trigger
