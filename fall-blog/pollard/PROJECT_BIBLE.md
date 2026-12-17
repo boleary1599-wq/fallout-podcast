@@ -229,3 +229,19 @@ Full draft presented in chat, pending CEO approval. No site publication or appro
 
 ## 14 December 2026 — BOB ’92 published and live
 CEO approved Draft 3 at provisional 93/100. Rotating byline Cynthia Skelton. [The Uses of Obscurity](https://boleary1599-wq.github.io/fallout-podcast/fall-blog/pollard/bob-92.html) follows Propeller in the 1992 index. Verified GitHub readback and live archive click through to title, opening, Robinson ending and 17 source links (14 core plus three supporting, GBVDB for the lyric). Article commit 4825efa09d56f389e2ca12f7f9cbc0a50f477dbc, index 3485ed8cec5e25362b6d03a44583d1877db44520. Earlier evidence caveats stand. Next year 1993.
+
+
+## 17 December 2026 — 007 The Grand Hour EP: reconstructed research bank
+Twelve distinct source documents with substantive retrieved text (not twelve independent witnesses; retrospective criticism and shared metadata must be distinguished). Previous sweep list not recovered; this is a new working bank, not certification of earlier research. Original label's own discography confirms January 1993 (Scat 28, 7-inch; CD August 1994); official Bandcamp metadata January 1, 1993 is not proof of the precise day. Older artist discography and AllMusic give 1992; favor Scat's January 1993 while acknowledging disagreement. Six cuts, 9:27 total; Encore and Sprout's four-track, Mike Rep Hummel engineering, Pollard/Jim/Sprout/Mitchell/Fennell lineup. Contemporary Terrascope interview explicitly discusses the EP as first Scat release and Pollard's aesthetics of fragmentation. Washington Post's 1995 account of a six-song delivery within a week of signing is retrospective and does not name the EP; do not assume identities or that every song was newly composed then. Later Breeders cover is 1994 reception, not 1993. Two tracks share titles with later LPs; avoid assuming naming intent without testimony. Direct listening and track-level authorship verification outstanding; no draft, score or publication. Target 1,000–1,500 words and substantive integration; research remains open pending CEO decision.
+1. https://realscatrecords.com/discography — label chronology and catalogue.
+2. https://guidedbyvoices.bandcamp.com/album/the-grand-hour-ep — official track timings and credits.
+3. https://www.gbvdb.com/album.asp?albumid=1046 — original seven-inch metadata, credits, catalogue and sleeve text.
+4. https://www.gmt.gbv.com/oldgbvsite/disc.htm — conflicting 1992 chronology.
+5. https://www.terrascope.co.uk/MyBackPages/gbv.html — contemporary Pollard interview on fragmentation and deliberate damaged bootleg sound.
+6. https://www.washingtonpost.com/archive/lifestyle/1995/11/03/guided-by-voices-of-experience/b0870843-aaf1-426b-ad8f-02e057176c33/ — Griffin and six-song delivery context, qualify identification.
+7. https://www.allmusic.com/album/the-grand-hour-mw0000626325 — Scott Sepich's skeptical critical reading, 1992 metadata, short melodies, Sprout credit.
+8. https://trouserpress.com/reviews/guided-by-voices/ — favorable dissent, Break Even and EP context.
+9. https://thequietus.com/interviews/strange-world-of/guided-by-voices — Kim Deal advocacy and 1994 Breeders cover.
+10. https://strangecurrenciesmusic.com/catalog-crawl-guided-by-voices-the-eps/ — retrospective view of EP as resisting audience expectations.
+11. https://www.newartillery.com/shenanigans/quarantined-by-voices-a-day-with-robert-pollard — drum-led Shocker description, later LP titles and cover reception (critical opinion rather than independent listening).
+12. https://www.evo.org/html/group/breeders.html — unofficial 4AD discography lists July 1994 EP and recording/session credits, verify against original sleeve if material.
