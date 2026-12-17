@@ -1,0 +1,67 @@
+name: SEO metadata audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/seo-metadata-audit.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Inspect live metadata
+        run: |
+          python - <<'PY'
+          import urllib.request as u, xml.etree.ElementTree as E, json, concurrent.futures, collections, re
+          from html.parser import HTMLParser
+          base='https://boleary1599-wq.github.io/fallout-podcast/'
+          def get(url):
+              with u.urlopen(u.Request(url,headers={'User-Agent':'FALLOUT-SEO-Audit/1.0'}),timeout=30) as r:
+                  return r.read(),r.status,r.geturl(),r.headers
+          class P(HTMLParser):
+              def __init__(self):
+                  super().__init__(); self.active=None; self.titles=[]; self.h1=[]; self.descriptions=[]; self.robots=[]
+              def handle_starttag(self,t,a):
+                  a=dict(a)
+                  if t in ('title','h1'):
+                      self.active=t; (self.titles if t=='title' else self.h1).append('')
+                  if t=='meta':
+                      n=(a.get('name') or '').lower()
+                      if n=='description': self.descriptions.append(a.get('content') or '')
+                      if n in ('robots','googlebot'): self.robots.append(a.get('content') or '')
+              def handle_endtag(self,t):
+                  if t==self.active: self.active=None
+              def handle_data(self,d):
+                  if self.active: (self.titles if self.active=='title' else self.h1)[-1]+=d
+          raw,status,final,headers=get(base+'sitemap.xml')
+          print('SITEMAP',status,final,headers.get('Content-Type'))
+          try:
+              rawrobots,rs,rf,rh=get('https://boleary1599-wq.github.io/robots.txt')
+              print('ROOT ROBOTS',rs,rawrobots.decode()[:20000])
+          except Exception as e: print('ROOT ROBOTS ERROR',str(e))
+          urls=[x.text.strip() for x in E.fromstring(raw).findall('{*}url/{*}loc')]
+          assert urls and len(set(urls))==len(urls) and all(x.startswith(base) for x in urls)
+          def check(url):
+              try:
+                  raw,status,final,h=get(url); p=P(); p.feed(raw.decode('utf-8',errors='replace'))
+                  norm=lambda xs:[' '.join(x.split()) for x in xs]
+                  return dict(url=url,status=status,final=final,title=norm(p.titles),description=norm(p.descriptions),h1=norm(p.h1),robots=p.robots,xrobots=h.get_all('X-Robots-Tag') or [])
+              except Exception as e: return dict(url=url,error=str(e))
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool: rows=list(pool.map(check,urls))
+          good=[r for r in rows if 'error' not in r]
+          def duplicates(k):
+              c=collections.Counter(r[k][0].casefold() for r in good if len(r[k])==1 and r[k][0])
+              return {k:v for k,v in c.items() if v>1}
+          summary=dict(total=len(urls),fetched=len(good),errors=len(rows)-len(good),missing_title=sum(not any(r['title']) for r in good),missing_description=sum(not any(r['description']) for r in good),multiple_title=sum(len(r['title'])>1 for r in good),multiple_description=sum(len(r['description'])>1 for r in good),duplicate_titles=duplicates('title'),duplicate_descriptions=duplicates('description'),missing_h1=sum(not any(r['h1']) for r in good),multiple_h1=sum(len(r['h1'])>1 for r in good),noindex_flags=sum(bool(re.search(r'\\b(noindex|none)\\b',' '.join(r['robots']+r['xrobots']),re.I)) for r in good))
+          for r in rows: print(json.dumps(r))
+          print('SUMMARY',json.dumps(summary))
+          with open('metadata-audit.json','w') as f: json.dump(dict(summary=summary,rows=rows),f,indent=2)
+          assert len(good)==len(urls) and all(r['status']==200 and r['final']==r['url'] for r in good)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: metadata-audit
+          path: metadata-audit.json
