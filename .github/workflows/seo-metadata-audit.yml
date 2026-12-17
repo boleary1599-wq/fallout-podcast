@@ -65,3 +65,5 @@ jobs:
         with:
           name: metadata-audit
           path: metadata-audit.json
+
+# R6C post-deployment verification trigger
