@@ -11,10 +11,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      - uses: actions/checkout@v4
       - name: Inspect live metadata
         run: |
           python - <<'PY'
-          import urllib.request as u, xml.etree.ElementTree as E, json, concurrent.futures, collections, re
+          import urllib.request as u, xml.etree.ElementTree as E, json, concurrent.futures, collections, re, pathlib, time
           from html.parser import HTMLParser
           base='https://boleary1599-wq.github.io/fallout-podcast/'
           def get(url):
@@ -49,16 +50,34 @@ jobs:
                   norm=lambda xs:[' '.join(x.split()) for x in xs]
                   return dict(url=url,status=status,final=final,title=norm(p.titles),description=norm(p.descriptions),h1=norm(p.h1),robots=p.robots,xrobots=h.get_all('X-Robots-Tag') or [])
               except Exception as e: return dict(url=url,error=str(e))
+          # Allow the Pages build to publish this batch before auditing all URLs.
+          probe=base+"episodes/podbean-ea8058fa1e77f6.html"
+          local=P(); local.feed(pathlib.Path("episodes/podbean-ea8058fa1e77f6.html").read_text(encoding='utf-8'))
+          for attempt in range(24):
+              try:
+                  raw,_,_,_=get(probe); test=P(); test.feed(raw.decode('utf-8',errors='replace'))
+                  if test.titles==local.titles and test.descriptions==local.descriptions: break
+              except Exception as e: print('DEPLOYMENT WAIT',str(e))
+              time.sleep(15)
+          else: raise RuntimeError('Pages did not publish the current metadata within six minutes')
           with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool: rows=list(pool.map(check,urls))
           good=[r for r in rows if 'error' not in r]
           def duplicates(k):
               c=collections.Counter(r[k][0].casefold() for r in good if len(r[k])==1 and r[k][0])
               return {k:v for k,v in c.items() if v>1}
-          summary=dict(total=len(urls),fetched=len(good),errors=len(rows)-len(good),missing_title=sum(not any(r['title']) for r in good),missing_description=sum(not any(r['description']) for r in good),multiple_title=sum(len(r['title'])>1 for r in good),multiple_description=sum(len(r['description'])>1 for r in good),duplicate_titles=duplicates('title'),duplicate_descriptions=duplicates('description'),missing_h1=sum(not any(r['h1']) for r in good),multiple_h1=sum(len(r['h1'])>1 for r in good),noindex_flags=sum(bool(re.search(r'\\b(noindex|none)\\b',' '.join(r['robots']+r['xrobots']),re.I)) for r in good))
+          summary=dict(total=len(urls),fetched=len(good),errors=len(rows)-len(good),missing_title=sum(not any(r['title']) for r in good),missing_description=sum(not any(r['description']) for r in good),multiple_title=sum(len(r['title'])>1 for r in good),multiple_description=sum(len(r['description'])>1 for r in good),duplicate_titles=duplicates('title'),duplicate_descriptions=duplicates('description'),missing_h1=sum(not any(r['h1']) for r in good),multiple_h1=sum(len(r['h1'])>1 for r in good),noindex_flags=sum(bool(re.search(r'\b(noindex|none)\b',' '.join(r['robots']+r['xrobots']),re.I)) for r in good))
+          mismatches=[]
+          for r in good:
+              path=r['url'][len(base):] or 'index.html'
+              p=P(); p.feed(pathlib.Path(path).read_text(encoding='utf-8'))
+              norm=lambda xs:[' '.join(x.split()) for x in xs]
+              if r['title']!=norm(p.titles) or r['description']!=norm(p.descriptions): mismatches.append(path)
+          summary['repository_metadata_mismatches']=mismatches
           for r in rows: print(json.dumps(r))
           print('SUMMARY',json.dumps(summary))
           with open('metadata-audit.json','w') as f: json.dump(dict(summary=summary,rows=rows),f,indent=2)
           assert len(good)==len(urls) and all(r['status']==200 and r['final']==r['url'] for r in good)
+          assert not mismatches, mismatches
           PY
       - uses: actions/upload-artifact@v4
         if: always()
@@ -67,3 +86,5 @@ jobs:
           path: metadata-audit.json
 
 # R6C post-deployment verification trigger
+
+# R6D batch 1 post-deployment verification; corrected noindex word-boundary regex.
