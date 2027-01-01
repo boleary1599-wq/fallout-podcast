@@ -413,3 +413,7 @@ Page commit `35763a6452b8f511e337315039391de3f17f1761` covers 00:00 to the 11:38
 
 ### EP63 contextual continuity checkpoint — 2 January 2027
 11:38 through the opening of 17:11: replaced nine machine blocks with six named contextual turns; exact dialogue text preserved by equality check, no changes outside target range. Commit `502a28bc7c2597a1292fffc8a87a598e52c81a24`; exact repository readback verified. Recognition/punctuation cleanup, music boundary and audio/live visual QA outstanding; next unedited block 17:16. NOT APPROVED.
+
+
+### EP63 continued — 2 January 2027
+17:11–20:22 contextual speaker boundaries saved; commit `c185d9ff963b5e1b6218c31595781097773c045f`; exact readback and original dialogue equality verified. Next Robert contribution at 20:22 remains unedited. Punctuation, recognition and audio/live QA outstanding. NOT APPROVED.
