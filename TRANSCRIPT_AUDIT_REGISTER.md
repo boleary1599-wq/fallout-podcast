@@ -421,3 +421,7 @@ Page commit `35763a6452b8f511e337315039391de3f17f1761` covers 00:00 to the 11:38
 
 ### EP63 vote batch — 2 January 2027
 20:22–25:58: 17 contextual named speaker turns saved; commit `76ee8660e9b4873a8210e4e5002cd12f8eedc3a5`. Exact source dialogue preservation and GitHub readback verified. Next unedited turn begins 'all right the done deal'. Recognition/punctuation cleanup, audio and live visual QA remain outstanding; not approved.
+
+
+### EP63 Glam Racket batch — 2 January 2027
+25:58–34:05: ten contextual named turns saved; commit `13137d5cb9fdf20eb4218bb7be56e2a3cfccc98e`. Exact dialogue preservation and GitHub readback verified. Next unedited turn 'Yeah, I'm with you.' Audio, recognition, punctuation and live visual QA outstanding; not approved.
