@@ -931,3 +931,7 @@ Page commit `35763a6452b8f511e337315039391de3f17f1761` covers 00:00 to the 11:38
 
 ### EP63 compact interview layout — 1 January 2027
 User requested removal of individual speaker boxes and excessive scrolling. Page-local CSS override removes turn backgrounds, borders and padding, places existing timestamps and bold speaker names inline, and uses 17px Georgia with 1.55 line height and compact paragraph spacing. All timestamps retained for source navigation; all original HTML body content unchanged. Page commit `0c00369e09928c538ea9a8427ef2cd8aaa8fa660`; exact repository readback and preservation check passed. User visual confirmation pending; do not propagate globally until accepted. Transcript editorial checkpoint remains 11:38; audio and full sense gate outstanding.
+
+
+### Speaker label consistency — 1 January 2027
+User reaffirmed one global attribution disclaimer, best contextual speaker names, no repeated estimated/probable qualifiers. EP6 removed five repeated estimated qualifiers; commit `848682cb3e64fe5825cc715896ed47974adba62e`, exact readback verified. EP63 inspected: all 31 existing labels already free of qualifiers. Remaining unattributed passages and audio verification outstanding. No dialogue changed.
