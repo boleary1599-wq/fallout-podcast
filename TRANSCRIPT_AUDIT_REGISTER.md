@@ -441,3 +441,7 @@ Page commit `35763a6452b8f511e337315039391de3f17f1761` covers 00:00 to the 11:38
 
 ### EP63 Jingle Bell Rock batch — 2 January 2027
 51:55–57:35: 18 contextual named turns saved; commit `2e290cb55591a33963828fb0329dbe9d933a1448`; exact dialogue preservation and GitHub readback verified. Next unedited turn 'No, we are going to'. Recognition, punctuation, audio and live visual QA outstanding; not approved.
+
+
+### EP63 Christmas discussion batch — 2 January 2027
+57:35–60:28: 11 contextual named turns saved; commit `eefcb50e7e8e7adf744132cc6285a0ccde787aad`; exact dialogue preservation and GitHub readback verified. Next unedited turn 'We were 28 years old.' Recognition, punctuation, audio and live visual QA outstanding; not approved.
