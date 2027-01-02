@@ -429,3 +429,7 @@ Page commit `35763a6452b8f511e337315039391de3f17f1761` covers 00:00 to the 11:38
 
 ### EP63 Bournemouth Runner batch — 2 January 2027
 34:05–43:03: 14 contextual speaker turns saved; one panel interjection identity unresolved. Commit `6170153241220b888cd3210f698792a7cad2cf3b`; exact dialogue preservation and GitHub readback verified. Next unedited turn begins 'Stoat. S T O A T E.' Recognition, punctuation, audio and live visual QA outstanding; not approved.
+
+
+### EP63 Bournemouth Runner vote — 2 January 2027
+43:03–47:30: 16 contextual speaker turns saved; commit `d57a40eaa72a3865936e3dbc1b43c6588f8309d9`; exact dialogue preservation and GitHub readback verified. Author requests best-guess names without per-turn uncertainty labels; global disclosure remains. Next unedited turn 'I'm also going with Bournemouth'. Recognition, punctuation, audio and live visual QA outstanding; not approved.
